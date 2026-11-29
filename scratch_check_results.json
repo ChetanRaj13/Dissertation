@@ -1,0 +1,40 @@
+{
+  "Check 1 (Default GW & 118 markers)": {
+    "gw_active": true,
+    "dc_markers_count": 0,
+    "passed": false
+  },
+  "Check 3 (Segmented buttons & marker persistence)": {
+    "markers_in_energy_opt4": 0,
+    "passed": false
+  },
+  "Check 4 (Option 3 disabled)": {
+    "disabled": true,
+    "passed": true
+  },
+  "Check 5 (Tooltip content)": {
+    "Delhi_North": "\n        <div style=\"font-family:'Inter', sans-serif; min-width:210px; max-width:280px;\">\n          <div style=\"display:flex; justify-content:space-between; align-items:baseline;\">\n            <strong style=\"font-size:13px; font-family:'Bricolage Grotesque', sans-serif;\">North</strong>\n            <span class=\"state-data-badge\">State-level data</span>\n          </div>\n          <div style=\"font-size:11px; color:#64748b;\">Sikkim</div>\n          \n            <div style=\"margin-top:5px; font-size:11px; color:#64748b; line-height:1.4;\">\n              <div>DISCOM Rating: <strong>Not Available</strong></div>\n              <div style=\"font-size:10px;\">No state-owned DISCOM evaluated in PFC 14th Integrated Rating</div>\n            </div>\n          \n          \n          \n        </div>\n      ",
+    "Odisha_Jharsuguda": "\n        <div style=\"font-family:'Inter', sans-serif; min-width:210px; max-width:280px;\">\n          <div style=\"display:flex; justify-content:space-between; align-items:baseline;\">\n            <strong style=\"font-size:13px; font-family:'Bricolage Grotesque', sans-serif;\">Jharsuguda</strong>\n            <span class=\"state-data-badge\">State-level data</span>\n          </div>\n          <div style=\"font-size:11px; color:#64748b;\">Odisha</div>\n          \n            <div style=\"margin-top:5px; font-size:11px; line-height:1.4;\">\n              <div style=\"color:#0284c7; font-weight:700;\">Private-DISCOM Variant</div>\n              <div style=\"font-size:10px; color:#64748b; margin-top:2px;\">No state-owned DISCOM operates in this state [PFC 14th]</div>\n              <div style=\"margin-top:4px; font-size:11px;\">\n                Variant Score: <strong>2</strong> (score-based) / <strong>2</strong> (grade-based)\n              </div>\n              \n              <div style=\"font-size:9.5px; color:#475569; margin-top:4px; max-width:240px; word-break:break-word;\">\n                <em>Private Utilities:</em> TPNODL [Private: 94.77, A+]; TPCODL [Private: 93.00, A+]; TPWODL [Private: 78.30, A]; TPSODL [Private: 63.91, B-*]\n              </div>\n            </div>\n          \n          \n          \n        </div>\n      ",
+    "Mumbai_Suburban": "\n        <div style=\"font-family:'Inter', sans-serif; min-width:210px; max-width:280px;\">\n          <div style=\"display:flex; justify-content:space-between; align-items:baseline;\">\n            <strong style=\"font-size:13px; font-family:'Bricolage Grotesque', sans-serif;\">Mumbai Suburban</strong>\n            <span class=\"state-data-badge\">State-level data</span>\n          </div>\n          <div style=\"font-size:11px; color:#64748b;\">Maharashtra</div>\n          \n            <div style=\"margin-top:5px; font-size:11px; line-height:1.4;\">\n              <div>DISCOM Score: <strong style=\"color:#0e7490; font-size:12px;\">Band 5 of 5</strong></div>\n              <div>State-owned DISCOM Mean: <strong>16.60 / 100</strong> [S: PFC 14th]</div>\n              <div style=\"margin-top:3px; font-size:10px; color:#64748b; max-width:230px;\">\n                <em>Evaluated:</em> MSEDCL (Score: 16.63, Grade: C)\n              </div>\n            </div>\n          \n          \n          <div style=\"margin-top:6px; padding:5px 7px; background:#eff6ff; border-left:3px solid #2563eb; border-radius:3px; font-size:10.5px; color:#1e40af; line-height:1.35;\">\n            <strong>District Alert:</strong> Served by private utility <em>AEML (Score 99.75, Grade A+) [S]</em>. State-level DISCOM score overstates delivery risk here.\n          </div>\n        \n          <div style=\"font-size:10px; font-weight:700; color:#2563eb; text-transform:uppercase; margin-top:3px;\">\n             Data Centre Host (5 campuses)\n           </div>\n        </div>\n      ",
+    "Gautam_Buddha_Nagar": "\n        <div style=\"font-family:'Inter', sans-serif; min-width:210px; max-width:280px;\">\n          <div style=\"display:flex; justify-content:space-between; align-items:baseline;\">\n            <strong style=\"font-size:13px; font-family:'Bricolage Grotesque', sans-serif;\">Gautam Buddha Nagar</strong>\n            <span class=\"state-data-badge\">State-level data</span>\n          </div>\n          <div style=\"font-size:11px; color:#64748b;\">Uttar Pradesh</div>\n          \n            <div style=\"margin-top:5px; font-size:11px; line-height:1.4;\">\n              <div>DISCOM Score: <strong style=\"color:#0e7490; font-size:12px;\">Band 4 of 5</strong></div>\n              <div>State-owned DISCOM Mean: <strong>48.50 / 100</strong> [S: PFC 14th]</div>\n              <div style=\"margin-top:3px; font-size:10px; color:#64748b; max-width:230px;\">\n                <em>Evaluated:</em> PVVNL (Score: 86.57, Grade: A+); DVVNL (Score: 45.04, Grade: B-); KESCO (Score: 42.52, Grade: B-); MVVNL (Score: 38.82, Grade: B-); PuVVNL (Score: 29.38, Grade: C)\n              </div>\n            </div>\n          \n          \n          <div style=\"margin-top:6px; padding:5px 7px; background:#eff6ff; border-left:3px solid #2563eb; border-radius:3px; font-size:10.5px; color:#1e40af; line-height:1.35;\">\n            <strong>District Alert:</strong> Served by private utility <em>NPCL (Score 96.18, Grade A+) [S]</em>. State-level DISCOM score overstates delivery risk here.\n          </div>\n        \n          <div style=\"font-size:10px; font-weight:700; color:#2563eb; text-transform:uppercase; margin-top:3px;\">\n             Data Centre Host (9 campuses)\n           </div>\n        </div>\n      "
+  },
+  "Check 6 (Delhi/Odisha hatched & unrated gray)": {
+    "delhi_elementFill": "url(#private-discom-hatch)",
+    "odisha_elementFill": "url(#private-discom-hatch)",
+    "delhi_hatched": false,
+    "odisha_hatched": false,
+    "passed": false
+  },
+  "Dynamic Mutation Test (Check 2 & 6)": {
+    "check2": {
+      "oldScore": 4,
+      "oldColor": "#6366f1",
+      "newColor": "#e0e7ff",
+      "revertedColor": "#0e7490",
+      "colorChanged": true
+    },
+    "check6": {
+      "oldDelhiFill": "url(#private-discom-hatch)"
+    }
+  }
+}

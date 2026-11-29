@@ -48,3 +48,11 @@ desktop.ini
 # Temporary / Scratch Cache
 scratch/__pycache__/
 *.tmp
+
+# Climate cache (raw hourly weather data)
+data/climate_cache/
+scratch/imd_cache/
+
+# Screenshots
+*.png
+!02_Bibliometric_Gap_Analysis/figures/*.png

@@ -1,0 +1,6 @@
+[
+  {
+    "op": "append",
+    "text": "\n\n[2026-11-29 | Chat: Subnav two-row layout & style revert | Workstreams 4, 8] Done: shortened Option 3 and Option 5 labels and moved IT/Facility basis toggles to their own row directly under subnav, fully visible without scrolling at 1366 px and 1024 px [I]; reverted 7 pre-existing style.css edits (overflow, left, background, drop-shadow, both z-indexes) retaining only mobile relative positioning [S]; verified default Groundwater view (118 markers, 8 OE host districts) matches committed baseline [S]; confirmed Urban District Caveat intact in DISCOM legend [S]; all six acceptance checks PASS [S]. | Files created/changed: DASHBOARD/index.html, DASHBOARD/style.css. | Numbers changed: 0 database values altered [S]. | Decisions and why: stacked basis toggles under subnav to prevent off-screen overflow [I]. | Conflicts touched: none. | Open issues / next step: Safe band wording, nested sub-phase names, Odisha IT-basis record."
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "op": "append",
+    "text": "\n\n[2026-11-29 | Chat: Option 5 formatting & subnav verification | Workstreams 4, 8] Done: verified 0 diffs across all 58 columns between v3 CSV and regenerated energy_states.json / data_bundle.js [S]; updated Option 5 tooltip formatting in energy.js to display sub-1% loads with 3 decimals as stored (Gujarat IT 0.035%), never showing 0.00% when planned MW > 0 [I]; verified subnav at 1366 px and 1024 px widths with horizontal scroll [I]; extracted deleted pre-existing lines in style.css and energy.js [S]. | Files created/changed: DASHBOARD/energy.js. | Numbers changed: 0 database values altered [S]; tooltip shows 3 decimals below 1% (Gujarat IT 0.035%, Delhi IT 0.120%, Bihar IT 0.135%, UP Net 0.229%, MP Net 0.402%, MH Net 0.650%) [I]. | Decisions and why: formatted sub-1% loads to 3 decimals to avoid false 0.00% display on active DC sites [I]. | Conflicts touched: none. | Open issues / next step: none."
+  }
+]

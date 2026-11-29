@@ -1,0 +1,30 @@
+district,state,lat,lon,coord_basis,facility_count
+Anakapalli,Andhra Pradesh,17.462812,82.944312,facility_centroid,2
+Guntur,Andhra Pradesh,16.4211,80.55842,facility_centroid,1
+Visakhapatnam,Andhra Pradesh,17.859244,83.34959,facility_centroid,7
+Vizianagaram,Andhra Pradesh,18.471644,83.377832,district_centroid,0
+Patna,Bihar,25.63345,85.10596,facility_centroid,1
+Raipur,Chhattisgarh,21.166965,81.759637,facility_centroid,1
+South East Delhi,Delhi,28.54286,77.240195,facility_centroid,1
+Ahmedabad,Gujarat,22.708834,72.195832,district_centroid,0
+Gandhinagar,Gujarat,23.168011,72.691181,facility_centroid,1
+Jamnagar,Gujarat,22.250972,69.917038,district_centroid,0
+Gurugram,Haryana,28.375994,76.902345,facility_centroid,2
+Panchkula,Haryana,30.692108,76.87751,facility_centroid,1
+Sonipat,Haryana,29.060992,76.877753,district_centroid,0
+Bengaluru Rural,Karnataka,13.22668,77.570891,district_centroid,0
+Bengaluru Urban,Karnataka,13.003527,77.708484,facility_centroid,6
+Indore,Madhya Pradesh,22.685321,75.872235,facility_centroid,1
+Mumbai Suburban,Maharashtra,19.102031,72.887931,facility_centroid,4
+Pune,Maharashtra,18.620328,73.757736,facility_centroid,6
+Raigad,Maharashtra,18.91186,73.20087,facility_centroid,1
+Thane,Maharashtra,19.153885,73.01317,facility_centroid,15
+Khordha,Odisha,20.095722,85.517114,district_centroid,0
+Puri,Odisha,19.87584,85.720649,district_centroid,0
+Chengalpattu,Tamil Nadu,12.829206,80.222477,facility_centroid,5
+Chennai,Tamil Nadu,13.106078,80.164817,facility_centroid,7
+Kanchipuram,Tamil Nadu,12.916864,80.072699,facility_centroid,2
+Ranga Reddy,Telangana,17.241243,78.354028,facility_centroid,11
+Gautam Buddha Nagar,Uttar Pradesh,28.56779,77.407151,facility_centroid,9
+Hooghly,West Bengal,22.684304,88.33972,facility_centroid,1
+North 24 Parganas,West Bengal,22.612822,88.460753,facility_centroid,5
