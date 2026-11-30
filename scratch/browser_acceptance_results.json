@@ -1,0 +1,85 @@
+{
+  "console_errors": [],
+  "check_5_gw_default": {
+    "status": "PASS",
+    "visible_text": "118 / 118",
+    "marker_count": 118,
+    "over_exploited_host_districts": 8,
+    "gw_btn_class": "layer-switch-btn active",
+    "energy_opts_count": 5
+  },
+  "check_6_climate_switch": {
+    "status": "PASS",
+    "climate_btn_class": "layer-switch-btn active",
+    "gw_btn_class": "layer-switch-btn",
+    "subnav_display": "flex",
+    "active_opt": "1\nTemperature: 50-year extreme (\u00b0C)",
+    "opt_btns_count": 3,
+    "district_styles": {
+      "total": 643,
+      "hostingColored": 27,
+      "nonHostingGrey": 0
+    },
+    "markers_in_climate": 118
+  },
+  "check_7_overlays": {
+    "status": "PASS",
+    "overlay_counts": {
+      "hatched": 2,
+      "hatchedDistricts": [
+        "Raipur",
+        "Ranga Reddy"
+      ],
+      "dotted": 2,
+      "dottedDistricts": [
+        "Visakhapatnam",
+        "Mumbai Suburban"
+      ]
+    }
+  },
+  "check_8_hover": {
+    "status": "PASS",
+    "mumbai_checks": {
+      "temp_50yr_present": true,
+      "wetbulb_50yr_present": true,
+      "days_ge_40C_present": true,
+      "decadal_trend_present": true,
+      "coastal_note_present": true,
+      "converged_present": true
+    },
+    "other_3_pass": true
+  },
+  "check_9_legends": {
+    "status": "PASS",
+    "legend_checks": {
+      "opt1_unit": true,
+      "opt1_ref_year": true,
+      "opt1_ci_note": true,
+      "opt2_unit": true,
+      "opt3_unit": true,
+      "opt3_baseline": true,
+      "footer_open_meteo": true,
+      "footer_cross_checks": true
+    }
+  },
+  "check_10_viewports": {
+    "status": "PASS",
+    "console_errors_count": 0,
+    "console_errors": []
+  },
+  "check_11_switching": {
+    "status": "PASS",
+    "checks": {
+      "energy_active": true,
+      "climate_subnav_hidden_during_energy": true,
+      "climate_legend_hidden_during_energy": true,
+      "gw_btn_active": true,
+      "climate_subnav_hidden_on_gw": true,
+      "energy_subnav_hidden_on_gw": true,
+      "gw_legend_visible_on_gw": true,
+      "climate_legend_hidden_on_gw": true,
+      "energy_legend_hidden_on_gw": true,
+      "caveat_overlay_removed": true
+    }
+  }
+}

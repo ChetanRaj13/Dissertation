@@ -1,0 +1,2205 @@
+district,state,year,annual_max_temp_C,annual_max_wetbulb_C,annual_max_wetbulb_pressure_adj_C,days_ge_40C,imd_annual_max_temp_C
+Anakapalli,Andhra Pradesh,1950,38.6,28.69,28.59,0,
+Anakapalli,Andhra Pradesh,1951,35.3,29.17,29.09,0,37.26
+Anakapalli,Andhra Pradesh,1952,36.8,28.07,28.03,0,38.49
+Anakapalli,Andhra Pradesh,1953,38.6,28.82,28.69,0,36.97
+Anakapalli,Andhra Pradesh,1954,39.3,28.93,28.69,0,36.62
+Anakapalli,Andhra Pradesh,1955,40.7,28.73,28.6,2,40.22
+Anakapalli,Andhra Pradesh,1956,39.4,28.31,28.08,0,39.15
+Anakapalli,Andhra Pradesh,1957,40.5,28.22,28.04,1,38.79
+Anakapalli,Andhra Pradesh,1958,39.8,29.12,28.8,0,40.89
+Anakapalli,Andhra Pradesh,1959,38.0,28.73,28.47,0,37.96
+Anakapalli,Andhra Pradesh,1960,39.3,28.35,28.08,0,39.22
+Anakapalli,Andhra Pradesh,1961,38.9,28.66,28.43,0,39.0
+Anakapalli,Andhra Pradesh,1962,39.4,28.81,28.69,0,39.36
+Anakapalli,Andhra Pradesh,1963,41.2,28.97,28.86,2,38.77
+Anakapalli,Andhra Pradesh,1964,38.8,29.03,28.9,0,38.97
+Anakapalli,Andhra Pradesh,1965,39.8,28.21,28.05,0,40.36
+Anakapalli,Andhra Pradesh,1966,40.1,29.2,28.96,2,40.75
+Anakapalli,Andhra Pradesh,1967,41.4,29.0,28.92,5,40.31
+Anakapalli,Andhra Pradesh,1968,39.3,29.04,28.94,0,38.9
+Anakapalli,Andhra Pradesh,1969,36.2,29.41,29.31,0,38.75
+Anakapalli,Andhra Pradesh,1970,39.4,29.23,28.92,0,41.48
+Anakapalli,Andhra Pradesh,1971,36.5,28.42,28.38,0,37.58
+Anakapalli,Andhra Pradesh,1972,42.9,29.39,29.21,10,42.0
+Anakapalli,Andhra Pradesh,1973,41.0,29.12,28.8,1,42.2
+Anakapalli,Andhra Pradesh,1974,39.6,28.13,27.95,0,38.64
+Anakapalli,Andhra Pradesh,1975,40.0,28.76,28.57,1,40.24
+Anakapalli,Andhra Pradesh,1976,40.4,28.78,28.7,1,41.02
+Anakapalli,Andhra Pradesh,1977,37.4,28.89,28.77,0,39.82
+Anakapalli,Andhra Pradesh,1978,42.7,29.21,29.03,9,42.27
+Anakapalli,Andhra Pradesh,1979,37.6,29.64,29.55,0,40.6
+Anakapalli,Andhra Pradesh,1980,38.7,29.53,29.25,0,41.31
+Anakapalli,Andhra Pradesh,1981,40.5,28.76,28.56,2,39.55
+Anakapalli,Andhra Pradesh,1982,40.7,28.76,28.7,1,39.38
+Anakapalli,Andhra Pradesh,1983,38.9,29.68,29.62,0,41.0
+Anakapalli,Andhra Pradesh,1984,42.0,28.9,28.78,1,41.03
+Anakapalli,Andhra Pradesh,1985,41.8,28.89,28.77,5,40.82
+Anakapalli,Andhra Pradesh,1986,42.6,28.88,28.6,3,39.82
+Anakapalli,Andhra Pradesh,1987,39.1,29.09,29.01,0,39.05
+Anakapalli,Andhra Pradesh,1988,39.4,29.75,29.66,0,39.8
+Anakapalli,Andhra Pradesh,1989,40.8,29.03,28.83,1,39.17
+Anakapalli,Andhra Pradesh,1990,36.1,29.09,29.04,0,37.85
+Anakapalli,Andhra Pradesh,1991,36.6,29.03,28.83,0,40.36
+Anakapalli,Andhra Pradesh,1992,38.9,28.44,28.32,0,39.69
+Anakapalli,Andhra Pradesh,1993,39.7,28.44,28.37,0,38.97
+Anakapalli,Andhra Pradesh,1994,39.7,28.97,28.82,0,40.47
+Anakapalli,Andhra Pradesh,1995,40.6,29.54,29.46,1,41.05
+Anakapalli,Andhra Pradesh,1996,38.3,28.9,28.78,0,40.17
+Anakapalli,Andhra Pradesh,1997,41.3,29.06,28.95,2,41.19
+Anakapalli,Andhra Pradesh,1998,42.7,30.14,30.04,4,41.3
+Anakapalli,Andhra Pradesh,1999,39.6,28.74,28.59,0,37.98
+Anakapalli,Andhra Pradesh,2000,40.1,29.02,28.93,1,40.63
+Anakapalli,Andhra Pradesh,2001,39.5,29.25,29.13,0,39.16
+Anakapalli,Andhra Pradesh,2002,42.9,28.97,28.66,6,41.41
+Anakapalli,Andhra Pradesh,2003,40.7,29.12,28.94,1,41.31
+Anakapalli,Andhra Pradesh,2004,38.6,29.46,29.32,0,38.71
+Anakapalli,Andhra Pradesh,2005,41.6,29.56,29.52,6,40.46
+Anakapalli,Andhra Pradesh,2006,36.2,28.23,28.22,0,37.43
+Anakapalli,Andhra Pradesh,2007,38.0,29.12,29.03,0,39.5
+Anakapalli,Andhra Pradesh,2008,40.5,28.73,28.63,2,40.71
+Anakapalli,Andhra Pradesh,2009,39.4,28.93,28.77,0,39.29
+Anakapalli,Andhra Pradesh,2010,39.3,29.9,29.82,0,39.58
+Anakapalli,Andhra Pradesh,2011,36.8,28.92,28.78,0,37.71
+Anakapalli,Andhra Pradesh,2012,41.8,29.66,29.44,4,42.64
+Anakapalli,Andhra Pradesh,2013,42.9,29.3,29.06,2,41.38
+Anakapalli,Andhra Pradesh,2014,40.2,29.47,29.32,2,40.66
+Anakapalli,Andhra Pradesh,2015,40.9,29.39,29.2,2,41.08
+Anakapalli,Andhra Pradesh,2016,38.9,29.8,29.72,0,40.16
+Anakapalli,Andhra Pradesh,2017,37.6,29.38,29.28,0,40.5
+Anakapalli,Andhra Pradesh,2018,37.3,28.57,28.56,0,37.55
+Anakapalli,Andhra Pradesh,2019,38.4,29.15,29.04,0,39.06
+Anakapalli,Andhra Pradesh,2020,40.4,29.26,29.18,1,39.63
+Anakapalli,Andhra Pradesh,2021,39.7,28.74,28.66,0,37.75
+Anakapalli,Andhra Pradesh,2022,36.6,29.26,29.14,0,38.54
+Anakapalli,Andhra Pradesh,2023,40.7,30.11,29.94,3,41.24
+Anakapalli,Andhra Pradesh,2024,40.6,30.19,30.15,1,38.7
+Anakapalli,Andhra Pradesh,2025,37.5,29.47,29.34,0,36.45
+Guntur,Andhra Pradesh,1950,41.4,27.39,27.39,12,
+Guntur,Andhra Pradesh,1951,41.8,28.4,28.2,5,40.97
+Guntur,Andhra Pradesh,1952,42.7,27.56,27.3,5,41.7
+Guntur,Andhra Pradesh,1953,43.2,27.58,27.58,29,40.37
+Guntur,Andhra Pradesh,1954,46.0,27.67,27.53,40,39.76
+Guntur,Andhra Pradesh,1955,43.8,27.54,27.54,30,42.21
+Guntur,Andhra Pradesh,1956,46.5,27.23,27.06,29,41.58
+Guntur,Andhra Pradesh,1957,43.5,28.05,28.04,26,41.27
+Guntur,Andhra Pradesh,1958,44.1,27.44,27.41,27,44.22
+Guntur,Andhra Pradesh,1959,44.4,27.61,27.36,18,41.65
+Guntur,Andhra Pradesh,1960,42.3,27.99,27.98,28,42.13
+Guntur,Andhra Pradesh,1961,43.0,27.59,27.36,19,42.23
+Guntur,Andhra Pradesh,1962,43.2,27.66,27.61,17,41.59
+Guntur,Andhra Pradesh,1963,45.1,27.35,27.35,18,41.79
+Guntur,Andhra Pradesh,1964,45.9,28.02,27.85,36,43.02
+Guntur,Andhra Pradesh,1965,43.5,27.59,27.45,12,43.29
+Guntur,Andhra Pradesh,1966,45.3,27.69,27.63,25,44.32
+Guntur,Andhra Pradesh,1967,45.0,28.04,27.98,24,43.53
+Guntur,Andhra Pradesh,1968,43.4,27.63,27.64,21,42.29
+Guntur,Andhra Pradesh,1969,41.2,29.56,29.3,2,41.81
+Guntur,Andhra Pradesh,1970,44.6,28.09,27.74,13,44.25
+Guntur,Andhra Pradesh,1971,40.8,27.65,27.16,2,40.58
+Guntur,Andhra Pradesh,1972,44.6,27.6,27.51,32,44.53
+Guntur,Andhra Pradesh,1973,44.6,28.23,27.86,31,45.67
+Guntur,Andhra Pradesh,1974,42.3,27.44,27.42,22,41.77
+Guntur,Andhra Pradesh,1975,45.1,27.32,27.29,36,43.96
+Guntur,Andhra Pradesh,1976,44.3,27.52,27.2,27,43.55
+Guntur,Andhra Pradesh,1977,42.7,27.4,27.15,16,43.56
+Guntur,Andhra Pradesh,1978,44.2,27.66,27.32,26,44.6
+Guntur,Andhra Pradesh,1979,42.3,28.09,27.53,32,43.12
+Guntur,Andhra Pradesh,1980,45.5,28.47,28.32,28,45.77
+Guntur,Andhra Pradesh,1981,43.7,27.73,27.69,25,43.99
+Guntur,Andhra Pradesh,1982,42.4,27.6,27.34,23,43.34
+Guntur,Andhra Pradesh,1983,44.1,28.1,28.08,23,44.98
+Guntur,Andhra Pradesh,1984,44.4,27.59,27.39,26,43.8
+Guntur,Andhra Pradesh,1985,43.2,27.76,27.54,27,43.66
+Guntur,Andhra Pradesh,1986,42.7,28.1,27.65,32,44.12
+Guntur,Andhra Pradesh,1987,43.1,27.66,27.42,23,42.42
+Guntur,Andhra Pradesh,1988,44.3,28.66,28.33,28,43.83
+Guntur,Andhra Pradesh,1989,42.5,28.4,28.2,23,43.06
+Guntur,Andhra Pradesh,1990,42.5,28.96,28.92,5,41.56
+Guntur,Andhra Pradesh,1991,43.0,28.34,28.28,14,44.0
+Guntur,Andhra Pradesh,1992,42.9,27.74,27.61,15,43.7
+Guntur,Andhra Pradesh,1993,42.5,28.03,27.8,18,42.2
+Guntur,Andhra Pradesh,1994,43.4,28.26,27.9,29,45.03
+Guntur,Andhra Pradesh,1995,44.8,29.49,29.43,16,43.06
+Guntur,Andhra Pradesh,1996,43.3,28.11,27.8,30,44.51
+Guntur,Andhra Pradesh,1997,43.3,27.41,27.38,23,44.76
+Guntur,Andhra Pradesh,1998,45.5,29.03,29.01,29,45.58
+Guntur,Andhra Pradesh,1999,42.7,28.17,27.69,16,41.2
+Guntur,Andhra Pradesh,2000,42.3,28.06,27.88,12,43.31
+Guntur,Andhra Pradesh,2001,43.6,28.6,28.15,16,43.46
+Guntur,Andhra Pradesh,2002,44.4,27.68,27.45,18,43.13
+Guntur,Andhra Pradesh,2003,44.6,28.21,28.13,31,44.78
+Guntur,Andhra Pradesh,2004,42.3,27.86,27.54,6,40.56
+Guntur,Andhra Pradesh,2005,42.7,28.35,27.98,30,42.8
+Guntur,Andhra Pradesh,2006,41.9,28.01,27.82,11,40.77
+Guntur,Andhra Pradesh,2007,43.4,28.55,28.52,24,43.19
+Guntur,Andhra Pradesh,2008,42.4,27.93,27.52,27,42.66
+Guntur,Andhra Pradesh,2009,41.8,29.61,29.54,29,41.98
+Guntur,Andhra Pradesh,2010,41.5,29.84,29.61,13,43.27
+Guntur,Andhra Pradesh,2011,41.2,28.09,27.85,11,41.93
+Guntur,Andhra Pradesh,2012,44.0,28.49,28.16,27,44.63
+Guntur,Andhra Pradesh,2013,44.7,28.18,28.12,20,44.81
+Guntur,Andhra Pradesh,2014,42.5,28.46,28.12,16,43.55
+Guntur,Andhra Pradesh,2015,45.6,27.8,27.69,15,44.62
+Guntur,Andhra Pradesh,2016,42.5,28.95,28.58,18,42.7
+Guntur,Andhra Pradesh,2017,45.4,29.34,29.31,27,44.23
+Guntur,Andhra Pradesh,2018,43.4,28.75,28.49,13,41.69
+Guntur,Andhra Pradesh,2019,44.2,29.04,28.42,49,42.72
+Guntur,Andhra Pradesh,2020,44.1,29.29,28.77,19,43.53
+Guntur,Andhra Pradesh,2021,42.2,29.19,29.04,10,40.61
+Guntur,Andhra Pradesh,2022,43.8,28.01,27.98,29,41.87
+Guntur,Andhra Pradesh,2023,45.3,29.85,29.81,45,42.13
+Guntur,Andhra Pradesh,2024,44.3,31.94,31.39,34,42.53
+Guntur,Andhra Pradesh,2025,40.7,28.35,28.01,4,39.06
+Visakhapatnam,Andhra Pradesh,1950,39.4,27.4,27.21,0,
+Visakhapatnam,Andhra Pradesh,1951,35.9,27.58,27.29,0,37.0
+Visakhapatnam,Andhra Pradesh,1952,37.6,26.85,26.67,0,38.53
+Visakhapatnam,Andhra Pradesh,1953,38.6,26.57,26.23,0,36.05
+Visakhapatnam,Andhra Pradesh,1954,38.7,27.72,27.37,0,35.98
+Visakhapatnam,Andhra Pradesh,1955,40.0,27.59,27.36,1,39.83
+Visakhapatnam,Andhra Pradesh,1956,38.2,27.16,26.86,0,38.13
+Visakhapatnam,Andhra Pradesh,1957,40.2,26.9,26.6,1,39.03
+Visakhapatnam,Andhra Pradesh,1958,39.8,27.94,27.63,0,40.28
+Visakhapatnam,Andhra Pradesh,1959,37.9,27.48,27.08,0,37.62
+Visakhapatnam,Andhra Pradesh,1960,38.9,27.5,27.24,0,38.59
+Visakhapatnam,Andhra Pradesh,1961,37.7,27.38,27.06,0,38.74
+Visakhapatnam,Andhra Pradesh,1962,39.2,27.59,27.33,0,39.63
+Visakhapatnam,Andhra Pradesh,1963,40.0,27.51,27.19,1,38.13
+Visakhapatnam,Andhra Pradesh,1964,38.4,27.56,27.3,0,38.38
+Visakhapatnam,Andhra Pradesh,1965,38.9,27.93,27.74,0,39.75
+Visakhapatnam,Andhra Pradesh,1966,40.3,28.0,27.66,2,39.85
+Visakhapatnam,Andhra Pradesh,1967,40.4,28.09,27.67,2,40.09
+Visakhapatnam,Andhra Pradesh,1968,38.4,27.4,27.2,0,39.41
+Visakhapatnam,Andhra Pradesh,1969,35.8,28.57,28.38,0,37.72
+Visakhapatnam,Andhra Pradesh,1970,38.9,28.22,27.94,0,40.64
+Visakhapatnam,Andhra Pradesh,1971,36.8,26.67,26.49,0,36.8
+Visakhapatnam,Andhra Pradesh,1972,42.3,27.79,27.42,9,41.17
+Visakhapatnam,Andhra Pradesh,1973,39.3,27.98,27.54,0,41.04
+Visakhapatnam,Andhra Pradesh,1974,38.9,26.77,26.46,0,38.3
+Visakhapatnam,Andhra Pradesh,1975,38.5,27.48,27.18,0,39.58
+Visakhapatnam,Andhra Pradesh,1976,39.1,27.25,26.88,0,40.15
+Visakhapatnam,Andhra Pradesh,1977,37.4,27.5,27.3,0,39.26
+Visakhapatnam,Andhra Pradesh,1978,42.0,28.05,27.67,8,41.27
+Visakhapatnam,Andhra Pradesh,1979,36.3,28.1,27.92,0,39.99
+Visakhapatnam,Andhra Pradesh,1980,39.2,28.46,28.12,0,40.01
+Visakhapatnam,Andhra Pradesh,1981,39.7,27.68,27.42,0,39.09
+Visakhapatnam,Andhra Pradesh,1982,39.4,27.81,27.48,0,38.54
+Visakhapatnam,Andhra Pradesh,1983,39.4,27.63,27.34,0,39.82
+Visakhapatnam,Andhra Pradesh,1984,41.8,27.75,27.43,1,39.86
+Visakhapatnam,Andhra Pradesh,1985,40.7,28.04,27.8,1,40.22
+Visakhapatnam,Andhra Pradesh,1986,40.6,28.04,27.79,2,38.75
+Visakhapatnam,Andhra Pradesh,1987,38.7,27.37,27.03,0,38.52
+Visakhapatnam,Andhra Pradesh,1988,39.6,28.07,27.8,0,39.04
+Visakhapatnam,Andhra Pradesh,1989,38.7,27.4,27.11,0,38.05
+Visakhapatnam,Andhra Pradesh,1990,37.4,27.76,27.66,0,37.03
+Visakhapatnam,Andhra Pradesh,1991,36.9,27.72,27.37,0,39.87
+Visakhapatnam,Andhra Pradesh,1992,38.4,27.04,26.75,0,38.69
+Visakhapatnam,Andhra Pradesh,1993,39.1,27.05,26.82,0,38.25
+Visakhapatnam,Andhra Pradesh,1994,39.3,27.68,27.42,0,39.63
+Visakhapatnam,Andhra Pradesh,1995,40.1,28.22,28.09,1,40.22
+Visakhapatnam,Andhra Pradesh,1996,38.3,27.63,27.29,0,39.66
+Visakhapatnam,Andhra Pradesh,1997,40.3,27.67,27.47,1,40.45
+Visakhapatnam,Andhra Pradesh,1998,41.8,28.87,28.43,3,40.49
+Visakhapatnam,Andhra Pradesh,1999,39.1,27.18,26.92,0,37.45
+Visakhapatnam,Andhra Pradesh,2000,39.4,27.22,26.92,0,40.26
+Visakhapatnam,Andhra Pradesh,2001,39.3,27.76,27.46,0,38.51
+Visakhapatnam,Andhra Pradesh,2002,41.6,27.64,27.18,6,41.13
+Visakhapatnam,Andhra Pradesh,2003,39.3,27.75,27.43,0,40.37
+Visakhapatnam,Andhra Pradesh,2004,38.8,27.09,26.85,0,39.37
+Visakhapatnam,Andhra Pradesh,2005,40.5,28.02,27.68,3,39.76
+Visakhapatnam,Andhra Pradesh,2006,35.9,26.96,26.66,0,36.87
+Visakhapatnam,Andhra Pradesh,2007,37.8,28.04,27.8,0,38.62
+Visakhapatnam,Andhra Pradesh,2008,39.2,27.31,27.0,0,40.07
+Visakhapatnam,Andhra Pradesh,2009,39.0,27.85,27.55,0,40.06
+Visakhapatnam,Andhra Pradesh,2010,38.0,28.95,28.86,0,38.97
+Visakhapatnam,Andhra Pradesh,2011,36.2,27.49,27.28,0,37.73
+Visakhapatnam,Andhra Pradesh,2012,39.8,28.48,28.2,0,41.65
+Visakhapatnam,Andhra Pradesh,2013,41.5,28.26,27.84,1,40.87
+Visakhapatnam,Andhra Pradesh,2014,39.2,28.3,28.1,0,41.09
+Visakhapatnam,Andhra Pradesh,2015,40.4,27.98,27.64,2,40.99
+Visakhapatnam,Andhra Pradesh,2016,37.9,28.64,28.46,0,39.56
+Visakhapatnam,Andhra Pradesh,2017,38.5,28.74,28.29,0,39.6
+Visakhapatnam,Andhra Pradesh,2018,37.7,27.3,26.98,0,37.58
+Visakhapatnam,Andhra Pradesh,2019,38.9,28.05,27.79,0,37.98
+Visakhapatnam,Andhra Pradesh,2020,41.2,27.8,27.37,1,38.19
+Visakhapatnam,Andhra Pradesh,2021,40.0,27.76,27.46,1,36.97
+Visakhapatnam,Andhra Pradesh,2022,37.5,28.72,28.34,0,37.53
+Visakhapatnam,Andhra Pradesh,2023,41.5,28.67,28.4,3,40.94
+Visakhapatnam,Andhra Pradesh,2024,39.9,28.98,28.59,0,38.12
+Visakhapatnam,Andhra Pradesh,2025,36.6,28.22,27.96,0,36.64
+Vizianagaram,Andhra Pradesh,1950,41.6,29.09,29.03,5,
+Vizianagaram,Andhra Pradesh,1951,40.0,28.67,28.49,1,37.69
+Vizianagaram,Andhra Pradesh,1952,39.2,28.04,27.83,0,39.61
+Vizianagaram,Andhra Pradesh,1953,40.0,27.43,27.36,1,36.92
+Vizianagaram,Andhra Pradesh,1954,42.2,28.58,28.0,13,36.76
+Vizianagaram,Andhra Pradesh,1955,43.5,27.86,27.47,16,40.73
+Vizianagaram,Andhra Pradesh,1956,43.3,28.03,27.58,18,39.71
+Vizianagaram,Andhra Pradesh,1957,41.8,27.73,27.29,27,39.84
+Vizianagaram,Andhra Pradesh,1958,43.1,27.88,27.61,19,40.38
+Vizianagaram,Andhra Pradesh,1959,43.2,27.6,27.32,19,38.6
+Vizianagaram,Andhra Pradesh,1960,43.4,27.9,27.43,24,39.52
+Vizianagaram,Andhra Pradesh,1961,40.7,27.81,27.44,7,39.24
+Vizianagaram,Andhra Pradesh,1962,42.4,28.81,28.67,8,40.41
+Vizianagaram,Andhra Pradesh,1963,42.8,28.06,27.67,5,39.06
+Vizianagaram,Andhra Pradesh,1964,42.6,28.01,27.53,17,38.78
+Vizianagaram,Andhra Pradesh,1965,42.2,27.47,27.47,5,40.89
+Vizianagaram,Andhra Pradesh,1966,43.1,28.25,27.68,24,40.4
+Vizianagaram,Andhra Pradesh,1967,43.7,28.04,27.59,20,40.85
+Vizianagaram,Andhra Pradesh,1968,41.6,27.85,27.47,6,40.49
+Vizianagaram,Andhra Pradesh,1969,40.5,29.19,28.87,2,38.67
+Vizianagaram,Andhra Pradesh,1970,42.9,29.26,28.87,5,40.62
+Vizianagaram,Andhra Pradesh,1971,40.2,27.21,27.05,1,37.36
+Vizianagaram,Andhra Pradesh,1972,44.8,28.08,27.53,24,41.82
+Vizianagaram,Andhra Pradesh,1973,44.3,28.7,28.23,12,41.39
+Vizianagaram,Andhra Pradesh,1974,41.8,27.5,27.05,18,38.96
+Vizianagaram,Andhra Pradesh,1975,42.9,28.07,27.71,11,39.91
+Vizianagaram,Andhra Pradesh,1976,42.5,27.87,27.41,15,40.42
+Vizianagaram,Andhra Pradesh,1977,41.8,27.5,27.4,8,39.07
+Vizianagaram,Andhra Pradesh,1978,44.4,27.74,27.63,24,41.64
+Vizianagaram,Andhra Pradesh,1979,41.6,28.49,28.05,19,40.33
+Vizianagaram,Andhra Pradesh,1980,43.7,28.46,28.1,22,39.96
+Vizianagaram,Andhra Pradesh,1981,41.9,28.31,28.1,10,39.38
+Vizianagaram,Andhra Pradesh,1982,42.4,28.31,28.1,11,38.78
+Vizianagaram,Andhra Pradesh,1983,43.4,28.01,27.69,20,40.65
+Vizianagaram,Andhra Pradesh,1984,43.7,28.66,28.39,26,39.97
+Vizianagaram,Andhra Pradesh,1985,42.8,27.36,27.35,24,40.96
+Vizianagaram,Andhra Pradesh,1986,43.0,28.36,27.91,14,39.16
+Vizianagaram,Andhra Pradesh,1987,41.9,29.18,29.03,11,38.75
+Vizianagaram,Andhra Pradesh,1988,43.7,29.3,28.98,15,39.56
+Vizianagaram,Andhra Pradesh,1989,41.6,28.26,28.12,17,38.62
+Vizianagaram,Andhra Pradesh,1990,41.6,28.04,28.0,5,38.0
+Vizianagaram,Andhra Pradesh,1991,41.3,28.2,28.07,8,39.77
+Vizianagaram,Andhra Pradesh,1992,42.3,27.73,27.47,6,38.85
+Vizianagaram,Andhra Pradesh,1993,42.2,27.64,27.19,15,38.44
+Vizianagaram,Andhra Pradesh,1994,42.8,28.17,27.75,17,39.42
+Vizianagaram,Andhra Pradesh,1995,43.3,29.88,29.52,6,40.62
+Vizianagaram,Andhra Pradesh,1996,42.5,27.92,27.72,16,39.43
+Vizianagaram,Andhra Pradesh,1997,42.5,27.2,26.97,17,40.46
+Vizianagaram,Andhra Pradesh,1998,44.3,29.43,29.03,17,41.16
+Vizianagaram,Andhra Pradesh,1999,41.7,28.23,27.74,7,37.94
+Vizianagaram,Andhra Pradesh,2000,40.4,28.0,27.7,3,39.36
+Vizianagaram,Andhra Pradesh,2001,43.6,27.9,27.43,11,39.39
+Vizianagaram,Andhra Pradesh,2002,44.5,27.97,27.58,17,41.55
+Vizianagaram,Andhra Pradesh,2003,44.5,28.16,27.76,27,40.37
+Vizianagaram,Andhra Pradesh,2004,41.7,27.26,27.1,16,40.09
+Vizianagaram,Andhra Pradesh,2005,43.6,28.1,27.63,28,40.49
+Vizianagaram,Andhra Pradesh,2006,40.0,27.59,27.41,2,38.15
+Vizianagaram,Andhra Pradesh,2007,40.6,28.67,28.46,3,38.69
+Vizianagaram,Andhra Pradesh,2008,41.9,27.98,27.49,17,40.75
+Vizianagaram,Andhra Pradesh,2009,42.3,28.61,28.22,19,40.73
+Vizianagaram,Andhra Pradesh,2010,41.5,30.29,29.87,19,39.78
+Vizianagaram,Andhra Pradesh,2011,39.7,27.78,27.71,0,38.76
+Vizianagaram,Andhra Pradesh,2012,43.9,28.75,28.45,16,42.09
+Vizianagaram,Andhra Pradesh,2013,44.6,28.1,27.82,12,41.64
+Vizianagaram,Andhra Pradesh,2014,40.9,29.21,28.96,4,41.79
+Vizianagaram,Andhra Pradesh,2015,43.7,28.23,28.07,9,41.8
+Vizianagaram,Andhra Pradesh,2016,41.0,28.4,28.12,11,40.18
+Vizianagaram,Andhra Pradesh,2017,43.7,28.88,28.56,32,40.18
+Vizianagaram,Andhra Pradesh,2018,39.7,28.54,28.25,0,37.81
+Vizianagaram,Andhra Pradesh,2019,43.9,29.51,29.39,36,38.73
+Vizianagaram,Andhra Pradesh,2020,42.5,28.62,28.15,13,37.88
+Vizianagaram,Andhra Pradesh,2021,42.4,28.39,28.13,5,37.66
+Vizianagaram,Andhra Pradesh,2022,41.5,30.12,30.08,16,37.96
+Vizianagaram,Andhra Pradesh,2023,43.0,29.62,29.24,26,41.19
+Vizianagaram,Andhra Pradesh,2024,44.7,30.72,30.3,31,39.05
+Vizianagaram,Andhra Pradesh,2025,40.8,28.41,28.34,2,37.66
+Patna,Bihar,1950,44.4,28.92,28.75,23,
+Patna,Bihar,1951,43.1,28.64,28.59,11,43.76
+Patna,Bihar,1952,36.9,28.78,28.67,0,42.41
+Patna,Bihar,1953,39.4,29.0,28.99,0,38.94
+Patna,Bihar,1954,44.2,28.57,28.31,37,38.92
+Patna,Bihar,1955,45.7,28.51,28.44,36,43.39
+Patna,Bihar,1956,44.7,28.66,28.42,27,42.73
+Patna,Bihar,1957,46.3,28.92,28.79,62,44.07
+Patna,Bihar,1958,46.1,28.64,28.59,57,44.42
+Patna,Bihar,1959,45.5,28.66,28.42,47,43.04
+Patna,Bihar,1960,45.8,28.86,28.79,56,43.24
+Patna,Bihar,1961,44.4,29.3,29.24,35,43.06
+Patna,Bihar,1962,43.5,28.79,28.72,23,41.61
+Patna,Bihar,1963,43.4,28.76,28.66,20,40.47
+Patna,Bihar,1964,46.2,28.72,28.59,35,42.94
+Patna,Bihar,1965,44.7,28.32,28.22,58,43.06
+Patna,Bihar,1966,46.3,29.06,29.04,59,44.02
+Patna,Bihar,1967,45.4,28.9,28.85,24,43.76
+Patna,Bihar,1968,45.2,28.41,28.31,26,44.09
+Patna,Bihar,1969,41.7,29.21,29.03,16,41.89
+Patna,Bihar,1970,44.6,29.27,29.13,19,43.89
+Patna,Bihar,1971,39.5,27.97,27.86,0,38.9
+Patna,Bihar,1972,44.8,28.49,28.28,47,43.73
+Patna,Bihar,1973,43.1,28.48,28.39,21,42.52
+Patna,Bihar,1974,43.7,28.93,28.89,35,42.54
+Patna,Bihar,1975,43.6,28.24,28.23,41,42.04
+Patna,Bihar,1976,42.1,28.32,28.22,17,41.28
+Patna,Bihar,1977,44.0,28.92,28.87,9,42.18
+Patna,Bihar,1978,45.1,28.81,28.73,15,42.9
+Patna,Bihar,1979,43.1,29.14,29.07,43,43.65
+Patna,Bihar,1980,43.9,28.84,28.75,29,42.71
+Patna,Bihar,1981,42.8,28.79,28.72,7,41.5
+Patna,Bihar,1982,42.5,28.85,28.66,20,41.33
+Patna,Bihar,1983,44.9,29.01,28.76,19,42.75
+Patna,Bihar,1984,44.3,28.46,28.38,16,42.91
+Patna,Bihar,1985,43.2,28.76,28.7,25,42.08
+Patna,Bihar,1986,42.2,28.34,28.27,19,41.36
+Patna,Bihar,1987,44.2,29.09,29.01,35,42.34
+Patna,Bihar,1988,44.3,28.88,28.81,21,42.01
+Patna,Bihar,1989,43.1,28.43,28.31,27,42.54
+Patna,Bihar,1990,43.0,28.92,28.87,16,40.73
+Patna,Bihar,1991,42.2,28.73,28.59,18,41.44
+Patna,Bihar,1992,42.3,28.17,27.98,31,41.99
+Patna,Bihar,1993,42.5,28.7,28.67,8,40.26
+Patna,Bihar,1994,42.4,28.5,28.4,22,41.1
+Patna,Bihar,1995,44.7,28.91,28.57,37,43.37
+Patna,Bihar,1996,44.3,28.42,28.38,23,42.7
+Patna,Bihar,1997,42.7,28.46,28.37,23,41.14
+Patna,Bihar,1998,45.0,30.0,29.64,20,42.07
+Patna,Bihar,1999,43.5,28.56,28.47,23,43.0
+Patna,Bihar,2000,41.3,29.4,29.36,10,39.73
+Patna,Bihar,2001,41.8,28.63,28.55,8,40.73
+Patna,Bihar,2002,42.5,29.18,29.13,7,41.39
+Patna,Bihar,2003,43.7,28.62,28.42,25,42.68
+Patna,Bihar,2004,44.1,28.53,28.46,18,41.66
+Patna,Bihar,2005,44.8,28.72,28.7,37,43.91
+Patna,Bihar,2006,41.1,28.63,28.5,7,40.78
+Patna,Bihar,2007,43.4,29.05,29.02,17,42.11
+Patna,Bihar,2008,42.5,28.6,28.49,13,41.01
+Patna,Bihar,2009,43.8,28.55,28.5,33,42.15
+Patna,Bihar,2010,44.9,29.41,29.38,52,43.08
+Patna,Bihar,2011,41.3,28.74,28.68,6,39.83
+Patna,Bihar,2012,44.8,28.77,28.45,34,43.16
+Patna,Bihar,2013,40.9,28.48,28.39,6,40.86
+Patna,Bihar,2014,41.9,28.54,28.42,24,42.56
+Patna,Bihar,2015,43.0,28.61,28.5,14,42.58
+Patna,Bihar,2016,42.6,28.95,28.89,24,42.42
+Patna,Bihar,2017,41.1,30.29,30.13,8,40.97
+Patna,Bihar,2018,41.7,29.65,29.3,10,40.52
+Patna,Bihar,2019,44.0,29.42,29.39,26,42.23
+Patna,Bihar,2020,41.1,29.63,29.61,2,41.16
+Patna,Bihar,2021,41.1,30.65,30.6,4,39.87
+Patna,Bihar,2022,41.5,29.26,28.95,6,40.89
+Patna,Bihar,2023,43.6,29.23,29.12,28,42.72
+Patna,Bihar,2024,42.8,30.99,30.5,28,42.08
+Patna,Bihar,2025,42.2,29.17,29.14,13,41.51
+Raipur,Chhattisgarh,1950,42.0,27.65,27.31,16,
+Raipur,Chhattisgarh,1951,40.2,27.28,26.94,1,42.98
+Raipur,Chhattisgarh,1952,39.9,28.57,28.29,0,43.69
+Raipur,Chhattisgarh,1953,42.0,27.1,27.03,6,41.63
+Raipur,Chhattisgarh,1954,45.4,26.94,26.86,59,41.42
+Raipur,Chhattisgarh,1955,45.9,27.13,27.05,52,43.9
+Raipur,Chhattisgarh,1956,45.9,27.02,26.99,42,44.14
+Raipur,Chhattisgarh,1957,44.0,26.74,26.58,61,42.04
+Raipur,Chhattisgarh,1958,45.1,27.28,27.21,59,43.79
+Raipur,Chhattisgarh,1959,45.7,27.19,27.12,49,44.12
+Raipur,Chhattisgarh,1960,45.6,27.3,27.11,60,44.06
+Raipur,Chhattisgarh,1961,43.7,26.78,26.73,43,42.88
+Raipur,Chhattisgarh,1962,44.5,27.33,27.32,30,43.45
+Raipur,Chhattisgarh,1963,44.3,27.12,26.93,28,43.03
+Raipur,Chhattisgarh,1964,44.6,26.97,26.88,63,43.14
+Raipur,Chhattisgarh,1965,43.9,26.9,26.8,28,42.64
+Raipur,Chhattisgarh,1966,44.3,27.18,27.08,33,45.36
+Raipur,Chhattisgarh,1967,44.9,27.06,27.03,39,44.7
+Raipur,Chhattisgarh,1968,44.9,28.15,28.11,41,43.99
+Raipur,Chhattisgarh,1969,45.3,27.41,27.17,40,44.76
+Raipur,Chhattisgarh,1970,46.4,27.44,27.17,36,45.06
+Raipur,Chhattisgarh,1971,41.5,26.59,26.4,9,41.42
+Raipur,Chhattisgarh,1972,44.4,27.2,27.09,53,44.3
+Raipur,Chhattisgarh,1973,46.4,26.87,26.77,60,45.55
+Raipur,Chhattisgarh,1974,43.7,27.21,27.18,51,44.11
+Raipur,Chhattisgarh,1975,45.3,26.67,26.64,71,43.88
+Raipur,Chhattisgarh,1976,43.7,26.99,26.84,41,42.82
+Raipur,Chhattisgarh,1977,44.0,28.75,28.46,34,43.46
+Raipur,Chhattisgarh,1978,45.7,27.05,26.78,45,44.38
+Raipur,Chhattisgarh,1979,45.1,27.39,27.27,61,44.23
+Raipur,Chhattisgarh,1980,44.7,27.13,26.93,53,44.82
+Raipur,Chhattisgarh,1981,44.0,26.83,26.75,47,44.06
+Raipur,Chhattisgarh,1982,42.5,27.22,27.1,31,42.18
+Raipur,Chhattisgarh,1983,44.1,27.57,27.45,37,43.62
+Raipur,Chhattisgarh,1984,46.0,27.52,26.85,45,45.0
+Raipur,Chhattisgarh,1985,44.1,26.72,26.67,53,43.46
+Raipur,Chhattisgarh,1986,44.2,26.78,26.48,51,43.46
+Raipur,Chhattisgarh,1987,43.7,27.31,27.23,45,42.85
+Raipur,Chhattisgarh,1988,46.5,27.13,27.05,47,45.58
+Raipur,Chhattisgarh,1989,45.8,26.82,26.7,51,45.25
+Raipur,Chhattisgarh,1990,43.2,26.88,26.69,19,42.62
+Raipur,Chhattisgarh,1991,44.2,27.87,27.85,40,44.46
+Raipur,Chhattisgarh,1992,43.3,27.05,27.05,50,43.55
+Raipur,Chhattisgarh,1993,44.9,27.53,27.49,50,44.36
+Raipur,Chhattisgarh,1994,44.3,27.37,26.83,37,44.27
+Raipur,Chhattisgarh,1995,45.5,27.59,27.36,25,44.38
+Raipur,Chhattisgarh,1996,44.0,27.15,27.07,45,43.97
+Raipur,Chhattisgarh,1997,43.5,26.67,26.56,32,43.85
+Raipur,Chhattisgarh,1998,45.9,27.34,27.2,35,45.32
+Raipur,Chhattisgarh,1999,44.8,27.27,27.17,51,44.33
+Raipur,Chhattisgarh,2000,44.3,26.96,26.86,35,43.75
+Raipur,Chhattisgarh,2001,44.9,26.84,26.79,28,44.05
+Raipur,Chhattisgarh,2002,45.3,26.95,26.9,52,44.43
+Raipur,Chhattisgarh,2003,45.7,26.58,26.5,57,45.71
+Raipur,Chhattisgarh,2004,43.3,27.09,26.93,37,43.31
+Raipur,Chhattisgarh,2005,44.7,27.55,27.44,46,44.75
+Raipur,Chhattisgarh,2006,43.1,27.06,26.99,29,43.15
+Raipur,Chhattisgarh,2007,43.4,27.25,27.08,37,43.65
+Raipur,Chhattisgarh,2008,42.4,26.94,26.89,46,42.55
+Raipur,Chhattisgarh,2009,44.6,26.94,26.89,68,44.86
+Raipur,Chhattisgarh,2010,46.6,27.81,27.36,64,44.29
+Raipur,Chhattisgarh,2011,41.8,27.05,27.04,24,42.66
+Raipur,Chhattisgarh,2012,44.8,26.8,26.66,32,45.42
+Raipur,Chhattisgarh,2013,45.2,26.88,26.61,35,45.33
+Raipur,Chhattisgarh,2014,44.6,27.13,26.88,32,44.05
+Raipur,Chhattisgarh,2015,44.8,27.03,26.98,21,44.67
+Raipur,Chhattisgarh,2016,44.1,27.47,27.29,47,43.31
+Raipur,Chhattisgarh,2017,44.2,28.49,27.87,50,44.35
+Raipur,Chhattisgarh,2018,42.4,29.12,28.89,21,42.84
+Raipur,Chhattisgarh,2019,43.4,27.39,27.27,44,44.93
+Raipur,Chhattisgarh,2020,42.1,27.82,27.77,10,44.28
+Raipur,Chhattisgarh,2021,40.6,27.41,27.25,1,40.78
+Raipur,Chhattisgarh,2022,43.1,27.35,27.01,38,43.79
+Raipur,Chhattisgarh,2023,42.4,28.05,28.02,31,42.95
+Raipur,Chhattisgarh,2024,45.1,27.73,27.28,28,44.19
+Raipur,Chhattisgarh,2025,41.5,27.41,27.32,7,43.44
+South East Delhi,Delhi,1950,45.9,28.44,28.41,65,
+South East Delhi,Delhi,1951,45.2,28.2,28.09,53,45.11
+South East Delhi,Delhi,1952,44.4,28.41,28.39,33,45.92
+South East Delhi,Delhi,1953,45.8,28.09,28.06,41,41.91
+South East Delhi,Delhi,1954,47.2,29.75,29.63,64,41.6
+South East Delhi,Delhi,1955,46.7,28.31,28.06,58,45.64
+South East Delhi,Delhi,1956,47.4,28.18,28.08,71,45.93
+South East Delhi,Delhi,1957,45.4,28.92,28.74,51,44.91
+South East Delhi,Delhi,1958,44.9,28.64,28.59,62,46.52
+South East Delhi,Delhi,1959,45.4,28.99,28.92,56,45.06
+South East Delhi,Delhi,1960,45.7,29.71,29.56,49,45.86
+South East Delhi,Delhi,1961,44.1,28.32,28.25,39,44.31
+South East Delhi,Delhi,1962,45.1,28.4,28.13,48,45.71
+South East Delhi,Delhi,1963,44.9,28.56,28.09,57,43.38
+South East Delhi,Delhi,1964,44.9,28.57,28.5,57,44.44
+South East Delhi,Delhi,1965,44.6,28.02,27.73,53,45.35
+South East Delhi,Delhi,1966,46.0,28.93,28.87,44,47.46
+South East Delhi,Delhi,1967,46.2,28.5,28.38,43,45.18
+South East Delhi,Delhi,1968,43.1,28.2,28.08,44,43.8
+South East Delhi,Delhi,1969,44.2,29.24,29.19,40,44.12
+South East Delhi,Delhi,1970,45.7,28.47,28.29,29,45.79
+South East Delhi,Delhi,1971,40.9,27.85,27.78,9,41.3
+South East Delhi,Delhi,1972,44.8,28.14,27.77,45,45.72
+South East Delhi,Delhi,1973,45.7,28.78,28.75,45,45.35
+South East Delhi,Delhi,1974,44.2,28.51,28.47,49,44.66
+South East Delhi,Delhi,1975,44.6,28.45,28.38,45,44.15
+South East Delhi,Delhi,1976,43.9,28.37,28.15,24,44.3
+South East Delhi,Delhi,1977,44.3,28.84,28.81,23,44.55
+South East Delhi,Delhi,1978,44.9,28.19,28.06,43,45.3
+South East Delhi,Delhi,1979,44.9,28.86,28.16,37,44.99
+South East Delhi,Delhi,1980,43.5,28.41,28.28,46,44.56
+South East Delhi,Delhi,1981,44.2,28.24,28.11,42,44.71
+South East Delhi,Delhi,1982,42.9,28.44,28.41,29,43.22
+South East Delhi,Delhi,1983,42.8,29.84,29.76,12,43.67
+South East Delhi,Delhi,1984,45.8,27.71,27.57,44,45.59
+South East Delhi,Delhi,1985,43.8,28.67,28.63,45,44.6
+South East Delhi,Delhi,1986,44.5,28.39,28.28,26,44.86
+South East Delhi,Delhi,1987,45.0,27.85,27.57,59,44.94
+South East Delhi,Delhi,1988,46.2,28.44,28.34,45,46.29
+South East Delhi,Delhi,1989,43.5,28.92,28.54,32,43.76
+South East Delhi,Delhi,1990,43.1,28.22,28.14,36,43.85
+South East Delhi,Delhi,1991,43.4,28.13,27.93,47,42.65
+South East Delhi,Delhi,1992,45.0,28.58,28.52,30,44.79
+South East Delhi,Delhi,1993,45.6,28.24,28.11,40,44.76
+South East Delhi,Delhi,1994,44.9,28.15,28.02,36,45.92
+South East Delhi,Delhi,1995,46.2,28.58,28.1,48,47.03
+South East Delhi,Delhi,1996,43.7,28.64,28.47,22,43.72
+South East Delhi,Delhi,1997,43.0,28.38,28.34,11,42.87
+South East Delhi,Delhi,1998,46.9,28.83,28.76,42,46.24
+South East Delhi,Delhi,1999,43.7,27.97,27.88,44,44.71
+South East Delhi,Delhi,2000,43.4,28.22,27.96,29,42.07
+South East Delhi,Delhi,2001,44.7,28.35,28.31,21,42.98
+South East Delhi,Delhi,2002,45.9,28.16,27.84,58,44.61
+South East Delhi,Delhi,2003,45.2,28.72,28.63,33,45.3
+South East Delhi,Delhi,2004,44.5,28.04,27.96,34,44.89
+South East Delhi,Delhi,2005,44.7,28.54,28.28,39,46.03
+South East Delhi,Delhi,2006,44.5,28.28,28.25,26,43.34
+South East Delhi,Delhi,2007,45.3,28.63,28.47,29,44.85
+South East Delhi,Delhi,2008,42.7,28.77,28.71,15,43.31
+South East Delhi,Delhi,2009,43.8,27.95,27.86,44,44.7
+South East Delhi,Delhi,2010,45.6,28.61,28.56,63,45.27
+South East Delhi,Delhi,2011,43.0,28.2,28.1,28,43.29
+South East Delhi,Delhi,2012,44.6,28.2,27.94,43,45.89
+South East Delhi,Delhi,2013,44.5,28.17,28.1,24,45.37
+South East Delhi,Delhi,2014,44.7,28.36,27.87,31,46.04
+South East Delhi,Delhi,2015,44.0,28.39,28.31,27,44.95
+South East Delhi,Delhi,2016,43.1,28.51,28.47,26,44.95
+South East Delhi,Delhi,2017,43.8,29.8,29.7,25,44.92
+South East Delhi,Delhi,2018,42.9,29.91,29.74,24,45.0
+South East Delhi,Delhi,2019,44.0,29.3,29.18,36,45.94
+South East Delhi,Delhi,2020,44.4,28.77,28.52,12,45.99
+South East Delhi,Delhi,2021,42.9,28.7,28.66,13,43.15
+South East Delhi,Delhi,2022,45.4,28.44,28.11,46,44.91
+South East Delhi,Delhi,2023,43.9,29.21,29.0,14,44.14
+South East Delhi,Delhi,2024,46.2,29.47,29.18,41,46.9
+South East Delhi,Delhi,2025,43.1,28.49,28.25,26,43.41
+Ahmedabad,Gujarat,1950,44.4,27.54,27.5,51,
+Ahmedabad,Gujarat,1951,42.6,27.13,27.11,34,41.94
+Ahmedabad,Gujarat,1952,44.0,27.23,27.0,51,41.75
+Ahmedabad,Gujarat,1953,42.2,28.07,27.96,31,40.12
+Ahmedabad,Gujarat,1954,45.4,28.0,27.65,64,39.9
+Ahmedabad,Gujarat,1955,46.9,27.75,27.71,69,43.76
+Ahmedabad,Gujarat,1956,45.9,27.43,27.14,63,42.96
+Ahmedabad,Gujarat,1957,43.5,27.72,27.7,65,40.98
+Ahmedabad,Gujarat,1958,46.0,27.94,27.61,70,42.89
+Ahmedabad,Gujarat,1959,45.6,27.86,27.44,77,43.14
+Ahmedabad,Gujarat,1960,44.8,27.95,27.73,53,44.28
+Ahmedabad,Gujarat,1961,43.6,27.95,27.73,49,42.62
+Ahmedabad,Gujarat,1962,44.4,27.97,27.63,45,42.77
+Ahmedabad,Gujarat,1963,44.8,28.02,27.79,49,42.24
+Ahmedabad,Gujarat,1964,45.1,28.41,28.31,65,42.84
+Ahmedabad,Gujarat,1965,43.8,27.45,27.34,59,41.42
+Ahmedabad,Gujarat,1966,45.2,27.39,27.1,53,43.05
+Ahmedabad,Gujarat,1967,44.9,27.77,27.6,51,43.55
+Ahmedabad,Gujarat,1968,43.6,27.47,27.23,56,40.27
+Ahmedabad,Gujarat,1969,43.7,27.68,27.32,60,42.89
+Ahmedabad,Gujarat,1970,44.7,27.62,27.56,53,44.27
+Ahmedabad,Gujarat,1971,43.3,27.25,27.22,42,42.49
+Ahmedabad,Gujarat,1972,45.0,27.31,26.95,46,43.8
+Ahmedabad,Gujarat,1973,44.7,27.54,27.5,67,43.13
+Ahmedabad,Gujarat,1974,42.7,27.4,27.15,65,41.55
+Ahmedabad,Gujarat,1975,43.5,27.59,27.42,57,41.48
+Ahmedabad,Gujarat,1976,42.8,27.48,27.13,29,41.4
+Ahmedabad,Gujarat,1977,44.3,28.13,28.04,50,42.58
+Ahmedabad,Gujarat,1978,43.2,27.59,27.21,41,41.66
+Ahmedabad,Gujarat,1979,43.9,28.01,27.86,50,43.91
+Ahmedabad,Gujarat,1980,43.6,28.09,27.95,60,42.52
+Ahmedabad,Gujarat,1981,43.1,27.97,27.87,61,42.98
+Ahmedabad,Gujarat,1982,41.5,27.32,27.15,22,41.04
+Ahmedabad,Gujarat,1983,43.5,28.67,28.58,42,42.56
+Ahmedabad,Gujarat,1984,43.8,27.77,27.47,53,42.31
+Ahmedabad,Gujarat,1985,43.9,26.92,26.86,57,42.21
+Ahmedabad,Gujarat,1986,43.9,27.9,27.5,71,41.54
+Ahmedabad,Gujarat,1987,43.6,28.1,27.97,55,43.5
+Ahmedabad,Gujarat,1988,45.7,28.2,27.58,56,43.73
+Ahmedabad,Gujarat,1989,44.1,27.97,27.87,39,42.45
+Ahmedabad,Gujarat,1990,43.4,27.6,27.16,36,42.13
+Ahmedabad,Gujarat,1991,44.6,28.72,28.44,52,45.05
+Ahmedabad,Gujarat,1992,43.5,28.23,27.57,56,42.09
+Ahmedabad,Gujarat,1993,43.8,27.76,27.65,51,42.61
+Ahmedabad,Gujarat,1994,44.7,27.92,27.62,45,43.0
+Ahmedabad,Gujarat,1995,44.4,27.93,27.37,47,42.98
+Ahmedabad,Gujarat,1996,43.5,28.25,27.63,51,42.39
+Ahmedabad,Gujarat,1997,43.2,27.67,27.59,22,40.93
+Ahmedabad,Gujarat,1998,44.3,28.39,28.23,63,43.26
+Ahmedabad,Gujarat,1999,42.9,27.21,27.06,33,41.86
+Ahmedabad,Gujarat,2000,42.9,28.17,28.05,55,41.57
+Ahmedabad,Gujarat,2001,43.8,27.35,27.06,29,42.21
+Ahmedabad,Gujarat,2002,45.3,27.64,27.22,52,44.78
+Ahmedabad,Gujarat,2003,44.0,27.76,27.6,57,42.87
+Ahmedabad,Gujarat,2004,43.6,27.58,27.42,48,44.2
+Ahmedabad,Gujarat,2005,43.4,28.0,27.93,46,42.78
+Ahmedabad,Gujarat,2006,43.4,28.32,28.26,26,42.25
+Ahmedabad,Gujarat,2007,42.6,28.39,28.15,44,42.29
+Ahmedabad,Gujarat,2008,42.6,27.84,27.7,33,41.48
+Ahmedabad,Gujarat,2009,43.2,27.77,27.44,47,43.12
+Ahmedabad,Gujarat,2010,45.3,28.1,27.87,67,43.85
+Ahmedabad,Gujarat,2011,42.4,27.92,27.73,35,42.03
+Ahmedabad,Gujarat,2012,42.1,27.97,27.91,31,40.81
+Ahmedabad,Gujarat,2013,43.6,27.95,27.73,34,41.6
+Ahmedabad,Gujarat,2014,43.3,27.74,27.39,35,42.33
+Ahmedabad,Gujarat,2015,43.6,27.57,27.23,47,42.83
+Ahmedabad,Gujarat,2016,46.2,27.87,27.78,45,43.65
+Ahmedabad,Gujarat,2017,43.6,28.54,28.32,64,43.76
+Ahmedabad,Gujarat,2018,44.3,28.51,28.2,65,43.66
+Ahmedabad,Gujarat,2019,44.3,28.41,28.4,62,43.91
+Ahmedabad,Gujarat,2020,43.9,28.69,28.59,49,42.39
+Ahmedabad,Gujarat,2021,42.9,28.46,28.33,48,41.24
+Ahmedabad,Gujarat,2022,45.1,28.28,28.01,79,42.87
+Ahmedabad,Gujarat,2023,44.0,29.23,29.17,41,42.43
+Ahmedabad,Gujarat,2024,46.2,28.46,28.23,66,43.42
+Ahmedabad,Gujarat,2025,44.5,28.9,28.58,56,43.01
+Gandhinagar,Gujarat,1950,44.4,27.22,27.19,51,
+Gandhinagar,Gujarat,1951,41.8,27.05,26.94,22,42.81
+Gandhinagar,Gujarat,1952,43.5,27.32,27.13,43,41.49
+Gandhinagar,Gujarat,1953,42.1,27.98,27.87,23,39.8
+Gandhinagar,Gujarat,1954,45.0,28.12,27.77,58,40.05
+Gandhinagar,Gujarat,1955,46.2,27.44,27.42,52,43.72
+Gandhinagar,Gujarat,1956,45.4,27.36,27.35,58,42.46
+Gandhinagar,Gujarat,1957,42.9,27.69,27.63,58,40.89
+Gandhinagar,Gujarat,1958,45.5,28.57,28.51,64,43.44
+Gandhinagar,Gujarat,1959,44.7,27.77,27.51,67,41.86
+Gandhinagar,Gujarat,1960,44.3,27.85,27.68,37,43.26
+Gandhinagar,Gujarat,1961,43.2,28.41,28.31,36,42.13
+Gandhinagar,Gujarat,1962,45.0,27.9,27.69,32,42.87
+Gandhinagar,Gujarat,1963,44.4,27.96,27.78,39,42.15
+Gandhinagar,Gujarat,1964,44.8,28.45,28.4,58,42.75
+Gandhinagar,Gujarat,1965,43.2,27.35,27.07,46,40.86
+Gandhinagar,Gujarat,1966,44.4,27.02,26.95,45,42.36
+Gandhinagar,Gujarat,1967,44.2,27.41,27.21,34,43.31
+Gandhinagar,Gujarat,1968,42.7,27.32,27.2,41,40.73
+Gandhinagar,Gujarat,1969,43.6,27.94,27.77,57,42.62
+Gandhinagar,Gujarat,1970,45.9,27.66,27.63,52,44.56
+Gandhinagar,Gujarat,1971,42.4,27.39,27.39,28,41.91
+Gandhinagar,Gujarat,1972,44.5,27.59,27.31,33,43.76
+Gandhinagar,Gujarat,1973,44.7,27.66,27.61,57,43.68
+Gandhinagar,Gujarat,1974,42.0,27.42,27.04,31,40.96
+Gandhinagar,Gujarat,1975,42.9,27.94,27.7,41,41.1
+Gandhinagar,Gujarat,1976,42.2,27.51,27.42,16,40.85
+Gandhinagar,Gujarat,1977,43.4,28.55,28.51,33,42.42
+Gandhinagar,Gujarat,1978,42.3,27.79,27.4,30,41.9
+Gandhinagar,Gujarat,1979,43.2,28.24,28.04,31,42.84
+Gandhinagar,Gujarat,1980,42.6,27.98,27.67,42,41.98
+Gandhinagar,Gujarat,1981,42.3,27.72,27.6,51,42.49
+Gandhinagar,Gujarat,1982,41.0,27.5,27.3,5,40.61
+Gandhinagar,Gujarat,1983,43.0,28.56,28.47,22,41.26
+Gandhinagar,Gujarat,1984,43.5,27.86,27.66,44,42.51
+Gandhinagar,Gujarat,1985,43.7,26.63,26.49,37,42.87
+Gandhinagar,Gujarat,1986,43.3,28.44,28.32,56,41.46
+Gandhinagar,Gujarat,1987,43.5,27.95,27.77,45,42.64
+Gandhinagar,Gujarat,1988,44.9,28.17,27.64,51,43.92
+Gandhinagar,Gujarat,1989,43.5,27.83,27.7,30,43.04
+Gandhinagar,Gujarat,1990,43.2,27.91,27.39,20,41.98
+Gandhinagar,Gujarat,1991,44.1,28.78,28.19,31,43.96
+Gandhinagar,Gujarat,1992,42.8,28.17,27.79,39,41.73
+Gandhinagar,Gujarat,1993,43.1,27.89,27.77,42,41.84
+Gandhinagar,Gujarat,1994,44.1,28.23,28.19,40,42.9
+Gandhinagar,Gujarat,1995,43.8,28.0,27.46,39,43.33
+Gandhinagar,Gujarat,1996,43.3,27.67,27.51,50,42.01
+Gandhinagar,Gujarat,1997,42.3,27.71,27.59,15,40.75
+Gandhinagar,Gujarat,1998,44.1,28.14,28.01,49,42.98
+Gandhinagar,Gujarat,1999,42.3,27.75,27.6,26,41.61
+Gandhinagar,Gujarat,2000,42.3,28.12,28.11,36,41.4
+Gandhinagar,Gujarat,2001,42.9,27.39,27.31,22,42.21
+Gandhinagar,Gujarat,2002,45.2,27.76,27.5,42,43.98
+Gandhinagar,Gujarat,2003,44.0,27.6,27.51,47,42.39
+Gandhinagar,Gujarat,2004,43.9,27.64,27.59,33,43.44
+Gandhinagar,Gujarat,2005,42.5,27.97,27.9,22,42.68
+Gandhinagar,Gujarat,2006,42.9,28.04,27.85,17,42.4
+Gandhinagar,Gujarat,2007,41.9,28.45,28.4,24,42.14
+Gandhinagar,Gujarat,2008,41.4,27.69,27.66,5,41.71
+Gandhinagar,Gujarat,2009,42.8,27.57,27.35,24,42.85
+Gandhinagar,Gujarat,2010,45.8,28.14,27.92,63,44.17
+Gandhinagar,Gujarat,2011,41.8,28.23,28.19,21,42.3
+Gandhinagar,Gujarat,2012,41.3,27.66,27.61,11,40.47
+Gandhinagar,Gujarat,2013,42.8,27.83,27.69,21,41.74
+Gandhinagar,Gujarat,2014,42.0,27.84,27.57,28,42.31
+Gandhinagar,Gujarat,2015,42.4,27.55,27.54,38,42.84
+Gandhinagar,Gujarat,2016,45.6,28.0,27.92,38,44.54
+Gandhinagar,Gujarat,2017,42.5,28.49,28.4,48,43.01
+Gandhinagar,Gujarat,2018,43.5,27.63,27.63,51,43.65
+Gandhinagar,Gujarat,2019,43.2,28.38,28.23,32,43.36
+Gandhinagar,Gujarat,2020,43.3,28.26,28.25,44,42.14
+Gandhinagar,Gujarat,2021,42.6,28.23,28.19,33,41.07
+Gandhinagar,Gujarat,2022,44.9,27.86,27.75,79,43.31
+Gandhinagar,Gujarat,2023,43.9,28.39,28.3,29,42.5
+Gandhinagar,Gujarat,2024,46.2,28.46,28.38,61,42.86
+Gandhinagar,Gujarat,2025,43.8,28.85,28.35,45,41.69
+Jamnagar,Gujarat,1950,40.4,26.84,26.85,3,
+Jamnagar,Gujarat,1951,39.8,27.46,27.33,0,37.83
+Jamnagar,Gujarat,1952,40.1,26.95,26.8,1,37.64
+Jamnagar,Gujarat,1953,38.7,27.09,27.09,0,35.92
+Jamnagar,Gujarat,1954,40.4,27.59,27.58,1,35.69
+Jamnagar,Gujarat,1955,44.5,27.34,27.28,12,39.99
+Jamnagar,Gujarat,1956,41.1,27.21,27.06,3,39.16
+Jamnagar,Gujarat,1957,42.3,27.2,26.91,2,37.28
+Jamnagar,Gujarat,1958,40.7,27.84,27.63,3,38.63
+Jamnagar,Gujarat,1959,43.9,27.5,27.47,8,39.07
+Jamnagar,Gujarat,1960,42.3,28.34,28.32,4,39.76
+Jamnagar,Gujarat,1961,39.8,28.16,28.13,0,38.9
+Jamnagar,Gujarat,1962,39.8,27.81,27.73,0,38.25
+Jamnagar,Gujarat,1963,39.1,26.96,26.71,0,38.08
+Jamnagar,Gujarat,1964,40.2,27.32,27.23,1,38.29
+Jamnagar,Gujarat,1965,40.1,26.75,26.73,1,36.85
+Jamnagar,Gujarat,1966,43.1,27.25,27.23,6,39.57
+Jamnagar,Gujarat,1967,41.7,27.97,27.96,5,38.84
+Jamnagar,Gujarat,1968,38.4,26.82,26.6,0,36.95
+Jamnagar,Gujarat,1969,38.9,27.08,26.71,0,38.61
+Jamnagar,Gujarat,1970,39.5,26.88,26.78,0,37.72
+Jamnagar,Gujarat,1971,39.5,27.48,27.33,0,38.32
+Jamnagar,Gujarat,1972,39.6,27.63,27.6,0,38.61
+Jamnagar,Gujarat,1973,40.3,27.65,27.37,2,38.52
+Jamnagar,Gujarat,1974,39.5,26.72,26.48,0,38.23
+Jamnagar,Gujarat,1975,38.8,27.09,27.09,0,37.34
+Jamnagar,Gujarat,1976,37.8,27.4,27.14,0,36.68
+Jamnagar,Gujarat,1977,40.8,27.82,27.79,1,38.59
+Jamnagar,Gujarat,1978,38.6,27.35,27.05,0,37.21
+Jamnagar,Gujarat,1979,40.0,28.14,27.63,1,40.13
+Jamnagar,Gujarat,1980,40.6,27.85,27.74,2,38.26
+Jamnagar,Gujarat,1981,39.2,27.34,27.28,0,38.2
+Jamnagar,Gujarat,1982,38.6,27.53,27.51,0,37.83
+Jamnagar,Gujarat,1983,40.4,28.0,27.98,1,38.52
+Jamnagar,Gujarat,1984,40.2,27.26,26.94,2,38.68
+Jamnagar,Gujarat,1985,40.7,26.87,26.86,1,37.23
+Jamnagar,Gujarat,1986,41.5,27.56,27.1,2,37.87
+Jamnagar,Gujarat,1987,41.8,27.51,27.05,3,39.65
+Jamnagar,Gujarat,1988,40.6,27.94,27.89,2,38.48
+Jamnagar,Gujarat,1989,40.0,27.09,26.59,1,38.38
+Jamnagar,Gujarat,1990,38.8,27.4,27.08,0,37.14
+Jamnagar,Gujarat,1991,40.6,27.64,27.2,2,40.01
+Jamnagar,Gujarat,1992,39.2,27.52,27.42,0,37.25
+Jamnagar,Gujarat,1993,39.8,27.21,27.15,0,37.23
+Jamnagar,Gujarat,1994,40.7,27.82,27.23,2,39.15
+Jamnagar,Gujarat,1995,39.7,27.25,27.19,0,39.65
+Jamnagar,Gujarat,1996,40.0,28.05,27.75,1,38.35
+Jamnagar,Gujarat,1997,41.2,27.83,27.75,1,38.38
+Jamnagar,Gujarat,1998,40.4,28.2,28.19,2,39.29
+Jamnagar,Gujarat,1999,39.9,26.71,26.73,0,38.37
+Jamnagar,Gujarat,2000,40.2,27.64,27.26,1,37.85
+Jamnagar,Gujarat,2001,39.7,27.13,27.05,0,37.88
+Jamnagar,Gujarat,2002,41.3,27.23,27.04,1,40.59
+Jamnagar,Gujarat,2003,40.9,27.8,27.79,3,38.02
+Jamnagar,Gujarat,2004,40.1,27.54,27.42,2,39.89
+Jamnagar,Gujarat,2005,40.2,27.32,27.29,2,40.5
+Jamnagar,Gujarat,2006,40.0,27.38,27.31,1,37.42
+Jamnagar,Gujarat,2007,38.1,29.19,29.17,0,38.88
+Jamnagar,Gujarat,2008,38.9,27.65,27.57,0,38.13
+Jamnagar,Gujarat,2009,41.5,27.85,27.79,2,40.51
+Jamnagar,Gujarat,2010,40.8,27.88,27.84,2,39.43
+Jamnagar,Gujarat,2011,39.0,27.43,27.24,0,38.87
+Jamnagar,Gujarat,2012,37.6,27.35,27.35,0,37.62
+Jamnagar,Gujarat,2013,39.2,28.16,28.14,0,37.63
+Jamnagar,Gujarat,2014,39.7,27.47,27.2,0,38.29
+Jamnagar,Gujarat,2015,39.6,27.59,27.59,0,38.56
+Jamnagar,Gujarat,2016,39.0,27.87,27.77,0,39.11
+Jamnagar,Gujarat,2017,41.3,27.92,27.52,7,40.98
+Jamnagar,Gujarat,2018,40.7,28.31,27.93,9,38.96
+Jamnagar,Gujarat,2019,41.0,27.76,27.67,6,40.02
+Jamnagar,Gujarat,2020,42.0,28.2,28.14,8,39.48
+Jamnagar,Gujarat,2021,41.4,27.67,27.58,1,38.84
+Jamnagar,Gujarat,2022,41.5,28.13,27.92,13,38.85
+Jamnagar,Gujarat,2023,41.0,27.87,27.77,4,39.38
+Jamnagar,Gujarat,2024,41.7,28.62,28.31,8,38.84
+Jamnagar,Gujarat,2025,41.7,28.28,28.0,15,39.92
+Gurugram,Haryana,1950,45.6,28.26,28.22,65,
+Gurugram,Haryana,1951,45.4,28.16,28.07,57,45.21
+Gurugram,Haryana,1952,44.6,27.78,27.75,38,45.9
+Gurugram,Haryana,1953,45.6,28.16,28.12,42,42.23
+Gurugram,Haryana,1954,47.5,27.83,27.73,63,41.91
+Gurugram,Haryana,1955,46.6,27.69,27.61,60,45.73
+Gurugram,Haryana,1956,47.2,27.99,27.93,71,45.98
+Gurugram,Haryana,1957,45.2,28.5,28.37,52,45.47
+Gurugram,Haryana,1958,44.8,28.55,28.5,66,46.58
+Gurugram,Haryana,1959,45.3,28.59,28.56,57,45.36
+Gurugram,Haryana,1960,45.8,28.65,28.34,50,46.2
+Gurugram,Haryana,1961,44.1,28.61,28.55,42,44.68
+Gurugram,Haryana,1962,45.2,28.21,27.93,53,45.82
+Gurugram,Haryana,1963,45.4,28.36,28.03,63,43.45
+Gurugram,Haryana,1964,45.1,30.1,30.02,61,44.48
+Gurugram,Haryana,1965,44.6,27.75,27.44,54,45.8
+Gurugram,Haryana,1966,45.8,28.64,28.57,46,47.64
+Gurugram,Haryana,1967,46.1,28.04,27.91,44,45.4
+Gurugram,Haryana,1968,43.8,28.14,28.08,51,44.03
+Gurugram,Haryana,1969,44.1,28.22,28.1,43,43.77
+Gurugram,Haryana,1970,45.8,28.3,28.1,31,45.05
+Gurugram,Haryana,1971,41.5,27.65,27.54,11,42.08
+Gurugram,Haryana,1972,44.9,27.98,27.66,45,44.88
+Gurugram,Haryana,1973,45.8,28.4,28.37,49,45.53
+Gurugram,Haryana,1974,44.1,28.34,28.25,51,44.06
+Gurugram,Haryana,1975,44.5,28.34,28.24,43,43.66
+Gurugram,Haryana,1976,43.8,28.17,27.93,26,44.4
+Gurugram,Haryana,1977,44.4,28.95,28.91,25,45.19
+Gurugram,Haryana,1978,45.2,28.17,27.84,44,45.59
+Gurugram,Haryana,1979,45.3,28.96,28.27,40,45.44
+Gurugram,Haryana,1980,43.5,28.24,28.11,50,44.55
+Gurugram,Haryana,1981,44.2,28.03,27.65,45,45.11
+Gurugram,Haryana,1982,42.8,28.39,28.34,30,43.94
+Gurugram,Haryana,1983,42.4,29.45,29.34,12,43.35
+Gurugram,Haryana,1984,45.7,27.9,27.87,47,46.1
+Gurugram,Haryana,1985,44.1,28.09,28.06,46,44.8
+Gurugram,Haryana,1986,44.2,28.42,27.93,27,44.9
+Gurugram,Haryana,1987,45.4,27.97,27.84,57,45.45
+Gurugram,Haryana,1988,45.8,28.13,28.05,43,46.13
+Gurugram,Haryana,1989,43.9,27.93,27.35,34,44.58
+Gurugram,Haryana,1990,43.3,27.98,27.82,37,43.7
+Gurugram,Haryana,1991,43.6,29.0,28.83,50,43.44
+Gurugram,Haryana,1992,45.1,28.13,28.05,35,44.78
+Gurugram,Haryana,1993,45.7,28.07,27.93,39,46.28
+Gurugram,Haryana,1994,44.8,27.88,27.82,35,46.07
+Gurugram,Haryana,1995,46.0,28.41,27.83,49,46.62
+Gurugram,Haryana,1996,44.4,28.31,28.11,23,44.54
+Gurugram,Haryana,1997,42.9,28.23,28.17,12,43.37
+Gurugram,Haryana,1998,46.9,29.04,28.61,45,45.93
+Gurugram,Haryana,1999,44.0,28.01,27.99,49,45.08
+Gurugram,Haryana,2000,43.3,27.94,27.75,38,42.5
+Gurugram,Haryana,2001,44.9,28.26,28.2,25,44.85
+Gurugram,Haryana,2002,46.0,27.98,27.58,61,45.56
+Gurugram,Haryana,2003,45.4,28.78,28.75,35,46.35
+Gurugram,Haryana,2004,44.7,27.92,27.82,36,45.09
+Gurugram,Haryana,2005,44.7,28.86,28.73,40,45.43
+Gurugram,Haryana,2006,44.6,28.21,28.12,36,44.89
+Gurugram,Haryana,2007,45.4,28.3,28.02,42,45.91
+Gurugram,Haryana,2008,42.6,28.04,27.92,15,44.34
+Gurugram,Haryana,2009,43.8,27.98,27.84,48,44.85
+Gurugram,Haryana,2010,46.0,28.54,28.37,64,46.04
+Gurugram,Haryana,2011,43.3,28.12,28.03,29,44.3
+Gurugram,Haryana,2012,44.8,28.2,27.81,46,46.43
+Gurugram,Haryana,2013,44.8,28.51,28.47,32,46.01
+Gurugram,Haryana,2014,44.7,28.11,27.66,32,46.98
+Gurugram,Haryana,2015,44.4,27.95,27.83,28,45.25
+Gurugram,Haryana,2016,44.1,28.56,28.54,28,45.71
+Gurugram,Haryana,2017,43.9,28.29,28.11,25,45.36
+Gurugram,Haryana,2018,42.2,29.39,28.91,21,45.2
+Gurugram,Haryana,2019,44.1,28.67,28.48,31,46.78
+Gurugram,Haryana,2020,44.2,29.61,29.52,14,46.44
+Gurugram,Haryana,2021,42.2,28.88,28.41,10,43.78
+Gurugram,Haryana,2022,45.2,28.52,28.38,51,45.2
+Gurugram,Haryana,2023,43.0,29.12,28.87,8,44.01
+Gurugram,Haryana,2024,45.2,29.48,29.24,34,47.33
+Gurugram,Haryana,2025,41.7,28.48,28.43,18,44.64
+Panchkula,Haryana,1950,44.5,27.45,27.29,42,
+Panchkula,Haryana,1951,43.4,27.94,27.89,24,41.7
+Panchkula,Haryana,1952,43.9,26.84,26.82,17,42.59
+Panchkula,Haryana,1953,43.4,27.73,27.71,19,39.59
+Panchkula,Haryana,1954,44.2,27.83,27.71,33,39.17
+Panchkula,Haryana,1955,44.7,27.23,27.07,27,43.0
+Panchkula,Haryana,1956,45.0,27.69,27.64,42,42.72
+Panchkula,Haryana,1957,43.4,28.04,27.83,32,41.58
+Panchkula,Haryana,1958,43.8,28.05,28.02,27,43.28
+Panchkula,Haryana,1959,44.0,28.23,28.16,28,41.98
+Panchkula,Haryana,1960,44.8,28.37,28.34,37,42.66
+Panchkula,Haryana,1961,43.6,27.97,27.87,18,41.65
+Panchkula,Haryana,1962,44.1,28.01,27.83,25,42.13
+Panchkula,Haryana,1963,43.2,27.38,27.23,18,39.83
+Panchkula,Haryana,1964,44.4,28.44,28.33,32,41.01
+Panchkula,Haryana,1965,43.9,27.03,27.01,34,42.3
+Panchkula,Haryana,1966,45.4,27.94,27.53,33,44.14
+Panchkula,Haryana,1967,43.6,28.23,28.16,27,42.57
+Panchkula,Haryana,1968,41.9,27.43,27.39,7,41.04
+Panchkula,Haryana,1969,42.6,27.35,27.2,27,42.21
+Panchkula,Haryana,1970,44.2,28.3,28.0,16,43.21
+Panchkula,Haryana,1971,38.6,27.39,27.27,0,37.67
+Panchkula,Haryana,1972,44.9,28.24,28.09,32,43.54
+Panchkula,Haryana,1973,44.3,27.88,27.81,28,42.78
+Panchkula,Haryana,1974,41.7,27.95,27.89,11,42.06
+Panchkula,Haryana,1975,43.0,27.57,27.49,16,42.41
+Panchkula,Haryana,1976,43.0,27.19,27.14,11,42.32
+Panchkula,Haryana,1977,42.0,28.09,28.05,7,41.33
+Panchkula,Haryana,1978,43.6,27.69,27.64,30,43.23
+Panchkula,Haryana,1979,42.3,28.72,28.61,10,41.92
+Panchkula,Haryana,1980,42.3,27.91,27.84,21,41.39
+Panchkula,Haryana,1981,43.3,27.69,27.6,11,41.9
+Panchkula,Haryana,1982,41.1,27.59,27.57,16,40.18
+Panchkula,Haryana,1983,42.6,27.44,27.39,10,41.29
+Panchkula,Haryana,1984,45.0,27.97,27.52,28,43.2
+Panchkula,Haryana,1985,42.8,27.36,27.33,27,41.65
+Panchkula,Haryana,1986,43.3,27.57,27.49,8,41.47
+Panchkula,Haryana,1987,43.5,27.42,27.1,23,41.13
+Panchkula,Haryana,1988,45.5,27.94,27.89,30,43.69
+Panchkula,Haryana,1989,42.4,27.46,27.33,12,40.82
+Panchkula,Haryana,1990,41.8,28.2,28.11,14,40.52
+Panchkula,Haryana,1991,41.3,28.3,28.08,10,39.97
+Panchkula,Haryana,1992,43.2,27.39,27.37,16,41.32
+Panchkula,Haryana,1993,44.1,27.34,27.19,25,41.55
+Panchkula,Haryana,1994,44.1,27.87,27.73,27,42.48
+Panchkula,Haryana,1995,45.0,27.85,27.69,29,43.59
+Panchkula,Haryana,1996,41.0,27.5,27.45,6,41.16
+Panchkula,Haryana,1997,40.9,27.44,27.43,1,39.3
+Panchkula,Haryana,1998,44.2,28.13,27.86,17,42.52
+Panchkula,Haryana,1999,42.4,27.51,27.34,17,40.51
+Panchkula,Haryana,2000,42.0,27.52,27.38,13,39.61
+Panchkula,Haryana,2001,42.2,27.67,27.54,6,41.95
+Panchkula,Haryana,2002,43.0,27.64,27.19,19,41.07
+Panchkula,Haryana,2003,44.7,27.6,27.54,22,42.42
+Panchkula,Haryana,2004,44.5,27.14,26.85,19,41.49
+Panchkula,Haryana,2005,43.9,27.69,27.63,16,42.28
+Panchkula,Haryana,2006,42.4,28.09,28.05,9,40.61
+Panchkula,Haryana,2007,44.9,27.71,27.56,14,42.26
+Panchkula,Haryana,2008,42.3,27.85,27.76,6,41.03
+Panchkula,Haryana,2009,42.5,27.85,27.8,24,42.03
+Panchkula,Haryana,2010,43.1,28.22,27.97,19,43.06
+Panchkula,Haryana,2011,40.9,27.56,27.44,4,40.39
+Panchkula,Haryana,2012,43.9,28.03,27.81,25,43.82
+Panchkula,Haryana,2013,43.1,27.81,27.7,14,43.15
+Panchkula,Haryana,2014,43.9,27.78,27.69,18,43.27
+Panchkula,Haryana,2015,41.8,27.66,27.58,17,40.96
+Panchkula,Haryana,2016,42.4,28.09,27.92,13,41.48
+Panchkula,Haryana,2017,44.3,28.98,28.87,9,42.83
+Panchkula,Haryana,2018,42.2,28.4,28.3,13,41.7
+Panchkula,Haryana,2019,43.0,28.58,28.47,15,42.79
+Panchkula,Haryana,2020,42.3,28.79,28.3,7,41.84
+Panchkula,Haryana,2021,41.3,28.97,28.82,6,40.07
+Panchkula,Haryana,2022,43.2,28.63,28.52,26,42.2
+Panchkula,Haryana,2023,41.9,28.76,28.63,5,41.08
+Panchkula,Haryana,2024,44.4,29.0,28.73,32,42.32
+Panchkula,Haryana,2025,43.8,28.46,28.28,18,39.92
+Sonipat,Haryana,1950,46.1,28.33,28.27,66,
+Sonipat,Haryana,1951,45.2,28.26,28.16,60,44.24
+Sonipat,Haryana,1952,45.1,28.22,28.19,33,45.53
+Sonipat,Haryana,1953,45.8,28.77,28.71,43,41.89
+Sonipat,Haryana,1954,46.8,30.13,30.0,57,41.39
+Sonipat,Haryana,1955,46.9,27.92,27.82,58,45.16
+Sonipat,Haryana,1956,47.6,28.32,28.24,70,45.39
+Sonipat,Haryana,1957,45.8,28.91,28.64,45,43.91
+Sonipat,Haryana,1958,45.2,28.76,28.55,59,45.47
+Sonipat,Haryana,1959,45.6,29.56,29.48,57,44.11
+Sonipat,Haryana,1960,46.0,29.3,29.08,52,45.24
+Sonipat,Haryana,1961,44.7,28.67,28.59,40,43.85
+Sonipat,Haryana,1962,45.2,28.48,28.19,51,45.1
+Sonipat,Haryana,1963,45.1,28.56,28.29,63,42.5
+Sonipat,Haryana,1964,45.3,29.44,29.37,61,43.65
+Sonipat,Haryana,1965,45.1,27.85,27.55,53,44.34
+Sonipat,Haryana,1966,45.9,28.57,28.38,44,46.78
+Sonipat,Haryana,1967,46.1,28.4,28.28,41,44.4
+Sonipat,Haryana,1968,42.9,28.39,28.31,38,43.52
+Sonipat,Haryana,1969,44.4,28.85,28.69,36,43.81
+Sonipat,Haryana,1970,45.6,29.18,29.11,28,45.06
+Sonipat,Haryana,1971,40.6,28.65,28.54,6,40.61
+Sonipat,Haryana,1972,45.2,28.02,27.73,45,45.38
+Sonipat,Haryana,1973,46.0,28.61,28.56,42,44.82
+Sonipat,Haryana,1974,43.6,29.15,29.09,41,44.81
+Sonipat,Haryana,1975,44.3,28.48,28.37,40,44.49
+Sonipat,Haryana,1976,44.0,28.48,28.19,18,44.2
+Sonipat,Haryana,1977,43.6,28.43,28.29,20,44.06
+Sonipat,Haryana,1978,44.7,28.09,27.99,40,45.32
+Sonipat,Haryana,1979,44.8,28.78,28.11,35,44.54
+Sonipat,Haryana,1980,43.4,28.43,28.29,44,43.98
+Sonipat,Haryana,1981,44.1,28.24,28.11,42,44.64
+Sonipat,Haryana,1982,43.2,28.4,28.18,28,42.96
+Sonipat,Haryana,1983,42.5,28.65,28.44,11,44.01
+Sonipat,Haryana,1984,45.9,27.93,27.84,43,45.77
+Sonipat,Haryana,1985,44.0,28.45,28.4,44,43.94
+Sonipat,Haryana,1986,44.0,28.74,28.63,24,44.41
+Sonipat,Haryana,1987,45.0,28.2,28.02,54,44.34
+Sonipat,Haryana,1988,45.9,29.21,28.94,43,46.16
+Sonipat,Haryana,1989,43.7,28.54,28.08,31,43.29
+Sonipat,Haryana,1990,43.4,28.57,28.19,35,42.94
+Sonipat,Haryana,1991,42.9,29.42,29.33,50,42.31
+Sonipat,Haryana,1992,45.3,28.39,28.34,30,43.6
+Sonipat,Haryana,1993,45.7,28.3,28.15,41,44.52
+Sonipat,Haryana,1994,45.0,28.69,28.66,36,45.11
+Sonipat,Haryana,1995,46.4,28.81,28.41,42,45.75
+Sonipat,Haryana,1996,43.6,28.58,28.44,18,43.8
+Sonipat,Haryana,1997,43.1,28.26,28.22,14,42.04
+Sonipat,Haryana,1998,47.0,29.53,29.48,45,44.66
+Sonipat,Haryana,1999,43.5,28.3,28.19,36,43.73
+Sonipat,Haryana,2000,43.1,29.02,28.74,28,41.9
+Sonipat,Haryana,2001,44.4,28.42,28.36,21,43.96
+Sonipat,Haryana,2002,45.6,28.31,28.11,51,44.27
+Sonipat,Haryana,2003,45.5,29.05,29.02,33,44.77
+Sonipat,Haryana,2004,44.2,28.02,27.91,29,43.77
+Sonipat,Haryana,2005,44.9,28.46,28.36,39,44.3
+Sonipat,Haryana,2006,43.5,28.27,28.11,25,43.11
+Sonipat,Haryana,2007,45.8,28.48,28.28,32,44.54
+Sonipat,Haryana,2008,43.4,28.52,28.38,16,43.54
+Sonipat,Haryana,2009,43.8,28.14,27.93,42,44.59
+Sonipat,Haryana,2010,45.5,28.76,28.54,53,45.49
+Sonipat,Haryana,2011,42.8,28.61,28.47,20,43.45
+Sonipat,Haryana,2012,44.6,28.17,27.84,40,46.05
+Sonipat,Haryana,2013,43.9,28.3,28.19,19,45.5
+Sonipat,Haryana,2014,44.8,28.45,28.14,31,45.89
+Sonipat,Haryana,2015,44.2,28.44,28.34,26,44.08
+Sonipat,Haryana,2016,42.9,28.84,28.65,23,44.72
+Sonipat,Haryana,2017,44.2,28.96,28.9,18,44.87
+Sonipat,Haryana,2018,42.5,28.91,28.7,18,44.69
+Sonipat,Haryana,2019,43.7,29.8,29.7,30,45.57
+Sonipat,Haryana,2020,43.5,29.59,29.54,7,45.31
+Sonipat,Haryana,2021,43.2,28.74,28.56,15,42.59
+Sonipat,Haryana,2022,45.6,29.42,29.33,48,44.73
+Sonipat,Haryana,2023,42.7,29.42,29.38,14,43.75
+Sonipat,Haryana,2024,46.4,29.3,29.06,41,45.32
+Sonipat,Haryana,2025,41.5,29.45,29.05,7,43.03
+Bengaluru Rural,Karnataka,1950,36.6,23.51,23.18,0,
+Bengaluru Rural,Karnataka,1951,36.1,23.6,23.25,0,35.25
+Bengaluru Rural,Karnataka,1952,37.3,23.65,23.38,0,36.61
+Bengaluru Rural,Karnataka,1953,37.2,23.17,23.08,0,36.02
+Bengaluru Rural,Karnataka,1954,37.7,23.74,23.26,0,35.5
+Bengaluru Rural,Karnataka,1955,36.8,23.05,22.9,0,35.94
+Bengaluru Rural,Karnataka,1956,38.3,23.52,23.12,0,37.05
+Bengaluru Rural,Karnataka,1957,38.0,23.69,23.31,0,36.17
+Bengaluru Rural,Karnataka,1958,36.4,24.41,24.17,0,36.25
+Bengaluru Rural,Karnataka,1959,37.9,24.39,24.03,0,36.69
+Bengaluru Rural,Karnataka,1960,38.4,23.46,23.27,0,35.93
+Bengaluru Rural,Karnataka,1961,36.7,24.07,23.89,0,36.75
+Bengaluru Rural,Karnataka,1962,34.9,23.32,23.02,0,35.78
+Bengaluru Rural,Karnataka,1963,34.7,24.29,24.13,0,35.69
+Bengaluru Rural,Karnataka,1964,37.6,23.86,23.44,0,37.03
+Bengaluru Rural,Karnataka,1965,36.0,23.43,23.21,0,35.95
+Bengaluru Rural,Karnataka,1966,37.1,23.71,23.64,0,36.92
+Bengaluru Rural,Karnataka,1967,35.7,23.69,23.29,0,36.25
+Bengaluru Rural,Karnataka,1968,34.3,23.67,23.46,0,35.63
+Bengaluru Rural,Karnataka,1969,35.5,24.01,23.72,0,36.86
+Bengaluru Rural,Karnataka,1970,36.4,24.01,23.73,0,36.15
+Bengaluru Rural,Karnataka,1971,34.9,23.13,22.85,0,36.03
+Bengaluru Rural,Karnataka,1972,35.7,24.09,24.01,0,36.41
+Bengaluru Rural,Karnataka,1973,36.6,24.09,23.59,0,37.97
+Bengaluru Rural,Karnataka,1974,36.2,23.37,23.19,0,37.22
+Bengaluru Rural,Karnataka,1975,37.5,23.89,23.64,0,36.66
+Bengaluru Rural,Karnataka,1976,36.5,23.47,23.2,0,37.2
+Bengaluru Rural,Karnataka,1977,35.9,23.59,23.27,0,36.71
+Bengaluru Rural,Karnataka,1978,36.3,24.44,24.17,0,36.74
+Bengaluru Rural,Karnataka,1979,36.2,24.64,24.33,0,36.69
+Bengaluru Rural,Karnataka,1980,37.3,24.27,23.99,0,37.72
+Bengaluru Rural,Karnataka,1981,36.1,24.13,23.86,0,36.31
+Bengaluru Rural,Karnataka,1982,35.1,23.56,23.29,0,36.92
+Bengaluru Rural,Karnataka,1983,37.3,24.3,23.86,0,37.67
+Bengaluru Rural,Karnataka,1984,35.1,23.67,23.0,0,36.46
+Bengaluru Rural,Karnataka,1985,36.0,23.95,23.57,0,36.79
+Bengaluru Rural,Karnataka,1986,36.2,24.21,23.88,0,36.87
+Bengaluru Rural,Karnataka,1987,37.0,23.98,23.76,0,37.39
+Bengaluru Rural,Karnataka,1988,35.7,24.73,24.28,0,36.94
+Bengaluru Rural,Karnataka,1989,36.5,23.64,23.38,0,37.0
+Bengaluru Rural,Karnataka,1990,36.2,23.85,23.55,0,37.65
+Bengaluru Rural,Karnataka,1991,36.4,24.6,24.42,0,37.11
+Bengaluru Rural,Karnataka,1992,36.3,24.26,24.12,0,37.41
+Bengaluru Rural,Karnataka,1993,38.0,24.37,24.07,0,38.48
+Bengaluru Rural,Karnataka,1994,35.5,24.11,23.95,0,36.96
+Bengaluru Rural,Karnataka,1995,36.6,24.12,23.69,0,36.63
+Bengaluru Rural,Karnataka,1996,36.3,24.13,23.82,0,37.74
+Bengaluru Rural,Karnataka,1997,34.8,23.43,23.19,0,36.53
+Bengaluru Rural,Karnataka,1998,36.5,24.86,24.27,0,38.42
+Bengaluru Rural,Karnataka,1999,35.0,24.04,23.69,0,36.99
+Bengaluru Rural,Karnataka,2000,35.5,23.6,23.42,0,38.07
+Bengaluru Rural,Karnataka,2001,34.6,24.09,23.59,0,36.53
+Bengaluru Rural,Karnataka,2002,36.2,23.85,23.53,0,36.97
+Bengaluru Rural,Karnataka,2003,35.9,23.08,22.93,0,37.96
+Bengaluru Rural,Karnataka,2004,36.5,23.69,23.43,0,37.56
+Bengaluru Rural,Karnataka,2005,35.3,24.21,23.95,0,37.97
+Bengaluru Rural,Karnataka,2006,34.9,23.69,23.37,0,37.72
+Bengaluru Rural,Karnataka,2007,36.3,24.22,23.82,0,36.68
+Bengaluru Rural,Karnataka,2008,36.0,23.65,23.39,0,36.47
+Bengaluru Rural,Karnataka,2009,36.2,24.14,23.97,0,37.65
+Bengaluru Rural,Karnataka,2010,37.4,24.52,24.07,0,37.67
+Bengaluru Rural,Karnataka,2011,34.5,24.29,23.98,0,35.47
+Bengaluru Rural,Karnataka,2012,36.1,24.19,23.99,0,36.53
+Bengaluru Rural,Karnataka,2013,36.2,24.45,23.96,0,37.01
+Bengaluru Rural,Karnataka,2014,36.9,23.98,23.8,0,36.68
+Bengaluru Rural,Karnataka,2015,35.6,24.35,24.08,0,36.43
+Bengaluru Rural,Karnataka,2016,37.2,24.68,24.44,0,38.93
+Bengaluru Rural,Karnataka,2017,35.5,24.12,23.79,0,37.63
+Bengaluru Rural,Karnataka,2018,34.8,24.27,24.12,0,36.54
+Bengaluru Rural,Karnataka,2019,36.0,24.5,24.26,0,37.64
+Bengaluru Rural,Karnataka,2020,35.9,24.29,23.83,0,36.53
+Bengaluru Rural,Karnataka,2021,35.1,23.68,23.46,0,37.85
+Bengaluru Rural,Karnataka,2022,36.2,23.89,23.71,0,36.47
+Bengaluru Rural,Karnataka,2023,35.4,24.23,23.99,0,37.87
+Bengaluru Rural,Karnataka,2024,39.1,24.66,24.35,0,39.44
+Bengaluru Rural,Karnataka,2025,34.4,23.25,22.93,0,36.87
+Bengaluru Urban,Karnataka,1950,36.4,23.16,22.82,0,
+Bengaluru Urban,Karnataka,1951,35.8,23.54,23.04,0,35.25
+Bengaluru Urban,Karnataka,1952,36.9,23.41,23.11,0,36.61
+Bengaluru Urban,Karnataka,1953,36.9,22.85,22.71,0,36.02
+Bengaluru Urban,Karnataka,1954,37.4,23.68,23.14,0,35.5
+Bengaluru Urban,Karnataka,1955,36.5,23.06,23.04,0,35.94
+Bengaluru Urban,Karnataka,1956,38.1,23.25,22.85,0,37.05
+Bengaluru Urban,Karnataka,1957,37.3,23.6,23.25,0,36.17
+Bengaluru Urban,Karnataka,1958,36.2,24.32,24.08,0,36.25
+Bengaluru Urban,Karnataka,1959,37.7,24.12,23.79,0,36.69
+Bengaluru Urban,Karnataka,1960,38.0,23.51,23.29,0,35.93
+Bengaluru Urban,Karnataka,1961,36.3,23.74,23.59,0,36.75
+Bengaluru Urban,Karnataka,1962,34.2,23.07,22.75,0,35.78
+Bengaluru Urban,Karnataka,1963,34.5,23.76,23.55,0,35.69
+Bengaluru Urban,Karnataka,1964,37.0,23.85,23.53,0,37.03
+Bengaluru Urban,Karnataka,1965,35.5,23.26,23.08,0,35.95
+Bengaluru Urban,Karnataka,1966,36.6,23.66,23.58,0,36.92
+Bengaluru Urban,Karnataka,1967,35.6,23.6,23.16,0,36.25
+Bengaluru Urban,Karnataka,1968,34.3,23.62,23.44,0,35.63
+Bengaluru Urban,Karnataka,1969,35.5,23.83,23.55,0,36.86
+Bengaluru Urban,Karnataka,1970,36.3,23.92,23.64,0,36.15
+Bengaluru Urban,Karnataka,1971,34.5,22.95,22.68,0,36.03
+Bengaluru Urban,Karnataka,1972,35.1,23.83,23.55,0,36.41
+Bengaluru Urban,Karnataka,1973,36.8,24.03,23.57,0,37.97
+Bengaluru Urban,Karnataka,1974,35.9,23.21,23.02,0,37.22
+Bengaluru Urban,Karnataka,1975,37.1,23.85,23.53,0,36.66
+Bengaluru Urban,Karnataka,1976,36.0,23.13,22.85,0,37.2
+Bengaluru Urban,Karnataka,1977,35.3,23.65,23.37,0,36.71
+Bengaluru Urban,Karnataka,1978,35.8,24.13,23.72,0,36.74
+Bengaluru Urban,Karnataka,1979,35.8,24.47,24.15,0,36.69
+Bengaluru Urban,Karnataka,1980,37.1,23.95,23.63,0,37.72
+Bengaluru Urban,Karnataka,1981,35.3,24.01,23.79,0,36.31
+Bengaluru Urban,Karnataka,1982,34.6,23.49,23.2,0,36.92
+Bengaluru Urban,Karnataka,1983,36.6,24.31,23.93,0,37.67
+Bengaluru Urban,Karnataka,1984,34.9,23.71,23.06,0,36.46
+Bengaluru Urban,Karnataka,1985,35.4,23.77,23.35,0,36.79
+Bengaluru Urban,Karnataka,1986,35.8,23.87,23.48,0,36.87
+Bengaluru Urban,Karnataka,1987,36.2,23.68,23.28,0,37.39
+Bengaluru Urban,Karnataka,1988,35.4,24.48,24.12,0,36.94
+Bengaluru Urban,Karnataka,1989,36.2,23.66,23.18,0,37.0
+Bengaluru Urban,Karnataka,1990,35.8,23.83,23.55,0,37.65
+Bengaluru Urban,Karnataka,1991,35.5,24.46,24.25,0,37.11
+Bengaluru Urban,Karnataka,1992,35.7,24.05,23.92,0,37.41
+Bengaluru Urban,Karnataka,1993,37.4,24.09,23.82,0,38.48
+Bengaluru Urban,Karnataka,1994,35.2,24.11,23.99,0,36.96
+Bengaluru Urban,Karnataka,1995,36.0,24.1,23.65,0,36.63
+Bengaluru Urban,Karnataka,1996,36.0,24.13,23.74,0,37.74
+Bengaluru Urban,Karnataka,1997,34.4,23.25,22.89,0,36.53
+Bengaluru Urban,Karnataka,1998,36.3,24.78,24.19,0,38.42
+Bengaluru Urban,Karnataka,1999,34.6,23.85,23.53,0,36.99
+Bengaluru Urban,Karnataka,2000,35.2,23.51,23.21,0,38.07
+Bengaluru Urban,Karnataka,2001,34.5,23.87,23.55,0,36.53
+Bengaluru Urban,Karnataka,2002,35.7,23.59,23.27,0,36.97
+Bengaluru Urban,Karnataka,2003,35.7,23.12,22.76,0,37.96
+Bengaluru Urban,Karnataka,2004,36.2,23.51,23.1,0,37.56
+Bengaluru Urban,Karnataka,2005,35.0,24.08,23.94,0,37.97
+Bengaluru Urban,Karnataka,2006,34.8,23.74,23.19,0,37.72
+Bengaluru Urban,Karnataka,2007,35.7,24.13,23.78,0,36.68
+Bengaluru Urban,Karnataka,2008,35.6,23.47,23.2,0,36.47
+Bengaluru Urban,Karnataka,2009,35.7,24.08,23.94,0,37.65
+Bengaluru Urban,Karnataka,2010,36.9,24.3,23.88,0,37.67
+Bengaluru Urban,Karnataka,2011,34.1,24.2,23.89,0,35.47
+Bengaluru Urban,Karnataka,2012,36.0,23.85,23.64,0,36.53
+Bengaluru Urban,Karnataka,2013,35.7,24.29,23.83,0,37.01
+Bengaluru Urban,Karnataka,2014,36.5,23.96,23.73,0,36.68
+Bengaluru Urban,Karnataka,2015,35.1,24.22,23.82,0,36.43
+Bengaluru Urban,Karnataka,2016,37.1,24.19,23.9,0,38.93
+Bengaluru Urban,Karnataka,2017,35.8,24.39,24.02,0,37.63
+Bengaluru Urban,Karnataka,2018,34.9,24.61,24.34,0,36.54
+Bengaluru Urban,Karnataka,2019,35.7,24.52,24.08,0,37.64
+Bengaluru Urban,Karnataka,2020,35.8,24.36,23.87,0,36.53
+Bengaluru Urban,Karnataka,2021,35.9,23.91,23.85,0,37.85
+Bengaluru Urban,Karnataka,2022,36.5,23.76,23.46,0,36.47
+Bengaluru Urban,Karnataka,2023,34.9,23.86,23.54,0,37.87
+Bengaluru Urban,Karnataka,2024,40.0,24.77,24.52,1,39.44
+Bengaluru Urban,Karnataka,2025,34.5,23.43,23.04,0,36.87
+Indore,Madhya Pradesh,1950,41.1,25.11,24.87,16,
+Indore,Madhya Pradesh,1951,40.2,25.88,25.63,3,43.47
+Indore,Madhya Pradesh,1952,40.7,25.57,25.53,3,42.85
+Indore,Madhya Pradesh,1953,40.3,25.55,25.54,1,40.84
+Indore,Madhya Pradesh,1954,43.8,26.48,26.08,35,41.02
+Indore,Madhya Pradesh,1955,42.6,25.73,25.71,21,43.05
+Indore,Madhya Pradesh,1956,43.5,25.47,25.35,27,42.75
+Indore,Madhya Pradesh,1957,41.2,25.95,25.9,10,42.09
+Indore,Madhya Pradesh,1958,43.8,26.75,26.65,37,44.58
+Indore,Madhya Pradesh,1959,42.6,26.25,25.82,26,43.41
+Indore,Madhya Pradesh,1960,43.0,26.43,26.16,21,43.91
+Indore,Madhya Pradesh,1961,42.1,25.76,25.72,18,43.05
+Indore,Madhya Pradesh,1962,42.5,26.32,26.17,21,43.57
+Indore,Madhya Pradesh,1963,42.5,26.27,26.15,12,43.61
+Indore,Madhya Pradesh,1964,43.1,25.59,25.56,27,43.33
+Indore,Madhya Pradesh,1965,41.7,26.45,26.27,7,42.41
+Indore,Madhya Pradesh,1966,42.9,25.8,25.36,18,43.25
+Indore,Madhya Pradesh,1967,43.3,25.74,25.61,25,44.26
+Indore,Madhya Pradesh,1968,42.0,25.75,25.25,21,42.22
+Indore,Madhya Pradesh,1969,43.9,26.07,25.9,23,44.27
+Indore,Madhya Pradesh,1970,42.6,26.09,25.91,26,44.77
+Indore,Madhya Pradesh,1971,41.4,26.0,25.91,11,42.24
+Indore,Madhya Pradesh,1972,44.0,25.6,25.34,15,44.34
+Indore,Madhya Pradesh,1973,44.4,25.59,25.4,36,44.63
+Indore,Madhya Pradesh,1974,41.5,25.89,25.59,17,42.08
+Indore,Madhya Pradesh,1975,41.5,26.25,26.08,24,41.8
+Indore,Madhya Pradesh,1976,41.5,25.95,25.73,3,41.59
+Indore,Madhya Pradesh,1977,41.3,26.25,26.13,10,42.87
+Indore,Madhya Pradesh,1978,42.8,26.28,25.78,24,43.78
+Indore,Madhya Pradesh,1979,43.0,26.34,26.26,26,43.81
+Indore,Madhya Pradesh,1980,42.0,27.14,26.87,23,43.22
+Indore,Madhya Pradesh,1981,41.7,25.84,25.77,16,43.36
+Indore,Madhya Pradesh,1982,40.2,26.23,26.08,1,41.37
+Indore,Madhya Pradesh,1983,41.9,26.43,26.31,15,42.79
+Indore,Madhya Pradesh,1984,42.6,26.24,25.89,32,43.2
+Indore,Madhya Pradesh,1985,43.3,25.75,25.21,18,43.77
+Indore,Madhya Pradesh,1986,43.2,26.33,25.54,27,43.17
+Indore,Madhya Pradesh,1987,41.1,26.9,26.83,15,42.86
+Indore,Madhya Pradesh,1988,43.5,26.41,26.33,34,44.65
+Indore,Madhya Pradesh,1989,44.1,26.06,25.95,20,44.54
+Indore,Madhya Pradesh,1990,41.5,25.92,25.73,7,42.76
+Indore,Madhya Pradesh,1991,43.8,26.43,26.24,26,45.19
+Indore,Madhya Pradesh,1992,42.1,26.07,25.8,23,43.8
+Indore,Madhya Pradesh,1993,43.1,26.3,26.16,36,44.04
+Indore,Madhya Pradesh,1994,43.2,26.14,25.9,21,44.18
+Indore,Madhya Pradesh,1995,42.8,26.21,26.07,22,44.38
+Indore,Madhya Pradesh,1996,41.9,27.57,27.33,20,43.21
+Indore,Madhya Pradesh,1997,40.5,25.88,25.72,2,41.38
+Indore,Madhya Pradesh,1998,42.7,26.37,26.36,26,44.38
+Indore,Madhya Pradesh,1999,41.7,25.78,25.78,25,42.89
+Indore,Madhya Pradesh,2000,42.2,26.23,25.99,19,43.79
+Indore,Madhya Pradesh,2001,42.9,26.07,25.71,20,43.83
+Indore,Madhya Pradesh,2002,43.4,26.47,26.1,23,45.2
+Indore,Madhya Pradesh,2003,42.5,25.86,25.63,22,43.5
+Indore,Madhya Pradesh,2004,41.2,25.8,25.68,10,42.67
+Indore,Madhya Pradesh,2005,42.2,26.46,26.4,21,44.13
+Indore,Madhya Pradesh,2006,42.5,26.3,26.09,13,43.67
+Indore,Madhya Pradesh,2007,42.0,26.09,25.96,16,43.8
+Indore,Madhya Pradesh,2008,41.5,26.22,26.14,9,42.97
+Indore,Madhya Pradesh,2009,42.5,26.33,26.08,21,44.61
+Indore,Madhya Pradesh,2010,44.3,27.31,27.06,36,44.63
+Indore,Madhya Pradesh,2011,41.0,26.06,26.03,10,42.76
+Indore,Madhya Pradesh,2012,40.6,25.88,25.86,10,42.27
+Indore,Madhya Pradesh,2013,42.2,26.34,26.05,15,43.54
+Indore,Madhya Pradesh,2014,42.3,25.73,25.62,17,43.23
+Indore,Madhya Pradesh,2015,43.4,26.24,25.98,33,43.52
+Indore,Madhya Pradesh,2016,44.4,25.95,25.88,24,44.67
+Indore,Madhya Pradesh,2017,41.8,26.35,26.31,11,43.38
+Indore,Madhya Pradesh,2018,42.1,25.89,25.8,24,44.23
+Indore,Madhya Pradesh,2019,42.0,28.23,27.72,21,44.36
+Indore,Madhya Pradesh,2020,41.2,26.7,26.67,11,43.62
+Indore,Madhya Pradesh,2021,39.1,26.51,26.5,0,41.48
+Indore,Madhya Pradesh,2022,42.7,26.0,25.87,20,43.86
+Indore,Madhya Pradesh,2023,42.2,26.41,26.26,5,42.77
+Indore,Madhya Pradesh,2024,44.8,26.59,26.35,21,43.64
+Indore,Madhya Pradesh,2025,42.1,26.06,25.95,21,42.22
+Mumbai Suburban,Maharashtra,1950,34.6,26.94,26.94,0,
+Mumbai Suburban,Maharashtra,1951,37.6,27.53,27.53,0,37.93
+Mumbai Suburban,Maharashtra,1952,35.1,27.09,27.08,0,37.85
+Mumbai Suburban,Maharashtra,1953,36.9,27.21,27.07,0,36.4
+Mumbai Suburban,Maharashtra,1954,37.6,27.48,27.48,0,36.98
+Mumbai Suburban,Maharashtra,1955,39.1,27.86,27.67,0,39.58
+Mumbai Suburban,Maharashtra,1956,38.0,26.8,26.81,0,39.02
+Mumbai Suburban,Maharashtra,1957,36.0,27.03,26.89,0,37.97
+Mumbai Suburban,Maharashtra,1958,36.3,28.85,28.67,0,38.69
+Mumbai Suburban,Maharashtra,1959,39.4,27.95,27.76,0,39.15
+Mumbai Suburban,Maharashtra,1960,38.4,27.55,27.55,0,39.6
+Mumbai Suburban,Maharashtra,1961,35.6,28.1,27.97,0,38.76
+Mumbai Suburban,Maharashtra,1962,35.2,27.56,27.43,0,38.85
+Mumbai Suburban,Maharashtra,1963,36.0,26.95,26.83,0,37.08
+Mumbai Suburban,Maharashtra,1964,38.1,27.36,27.36,0,39.29
+Mumbai Suburban,Maharashtra,1965,36.7,27.2,27.19,0,37.15
+Mumbai Suburban,Maharashtra,1966,37.1,27.47,27.45,0,38.53
+Mumbai Suburban,Maharashtra,1967,38.2,27.23,27.17,0,38.86
+Mumbai Suburban,Maharashtra,1968,35.0,27.0,27.01,0,36.96
+Mumbai Suburban,Maharashtra,1969,37.6,27.03,26.89,0,39.0
+Mumbai Suburban,Maharashtra,1970,35.1,27.23,27.06,0,38.23
+Mumbai Suburban,Maharashtra,1971,36.5,27.23,27.23,0,37.49
+Mumbai Suburban,Maharashtra,1972,37.0,27.76,27.68,0,38.65
+Mumbai Suburban,Maharashtra,1973,37.0,28.2,28.05,0,38.44
+Mumbai Suburban,Maharashtra,1974,37.9,27.32,27.3,0,37.95
+Mumbai Suburban,Maharashtra,1975,36.8,26.95,26.96,0,37.65
+Mumbai Suburban,Maharashtra,1976,36.8,27.6,27.57,0,38.15
+Mumbai Suburban,Maharashtra,1977,36.6,27.41,27.36,0,37.87
+Mumbai Suburban,Maharashtra,1978,36.2,27.14,26.96,0,37.61
+Mumbai Suburban,Maharashtra,1979,38.7,28.11,27.96,0,40.2
+Mumbai Suburban,Maharashtra,1980,37.0,27.3,27.3,0,37.81
+Mumbai Suburban,Maharashtra,1981,36.8,27.3,27.16,0,38.88
+Mumbai Suburban,Maharashtra,1982,37.0,27.41,27.19,0,38.56
+Mumbai Suburban,Maharashtra,1983,35.6,27.72,27.61,0,38.91
+Mumbai Suburban,Maharashtra,1984,37.2,27.32,27.2,0,38.12
+Mumbai Suburban,Maharashtra,1985,38.1,27.15,27.1,0,39.24
+Mumbai Suburban,Maharashtra,1986,36.6,27.74,27.61,0,37.57
+Mumbai Suburban,Maharashtra,1987,37.2,28.29,28.24,0,39.08
+Mumbai Suburban,Maharashtra,1988,35.7,27.86,27.67,0,38.9
+Mumbai Suburban,Maharashtra,1989,38.0,27.57,27.54,0,39.3
+Mumbai Suburban,Maharashtra,1990,35.4,27.43,27.38,0,37.45
+Mumbai Suburban,Maharashtra,1991,36.9,28.09,27.97,0,38.19
+Mumbai Suburban,Maharashtra,1992,35.7,27.28,27.28,0,37.48
+Mumbai Suburban,Maharashtra,1993,35.0,27.85,27.68,0,37.84
+Mumbai Suburban,Maharashtra,1994,35.7,27.41,27.24,0,37.6
+Mumbai Suburban,Maharashtra,1995,36.8,27.69,27.63,0,38.8
+Mumbai Suburban,Maharashtra,1996,36.9,27.59,27.42,0,38.1
+Mumbai Suburban,Maharashtra,1997,37.0,27.27,27.21,0,37.89
+Mumbai Suburban,Maharashtra,1998,37.4,28.3,28.06,0,39.33
+Mumbai Suburban,Maharashtra,1999,38.1,26.65,26.64,0,38.53
+Mumbai Suburban,Maharashtra,2000,37.9,27.54,27.5,0,38.61
+Mumbai Suburban,Maharashtra,2001,37.9,27.69,27.67,0,39.31
+Mumbai Suburban,Maharashtra,2002,37.4,27.88,27.82,0,39.25
+Mumbai Suburban,Maharashtra,2003,35.2,27.4,27.3,0,39.03
+Mumbai Suburban,Maharashtra,2004,38.0,28.56,28.41,0,39.03
+Mumbai Suburban,Maharashtra,2005,37.5,27.27,27.21,0,39.23
+Mumbai Suburban,Maharashtra,2006,36.8,27.04,27.05,0,37.15
+Mumbai Suburban,Maharashtra,2007,38.4,28.1,27.97,0,39.21
+Mumbai Suburban,Maharashtra,2008,36.5,27.29,27.28,0,38.15
+Mumbai Suburban,Maharashtra,2009,39.0,27.79,27.76,0,39.15
+Mumbai Suburban,Maharashtra,2010,36.4,28.31,28.13,0,39.52
+Mumbai Suburban,Maharashtra,2011,37.5,27.35,27.32,0,38.51
+Mumbai Suburban,Maharashtra,2012,36.5,27.11,27.11,0,37.45
+Mumbai Suburban,Maharashtra,2013,37.1,27.31,27.27,0,38.32
+Mumbai Suburban,Maharashtra,2014,36.7,28.13,27.95,0,37.91
+Mumbai Suburban,Maharashtra,2015,36.9,27.79,27.79,0,38.76
+Mumbai Suburban,Maharashtra,2016,36.9,27.85,27.69,0,38.54
+Mumbai Suburban,Maharashtra,2017,36.8,29.42,29.4,0,39.45
+Mumbai Suburban,Maharashtra,2018,35.8,28.38,28.36,0,38.64
+Mumbai Suburban,Maharashtra,2019,36.2,28.04,28.01,0,39.49
+Mumbai Suburban,Maharashtra,2020,36.7,28.19,28.06,0,38.65
+Mumbai Suburban,Maharashtra,2021,38.6,28.07,28.05,0,38.03
+Mumbai Suburban,Maharashtra,2022,38.4,27.62,27.32,0,38.75
+Mumbai Suburban,Maharashtra,2023,37.7,28.64,28.61,0,38.57
+Mumbai Suburban,Maharashtra,2024,41.3,29.29,29.13,1,37.63
+Mumbai Suburban,Maharashtra,2025,39.0,28.33,28.29,0,37.66
+Pune,Maharashtra,1950,38.7,24.25,24.25,0,
+Pune,Maharashtra,1951,36.2,25.03,24.97,0,36.54
+Pune,Maharashtra,1952,39.0,24.63,24.62,0,36.97
+Pune,Maharashtra,1953,38.3,24.14,24.11,0,35.63
+Pune,Maharashtra,1954,40.8,24.79,24.58,2,36.22
+Pune,Maharashtra,1955,41.7,24.91,24.88,4,37.87
+Pune,Maharashtra,1956,42.4,24.58,24.08,4,37.18
+Pune,Maharashtra,1957,40.3,24.3,24.02,1,37.04
+Pune,Maharashtra,1958,41.0,25.71,25.44,3,37.07
+Pune,Maharashtra,1959,41.4,25.56,25.47,7,37.42
+Pune,Maharashtra,1960,42.6,25.28,25.02,6,38.09
+Pune,Maharashtra,1961,40.5,25.58,25.14,2,37.7
+Pune,Maharashtra,1962,39.7,25.41,25.0,0,36.85
+Pune,Maharashtra,1963,38.5,24.71,24.57,0,35.94
+Pune,Maharashtra,1964,40.5,24.41,24.35,3,38.15
+Pune,Maharashtra,1965,39.3,24.97,24.9,0,36.31
+Pune,Maharashtra,1966,40.1,25.77,25.63,1,36.71
+Pune,Maharashtra,1967,41.5,24.44,24.33,6,37.63
+Pune,Maharashtra,1968,39.0,24.59,24.59,0,35.8
+Pune,Maharashtra,1969,40.3,24.88,24.78,2,37.52
+Pune,Maharashtra,1970,41.4,25.28,24.95,2,37.15
+Pune,Maharashtra,1971,39.9,24.83,24.5,0,36.96
+Pune,Maharashtra,1972,39.9,25.32,24.93,0,37.49
+Pune,Maharashtra,1973,41.1,25.52,25.29,3,37.84
+Pune,Maharashtra,1974,40.0,25.1,24.93,1,37.23
+Pune,Maharashtra,1975,41.2,25.46,25.43,2,37.32
+Pune,Maharashtra,1976,39.8,24.57,24.45,0,36.54
+Pune,Maharashtra,1977,38.5,24.98,24.75,0,36.86
+Pune,Maharashtra,1978,39.1,25.43,24.95,0,36.91
+Pune,Maharashtra,1979,41.7,25.23,24.99,4,38.37
+Pune,Maharashtra,1980,39.5,25.24,25.1,0,37.13
+Pune,Maharashtra,1981,40.4,25.41,25.2,1,37.36
+Pune,Maharashtra,1982,38.7,24.46,24.48,0,37.48
+Pune,Maharashtra,1983,41.5,25.1,24.97,3,36.96
+Pune,Maharashtra,1984,40.1,24.83,24.74,1,36.75
+Pune,Maharashtra,1985,40.3,24.87,24.67,4,38.09
+Pune,Maharashtra,1986,39.8,25.26,25.01,0,36.73
+Pune,Maharashtra,1987,40.9,25.38,25.2,3,37.67
+Pune,Maharashtra,1988,40.1,25.03,24.97,1,37.77
+Pune,Maharashtra,1989,38.8,25.45,25.17,0,37.18
+Pune,Maharashtra,1990,40.0,25.11,25.09,1,36.78
+Pune,Maharashtra,1991,39.5,26.04,25.82,0,37.56
+Pune,Maharashtra,1992,39.5,24.83,24.82,0,37.3
+Pune,Maharashtra,1993,38.9,25.16,24.84,0,36.97
+Pune,Maharashtra,1994,39.4,25.48,25.44,0,36.42
+Pune,Maharashtra,1995,38.9,25.19,24.95,0,38.52
+Pune,Maharashtra,1996,38.0,25.35,25.24,0,37.57
+Pune,Maharashtra,1997,38.2,24.46,24.33,0,37.24
+Pune,Maharashtra,1998,41.2,25.37,25.24,1,38.3
+Pune,Maharashtra,1999,38.5,24.76,24.72,0,37.31
+Pune,Maharashtra,2000,38.9,24.96,24.76,0,37.47
+Pune,Maharashtra,2001,40.3,24.57,24.39,1,38.52
+Pune,Maharashtra,2002,40.7,25.52,25.27,5,37.77
+Pune,Maharashtra,2003,41.0,24.94,24.88,2,37.53
+Pune,Maharashtra,2004,40.5,25.1,24.81,1,38.07
+Pune,Maharashtra,2005,39.9,25.01,24.8,0,38.18
+Pune,Maharashtra,2006,39.4,25.57,25.45,0,36.85
+Pune,Maharashtra,2007,39.3,24.98,24.86,0,38.46
+Pune,Maharashtra,2008,39.6,24.69,24.63,0,37.78
+Pune,Maharashtra,2009,40.3,25.76,25.72,3,37.94
+Pune,Maharashtra,2010,40.8,25.78,25.68,4,38.69
+Pune,Maharashtra,2011,38.6,25.19,24.88,0,37.58
+Pune,Maharashtra,2012,38.7,24.23,24.2,0,37.04
+Pune,Maharashtra,2013,40.5,25.03,24.85,2,37.64
+Pune,Maharashtra,2014,39.4,25.2,24.97,0,36.97
+Pune,Maharashtra,2015,39.3,25.1,25.02,0,37.46
+Pune,Maharashtra,2016,40.1,25.44,25.06,2,37.93
+Pune,Maharashtra,2017,40.4,25.6,25.34,1,37.9
+Pune,Maharashtra,2018,40.1,25.98,25.81,1,37.51
+Pune,Maharashtra,2019,42.4,25.31,24.92,5,38.56
+Pune,Maharashtra,2020,39.3,25.64,25.64,0,37.7
+Pune,Maharashtra,2021,38.6,25.03,24.87,0,37.2
+Pune,Maharashtra,2022,41.5,25.19,25.07,9,38.0
+Pune,Maharashtra,2023,40.8,25.29,25.25,1,37.22
+Pune,Maharashtra,2024,41.5,26.61,26.54,9,38.1
+Pune,Maharashtra,2025,41.7,25.56,25.13,7,37.96
+Raigad,Maharashtra,1950,38.2,26.61,26.63,0,
+Raigad,Maharashtra,1951,39.8,27.77,27.77,0,36.54
+Raigad,Maharashtra,1952,39.3,27.02,26.95,0,36.97
+Raigad,Maharashtra,1953,40.2,26.79,26.71,1,35.63
+Raigad,Maharashtra,1954,41.2,27.0,26.97,2,36.22
+Raigad,Maharashtra,1955,41.2,27.25,27.26,2,37.87
+Raigad,Maharashtra,1956,42.1,26.83,26.83,11,37.18
+Raigad,Maharashtra,1957,40.2,26.95,26.97,1,37.04
+Raigad,Maharashtra,1958,39.6,27.94,27.55,0,37.07
+Raigad,Maharashtra,1959,42.6,28.06,27.69,5,37.42
+Raigad,Maharashtra,1960,43.1,27.49,27.49,5,38.09
+Raigad,Maharashtra,1961,38.7,27.59,27.41,0,37.7
+Raigad,Maharashtra,1962,38.7,27.47,27.25,0,36.85
+Raigad,Maharashtra,1963,39.2,27.04,26.93,0,35.94
+Raigad,Maharashtra,1964,42.0,26.97,26.92,3,38.15
+Raigad,Maharashtra,1965,41.1,27.11,27.11,1,36.31
+Raigad,Maharashtra,1966,40.5,27.32,27.32,2,36.71
+Raigad,Maharashtra,1967,42.0,26.75,26.71,4,37.63
+Raigad,Maharashtra,1968,38.0,26.95,26.96,0,35.8
+Raigad,Maharashtra,1969,41.4,26.94,26.92,3,37.52
+Raigad,Maharashtra,1970,38.9,27.15,27.16,0,37.15
+Raigad,Maharashtra,1971,38.5,27.15,27.16,0,36.96
+Raigad,Maharashtra,1972,39.7,27.41,27.19,0,37.49
+Raigad,Maharashtra,1973,40.3,27.94,27.71,1,37.84
+Raigad,Maharashtra,1974,41.0,27.37,27.3,1,37.23
+Raigad,Maharashtra,1975,40.5,27.69,27.69,1,37.32
+Raigad,Maharashtra,1976,40.0,27.41,27.32,1,36.54
+Raigad,Maharashtra,1977,39.2,27.55,27.51,0,36.86
+Raigad,Maharashtra,1978,39.3,26.95,26.73,0,36.91
+Raigad,Maharashtra,1979,42.0,28.03,27.61,6,38.37
+Raigad,Maharashtra,1980,40.3,27.32,27.29,1,37.13
+Raigad,Maharashtra,1981,39.1,27.09,26.92,0,37.36
+Raigad,Maharashtra,1982,39.8,27.39,27.39,0,37.48
+Raigad,Maharashtra,1983,38.6,27.58,27.58,0,36.96
+Raigad,Maharashtra,1984,40.2,27.32,27.32,1,36.75
+Raigad,Maharashtra,1985,41.1,27.31,27.26,3,38.09
+Raigad,Maharashtra,1986,39.9,27.38,27.24,0,36.73
+Raigad,Maharashtra,1987,40.0,27.97,27.96,1,37.67
+Raigad,Maharashtra,1988,39.1,27.41,27.38,0,37.77
+Raigad,Maharashtra,1989,41.3,27.14,26.96,4,37.18
+Raigad,Maharashtra,1990,38.6,27.8,27.79,0,36.78
+Raigad,Maharashtra,1991,40.4,28.19,27.92,1,37.56
+Raigad,Maharashtra,1992,39.4,27.09,27.09,0,37.3
+Raigad,Maharashtra,1993,37.7,27.74,27.43,0,36.97
+Raigad,Maharashtra,1994,39.3,27.37,27.16,0,36.42
+Raigad,Maharashtra,1995,40.2,27.44,27.43,1,38.52
+Raigad,Maharashtra,1996,39.9,27.83,27.51,0,37.57
+Raigad,Maharashtra,1997,39.3,26.78,26.66,0,37.24
+Raigad,Maharashtra,1998,41.0,27.63,27.64,4,38.3
+Raigad,Maharashtra,1999,41.1,26.9,26.9,1,37.31
+Raigad,Maharashtra,2000,40.8,27.53,27.51,1,37.47
+Raigad,Maharashtra,2001,40.4,27.54,27.55,1,38.52
+Raigad,Maharashtra,2002,39.4,27.49,27.33,0,37.77
+Raigad,Maharashtra,2003,38.5,27.43,27.37,0,37.53
+Raigad,Maharashtra,2004,41.5,27.88,27.58,4,38.07
+Raigad,Maharashtra,2005,40.2,27.21,27.2,1,38.18
+Raigad,Maharashtra,2006,39.9,27.32,27.3,0,36.85
+Raigad,Maharashtra,2007,41.9,27.23,27.17,3,38.46
+Raigad,Maharashtra,2008,40.3,27.17,27.17,1,37.78
+Raigad,Maharashtra,2009,40.6,28.35,28.35,6,37.94
+Raigad,Maharashtra,2010,40.0,27.86,27.67,1,38.69
+Raigad,Maharashtra,2011,39.4,27.05,27.01,0,37.58
+Raigad,Maharashtra,2012,40.0,26.88,26.85,1,37.04
+Raigad,Maharashtra,2013,38.7,26.9,26.84,0,37.64
+Raigad,Maharashtra,2014,40.2,27.17,27.08,2,36.97
+Raigad,Maharashtra,2015,40.9,27.25,27.19,1,37.46
+Raigad,Maharashtra,2016,39.8,27.79,27.48,0,37.93
+Raigad,Maharashtra,2017,42.5,28.31,27.98,4,37.9
+Raigad,Maharashtra,2018,41.9,28.4,28.07,3,37.51
+Raigad,Maharashtra,2019,40.9,28.49,28.07,4,38.56
+Raigad,Maharashtra,2020,41.2,27.98,27.7,4,37.7
+Raigad,Maharashtra,2021,41.6,27.39,27.36,5,37.2
+Raigad,Maharashtra,2022,42.6,28.26,27.9,13,38.0
+Raigad,Maharashtra,2023,41.6,27.97,27.6,8,37.22
+Raigad,Maharashtra,2024,44.6,29.99,29.58,14,38.1
+Raigad,Maharashtra,2025,42.1,27.84,27.8,14,37.96
+Thane,Maharashtra,1950,37.5,27.06,27.04,0,
+Thane,Maharashtra,1951,39.6,27.38,27.38,0,38.57
+Thane,Maharashtra,1952,38.2,26.84,26.82,0,38.35
+Thane,Maharashtra,1953,39.5,27.05,26.72,0,36.37
+Thane,Maharashtra,1954,40.8,27.34,27.32,2,37.05
+Thane,Maharashtra,1955,41.0,27.37,27.09,2,38.75
+Thane,Maharashtra,1956,41.4,26.81,26.79,7,38.69
+Thane,Maharashtra,1957,39.5,26.85,26.86,0,38.47
+Thane,Maharashtra,1958,39.3,28.36,27.96,0,38.66
+Thane,Maharashtra,1959,42.9,27.85,27.46,3,38.68
+Thane,Maharashtra,1960,42.2,27.63,27.59,4,39.29
+Thane,Maharashtra,1961,38.0,27.52,27.16,0,39.09
+Thane,Maharashtra,1962,38.4,27.51,27.18,0,38.96
+Thane,Maharashtra,1963,38.7,26.81,26.7,0,37.39
+Thane,Maharashtra,1964,41.3,26.97,26.91,3,39.33
+Thane,Maharashtra,1965,40.1,27.27,27.26,1,37.79
+Thane,Maharashtra,1966,39.8,27.42,27.41,0,38.21
+Thane,Maharashtra,1967,40.7,27.0,26.82,2,39.17
+Thane,Maharashtra,1968,37.6,27.38,27.38,0,37.14
+Thane,Maharashtra,1969,40.6,27.03,27.01,1,38.75
+Thane,Maharashtra,1970,37.9,27.4,27.39,0,38.18
+Thane,Maharashtra,1971,38.4,27.25,27.19,0,37.52
+Thane,Maharashtra,1972,39.4,27.59,27.4,0,38.59
+Thane,Maharashtra,1973,39.8,27.88,27.56,0,38.77
+Thane,Maharashtra,1974,40.7,27.34,27.28,1,37.94
+Thane,Maharashtra,1975,39.7,27.03,27.03,0,38.07
+Thane,Maharashtra,1976,39.3,27.26,27.19,0,37.95
+Thane,Maharashtra,1977,38.8,27.53,27.46,0,37.87
+Thane,Maharashtra,1978,39.0,26.82,26.62,0,37.56
+Thane,Maharashtra,1979,41.5,27.94,27.6,3,40.09
+Thane,Maharashtra,1980,39.6,27.32,27.29,0,38.16
+Thane,Maharashtra,1981,39.3,27.07,27.07,0,38.96
+Thane,Maharashtra,1982,39.1,27.17,27.16,0,38.48
+Thane,Maharashtra,1983,38.8,27.75,27.48,0,39.01
+Thane,Maharashtra,1984,39.5,27.11,26.98,0,38.27
+Thane,Maharashtra,1985,40.3,27.39,27.39,1,39.02
+Thane,Maharashtra,1986,39.5,27.48,27.24,0,37.76
+Thane,Maharashtra,1987,40.1,27.99,27.98,1,38.81
+Thane,Maharashtra,1988,38.7,27.32,27.29,0,39.02
+Thane,Maharashtra,1989,41.0,27.15,27.1,3,38.1
+Thane,Maharashtra,1990,38.1,27.55,27.54,0,37.78
+Thane,Maharashtra,1991,39.6,28.11,27.85,0,38.41
+Thane,Maharashtra,1992,38.3,27.09,27.09,0,37.83
+Thane,Maharashtra,1993,37.0,27.72,27.47,0,38.19
+Thane,Maharashtra,1994,38.7,27.03,26.9,0,37.88
+Thane,Maharashtra,1995,39.7,27.47,27.47,0,39.24
+Thane,Maharashtra,1996,39.2,27.54,27.26,0,38.12
+Thane,Maharashtra,1997,38.7,27.12,26.97,0,37.99
+Thane,Maharashtra,1998,39.8,27.77,27.72,0,39.63
+Thane,Maharashtra,1999,40.8,26.8,26.81,1,38.65
+Thane,Maharashtra,2000,40.4,27.6,27.56,1,38.76
+Thane,Maharashtra,2001,40.1,27.54,27.5,1,39.27
+Thane,Maharashtra,2002,39.0,27.58,27.41,0,39.5
+Thane,Maharashtra,2003,37.7,27.06,27.0,0,39.55
+Thane,Maharashtra,2004,41.1,28.18,27.88,2,39.24
+Thane,Maharashtra,2005,40.4,27.58,27.58,1,39.4
+Thane,Maharashtra,2006,39.1,27.06,27.03,0,38.08
+Thane,Maharashtra,2007,41.1,27.59,27.26,2,39.23
+Thane,Maharashtra,2008,39.2,27.13,27.1,0,39.17
+Thane,Maharashtra,2009,40.5,27.82,27.77,3,39.11
+Thane,Maharashtra,2010,39.0,28.14,27.76,0,40.09
+Thane,Maharashtra,2011,39.4,27.05,26.95,0,38.04
+Thane,Maharashtra,2012,39.8,26.87,26.86,0,37.85
+Thane,Maharashtra,2013,38.4,27.37,27.29,0,38.86
+Thane,Maharashtra,2014,39.5,27.31,26.99,0,38.04
+Thane,Maharashtra,2015,39.9,27.22,27.21,0,38.48
+Thane,Maharashtra,2016,39.3,27.81,27.51,0,38.78
+Thane,Maharashtra,2017,43.7,28.49,28.48,11,39.19
+Thane,Maharashtra,2018,42.4,28.7,28.25,4,38.91
+Thane,Maharashtra,2019,42.1,28.48,28.02,6,39.99
+Thane,Maharashtra,2020,41.9,28.11,28.1,8,38.89
+Thane,Maharashtra,2021,42.5,27.82,27.79,9,37.78
+Thane,Maharashtra,2022,43.2,28.24,27.82,15,39.3
+Thane,Maharashtra,2023,43.1,28.62,28.17,12,38.84
+Thane,Maharashtra,2024,44.7,29.94,29.89,21,38.76
+Thane,Maharashtra,2025,43.3,27.97,27.9,24,38.95
+Khordha,Odisha,1950,39.7,29.16,28.86,0,
+Khordha,Odisha,1951,38.1,29.17,29.09,0,39.16
+Khordha,Odisha,1952,39.8,28.85,28.72,0,39.76
+Khordha,Odisha,1953,41.2,28.73,28.46,2,36.78
+Khordha,Odisha,1954,39.5,29.15,29.03,0,36.52
+Khordha,Odisha,1955,43.3,28.69,28.36,11,39.61
+Khordha,Odisha,1956,40.6,28.48,28.22,1,38.46
+Khordha,Odisha,1957,43.3,28.75,28.4,10,39.11
+Khordha,Odisha,1958,41.6,29.52,29.21,5,40.35
+Khordha,Odisha,1959,41.8,28.82,28.56,3,38.94
+Khordha,Odisha,1960,41.7,28.87,28.51,6,38.61
+Khordha,Odisha,1961,40.1,28.95,28.56,1,41.13
+Khordha,Odisha,1962,41.3,29.21,28.87,1,39.78
+Khordha,Odisha,1963,40.5,28.82,28.54,1,37.69
+Khordha,Odisha,1964,42.9,28.84,28.67,5,39.05
+Khordha,Odisha,1965,42.7,28.67,28.46,8,40.88
+Khordha,Odisha,1966,42.1,28.84,28.59,10,39.99
+Khordha,Odisha,1967,43.7,29.46,29.31,7,40.17
+Khordha,Odisha,1968,42.0,29.25,29.0,2,38.91
+Khordha,Odisha,1969,38.3,29.21,29.0,0,38.88
+Khordha,Odisha,1970,39.0,29.39,28.99,0,40.02
+Khordha,Odisha,1971,36.3,28.58,28.48,0,36.55
+Khordha,Odisha,1972,43.1,29.07,28.77,8,41.92
+Khordha,Odisha,1973,39.7,29.5,29.17,0,39.34
+Khordha,Odisha,1974,41.7,28.39,28.22,7,39.99
+Khordha,Odisha,1975,40.6,28.92,28.66,5,39.72
+Khordha,Odisha,1976,41.5,28.42,28.16,6,40.01
+Khordha,Odisha,1977,40.1,29.29,29.12,1,38.91
+Khordha,Odisha,1978,42.5,29.47,29.21,11,40.93
+Khordha,Odisha,1979,41.6,29.48,29.23,5,40.56
+Khordha,Odisha,1980,40.4,29.27,29.0,3,39.21
+Khordha,Odisha,1981,40.4,28.93,28.76,1,38.9
+Khordha,Odisha,1982,40.3,29.56,29.29,1,39.82
+Khordha,Odisha,1983,41.5,29.44,29.21,5,40.1
+Khordha,Odisha,1984,39.5,29.48,29.28,0,39.48
+Khordha,Odisha,1985,41.5,28.85,28.68,2,39.15
+Khordha,Odisha,1986,40.0,28.98,28.7,1,39.54
+Khordha,Odisha,1987,40.8,29.01,28.86,2,39.74
+Khordha,Odisha,1988,40.3,29.39,29.16,1,38.05
+Khordha,Odisha,1989,41.2,28.57,28.4,2,39.07
+Khordha,Odisha,1990,36.0,28.98,28.86,0,37.0
+Khordha,Odisha,1991,39.5,29.01,28.66,0,38.9
+Khordha,Odisha,1992,39.0,29.11,28.86,0,38.08
+Khordha,Odisha,1993,39.2,28.63,28.5,0,38.58
+Khordha,Odisha,1994,41.2,29.42,29.03,3,40.25
+Khordha,Odisha,1995,40.2,30.19,30.04,1,38.12
+Khordha,Odisha,1996,39.4,29.3,29.11,0,39.62
+Khordha,Odisha,1997,42.4,29.21,28.81,3,39.5
+Khordha,Odisha,1998,44.1,30.26,29.96,7,40.91
+Khordha,Odisha,1999,39.0,28.94,28.75,0,38.57
+Khordha,Odisha,2000,39.5,28.97,28.69,0,38.75
+Khordha,Odisha,2001,41.5,28.93,28.76,4,39.07
+Khordha,Odisha,2002,42.6,29.41,29.08,4,41.22
+Khordha,Odisha,2003,41.4,29.16,28.86,2,39.29
+Khordha,Odisha,2004,41.0,28.9,28.68,1,40.94
+Khordha,Odisha,2005,42.7,29.56,29.15,9,42.64
+Khordha,Odisha,2006,38.4,29.03,28.85,0,38.37
+Khordha,Odisha,2007,39.4,29.12,28.9,0,37.94
+Khordha,Odisha,2008,41.1,29.02,28.85,4,39.1
+Khordha,Odisha,2009,41.5,29.01,28.86,5,40.15
+Khordha,Odisha,2010,40.4,30.38,30.21,1,39.94
+Khordha,Odisha,2011,39.8,29.03,28.84,0,39.05
+Khordha,Odisha,2012,42.3,29.21,28.94,3,42.32
+Khordha,Odisha,2013,39.6,29.61,29.29,0,39.33
+Khordha,Odisha,2014,40.6,29.3,29.11,2,41.21
+Khordha,Odisha,2015,40.0,30.11,29.85,1,40.42
+Khordha,Odisha,2016,40.0,30.08,29.94,1,40.33
+Khordha,Odisha,2017,41.0,29.88,29.51,1,39.54
+Khordha,Odisha,2018,39.0,29.28,29.0,0,39.38
+Khordha,Odisha,2019,39.0,30.05,29.83,0,38.67
+Khordha,Odisha,2020,38.2,28.8,28.75,0,36.82
+Khordha,Odisha,2021,41.9,29.9,29.76,1,38.63
+Khordha,Odisha,2022,39.5,29.14,29.03,0,38.4
+Khordha,Odisha,2023,41.3,30.39,30.2,9,40.48
+Khordha,Odisha,2024,42.0,30.69,30.52,12,40.81
+Khordha,Odisha,2025,39.9,29.45,29.36,0,38.18
+Puri,Odisha,1950,37.2,29.39,29.17,0,
+Puri,Odisha,1951,37.0,28.98,28.91,0,37.9
+Puri,Odisha,1952,39.2,29.12,29.0,0,39.59
+Puri,Odisha,1953,38.4,28.81,28.69,0,36.36
+Puri,Odisha,1954,37.5,29.45,29.32,0,36.09
+Puri,Odisha,1955,39.5,29.07,28.75,0,38.79
+Puri,Odisha,1956,38.5,28.46,28.39,0,37.84
+Puri,Odisha,1957,41.7,28.78,28.46,3,38.7
+Puri,Odisha,1958,40.7,29.3,29.12,1,39.11
+Puri,Odisha,1959,37.7,28.67,28.52,0,38.3
+Puri,Odisha,1960,39.6,29.09,28.82,0,38.01
+Puri,Odisha,1961,39.1,28.81,28.59,0,40.45
+Puri,Odisha,1962,38.4,29.27,28.99,0,39.28
+Puri,Odisha,1963,37.4,28.76,28.71,0,37.33
+Puri,Odisha,1964,42.7,28.76,28.57,1,38.47
+Puri,Odisha,1965,42.8,28.65,28.39,3,40.71
+Puri,Odisha,1966,42.6,28.86,28.55,7,39.85
+Puri,Odisha,1967,40.5,29.28,29.04,2,40.2
+Puri,Odisha,1968,40.8,29.12,28.95,1,39.22
+Puri,Odisha,1969,36.5,29.38,29.22,0,38.45
+Puri,Odisha,1970,36.1,29.38,29.22,0,39.19
+Puri,Odisha,1971,34.7,28.91,28.83,0,36.09
+Puri,Odisha,1972,41.1,29.1,28.85,1,40.75
+Puri,Odisha,1973,37.8,28.94,28.73,0,38.74
+Puri,Odisha,1974,40.6,29.02,28.86,2,39.07
+Puri,Odisha,1975,38.6,28.67,28.61,0,39.06
+Puri,Odisha,1976,40.0,28.7,28.5,1,39.02
+Puri,Odisha,1977,36.8,29.27,29.14,0,38.41
+Puri,Odisha,1978,40.1,29.33,29.12,2,40.28
+Puri,Odisha,1979,40.2,29.39,29.16,1,39.98
+Puri,Odisha,1980,37.9,29.58,29.27,0,38.79
+Puri,Odisha,1981,39.8,29.83,29.57,0,38.69
+Puri,Odisha,1982,39.5,29.11,28.95,0,39.47
+Puri,Odisha,1983,38.7,29.61,29.3,0,39.55
+Puri,Odisha,1984,36.9,30.28,30.14,0,38.08
+Puri,Odisha,1985,39.0,29.39,29.16,0,38.23
+Puri,Odisha,1986,38.6,29.12,28.94,0,39.07
+Puri,Odisha,1987,38.3,29.64,29.37,0,39.01
+Puri,Odisha,1988,40.0,29.71,29.44,1,37.95
+Puri,Odisha,1989,38.6,28.55,28.5,0,38.27
+Puri,Odisha,1990,35.1,29.43,29.32,0,36.83
+Puri,Odisha,1991,36.8,28.75,28.59,0,38.74
+Puri,Odisha,1992,37.2,29.09,29.02,0,37.28
+Puri,Odisha,1993,36.3,29.04,28.95,0,37.6
+Puri,Odisha,1994,38.5,29.3,29.13,0,39.63
+Puri,Odisha,1995,37.4,30.56,30.41,0,37.38
+Puri,Odisha,1996,36.8,29.21,29.03,0,38.71
+Puri,Odisha,1997,39.8,29.57,29.35,0,38.88
+Puri,Odisha,1998,42.0,29.94,29.77,2,40.32
+Puri,Odisha,1999,37.7,29.19,29.11,0,37.9
+Puri,Odisha,2000,37.8,29.06,29.03,0,37.97
+Puri,Odisha,2001,39.2,29.11,28.87,0,38.13
+Puri,Odisha,2002,39.8,29.54,29.41,0,39.99
+Puri,Odisha,2003,37.5,29.03,28.87,0,38.77
+Puri,Odisha,2004,39.0,29.12,28.91,0,40.44
+Puri,Odisha,2005,41.5,29.94,29.57,1,41.75
+Puri,Odisha,2006,36.3,28.92,28.78,0,37.99
+Puri,Odisha,2007,37.5,29.21,29.19,0,37.52
+Puri,Odisha,2008,38.3,29.22,28.85,0,39.03
+Puri,Odisha,2009,39.3,29.41,29.31,0,39.67
+Puri,Odisha,2010,38.1,30.44,30.32,0,38.5
+Puri,Odisha,2011,36.8,29.02,28.86,0,38.66
+Puri,Odisha,2012,39.6,29.55,29.32,0,41.33
+Puri,Odisha,2013,37.6,29.48,29.29,0,39.39
+Puri,Odisha,2014,40.5,30.11,29.73,1,41.33
+Puri,Odisha,2015,37.2,29.82,29.68,0,40.29
+Puri,Odisha,2016,37.5,30.24,30.13,0,39.09
+Puri,Odisha,2017,39.2,29.65,29.4,0,39.35
+Puri,Odisha,2018,36.8,28.93,28.77,0,39.28
+Puri,Odisha,2019,36.7,29.3,29.12,0,38.1
+Puri,Odisha,2020,36.3,28.79,28.72,0,36.85
+Puri,Odisha,2021,38.5,29.28,29.2,0,38.4
+Puri,Odisha,2022,38.9,29.28,29.2,0,38.34
+Puri,Odisha,2023,40.2,30.83,30.59,2,41.23
+Puri,Odisha,2024,41.9,30.64,30.5,7,39.62
+Puri,Odisha,2025,38.0,29.56,29.5,0,37.57
+Chengalpattu,Tamil Nadu,1950,38.8,28.04,27.86,0,
+Chengalpattu,Tamil Nadu,1951,37.8,28.66,28.41,0,39.55
+Chengalpattu,Tamil Nadu,1952,39.4,27.94,27.92,0,40.77
+Chengalpattu,Tamil Nadu,1953,39.7,28.31,28.08,0,38.55
+Chengalpattu,Tamil Nadu,1954,40.6,28.25,27.96,1,38.2
+Chengalpattu,Tamil Nadu,1955,37.9,27.91,27.79,0,38.76
+Chengalpattu,Tamil Nadu,1956,40.3,28.22,28.04,2,40.57
+Chengalpattu,Tamil Nadu,1957,37.1,27.59,27.43,0,38.8
+Chengalpattu,Tamil Nadu,1958,38.2,29.0,28.92,0,40.84
+Chengalpattu,Tamil Nadu,1959,37.6,27.88,27.78,0,39.15
+Chengalpattu,Tamil Nadu,1960,38.8,27.59,27.43,0,39.96
+Chengalpattu,Tamil Nadu,1961,38.0,28.2,28.05,0,39.64
+Chengalpattu,Tamil Nadu,1962,37.3,28.09,28.02,0,39.21
+Chengalpattu,Tamil Nadu,1963,39.9,28.04,27.95,0,40.49
+Chengalpattu,Tamil Nadu,1964,40.7,28.58,28.36,6,41.24
+Chengalpattu,Tamil Nadu,1965,39.9,28.1,27.97,0,40.55
+Chengalpattu,Tamil Nadu,1966,40.2,28.29,28.14,3,41.69
+Chengalpattu,Tamil Nadu,1967,38.6,28.67,28.48,0,41.3
+Chengalpattu,Tamil Nadu,1968,38.0,28.81,28.69,0,40.63
+Chengalpattu,Tamil Nadu,1969,37.3,28.48,28.4,0,41.08
+Chengalpattu,Tamil Nadu,1970,37.5,28.29,28.04,0,41.39
+Chengalpattu,Tamil Nadu,1971,38.4,27.95,27.76,0,40.83
+Chengalpattu,Tamil Nadu,1972,39.3,28.1,27.87,0,41.48
+Chengalpattu,Tamil Nadu,1973,39.2,29.03,28.85,0,42.16
+Chengalpattu,Tamil Nadu,1974,37.2,28.4,28.23,0,39.37
+Chengalpattu,Tamil Nadu,1975,38.2,28.09,27.81,0,41.44
+Chengalpattu,Tamil Nadu,1976,39.7,27.94,27.71,0,43.12
+Chengalpattu,Tamil Nadu,1977,37.3,27.93,27.79,0,39.74
+Chengalpattu,Tamil Nadu,1978,39.5,28.73,28.6,0,41.25
+Chengalpattu,Tamil Nadu,1979,37.2,28.76,28.54,0,39.76
+Chengalpattu,Tamil Nadu,1980,40.8,28.77,28.59,3,43.73
+Chengalpattu,Tamil Nadu,1981,38.6,28.4,28.23,0,42.36
+Chengalpattu,Tamil Nadu,1982,37.7,28.3,28.23,0,40.48
+Chengalpattu,Tamil Nadu,1983,39.6,28.66,28.39,0,42.89
+Chengalpattu,Tamil Nadu,1984,38.3,28.71,28.59,0,41.76
+Chengalpattu,Tamil Nadu,1985,39.4,28.75,28.52,0,41.73
+Chengalpattu,Tamil Nadu,1986,38.6,28.57,28.4,0,42.29
+Chengalpattu,Tamil Nadu,1987,38.5,28.84,28.75,0,41.73
+Chengalpattu,Tamil Nadu,1988,39.1,29.63,29.5,0,41.18
+Chengalpattu,Tamil Nadu,1989,38.1,28.76,28.6,0,40.42
+Chengalpattu,Tamil Nadu,1990,37.6,28.49,28.31,0,40.64
+Chengalpattu,Tamil Nadu,1991,37.8,28.81,28.69,0,41.39
+Chengalpattu,Tamil Nadu,1992,37.6,28.04,27.86,0,41.34
+Chengalpattu,Tamil Nadu,1993,37.8,28.49,28.28,0,40.61
+Chengalpattu,Tamil Nadu,1994,38.5,28.76,28.56,0,40.58
+Chengalpattu,Tamil Nadu,1995,36.9,28.67,28.49,0,40.47
+Chengalpattu,Tamil Nadu,1996,38.7,28.93,28.77,0,42.4
+Chengalpattu,Tamil Nadu,1997,39.0,28.48,28.26,0,40.9
+Chengalpattu,Tamil Nadu,1998,38.2,29.39,29.23,0,42.3
+Chengalpattu,Tamil Nadu,1999,38.6,28.58,28.42,0,41.14
+Chengalpattu,Tamil Nadu,2000,38.6,28.85,28.69,0,41.21
+Chengalpattu,Tamil Nadu,2001,38.5,28.84,28.69,0,41.58
+Chengalpattu,Tamil Nadu,2002,39.2,28.23,28.06,0,40.99
+Chengalpattu,Tamil Nadu,2003,39.3,28.94,28.76,0,43.54
+Chengalpattu,Tamil Nadu,2004,36.6,28.58,28.4,0,40.17
+Chengalpattu,Tamil Nadu,2005,37.6,29.26,29.14,0,40.6
+Chengalpattu,Tamil Nadu,2006,37.3,28.83,28.68,0,41.37
+Chengalpattu,Tamil Nadu,2007,38.7,28.61,28.5,0,41.83
+Chengalpattu,Tamil Nadu,2008,38.7,28.67,28.55,0,40.51
+Chengalpattu,Tamil Nadu,2009,37.7,29.03,28.85,0,40.62
+Chengalpattu,Tamil Nadu,2010,36.9,29.1,28.96,0,40.71
+Chengalpattu,Tamil Nadu,2011,37.8,28.89,28.77,0,40.52
+Chengalpattu,Tamil Nadu,2012,39.3,28.94,28.75,0,41.76
+Chengalpattu,Tamil Nadu,2013,39.3,29.12,28.89,0,41.71
+Chengalpattu,Tamil Nadu,2014,38.5,28.66,28.48,0,41.11
+Chengalpattu,Tamil Nadu,2015,37.8,28.76,28.6,0,40.35
+Chengalpattu,Tamil Nadu,2016,35.8,28.94,28.77,0,41.28
+Chengalpattu,Tamil Nadu,2017,40.6,29.32,29.22,2,42.18
+Chengalpattu,Tamil Nadu,2018,38.5,28.57,28.41,0,39.76
+Chengalpattu,Tamil Nadu,2019,39.9,29.39,29.21,0,40.98
+Chengalpattu,Tamil Nadu,2020,41.9,29.12,28.92,2,40.71
+Chengalpattu,Tamil Nadu,2021,39.5,28.48,28.26,0,39.78
+Chengalpattu,Tamil Nadu,2022,37.6,29.21,29.12,0,39.42
+Chengalpattu,Tamil Nadu,2023,40.3,31.22,31.12,2,40.87
+Chengalpattu,Tamil Nadu,2024,40.4,30.26,29.91,3,40.83
+Chengalpattu,Tamil Nadu,2025,38.4,28.74,28.65,0,38.76
+Chennai,Tamil Nadu,1950,40.1,27.41,27.22,4,
+Chennai,Tamil Nadu,1951,40.0,28.23,27.91,1,40.04
+Chennai,Tamil Nadu,1952,40.9,27.63,27.61,2,41.36
+Chennai,Tamil Nadu,1953,41.3,27.66,27.4,11,38.97
+Chennai,Tamil Nadu,1954,42.3,27.88,27.69,7,38.79
+Chennai,Tamil Nadu,1955,39.8,27.53,27.52,0,39.46
+Chennai,Tamil Nadu,1956,41.2,27.56,27.36,8,41.33
+Chennai,Tamil Nadu,1957,38.8,27.67,27.51,0,39.66
+Chennai,Tamil Nadu,1958,40.3,28.75,28.59,2,42.1
+Chennai,Tamil Nadu,1959,40.1,27.74,27.46,2,39.63
+Chennai,Tamil Nadu,1960,40.5,27.01,26.67,5,40.53
+Chennai,Tamil Nadu,1961,38.9,27.88,27.63,0,40.63
+Chennai,Tamil Nadu,1962,38.8,27.68,27.59,0,39.79
+Chennai,Tamil Nadu,1963,41.4,27.9,27.5,4,40.66
+Chennai,Tamil Nadu,1964,42.1,28.26,27.98,17,42.07
+Chennai,Tamil Nadu,1965,41.9,27.22,26.98,5,41.42
+Chennai,Tamil Nadu,1966,42.5,27.54,27.25,12,41.75
+Chennai,Tamil Nadu,1967,40.5,28.26,27.98,4,42.22
+Chennai,Tamil Nadu,1968,39.8,28.79,28.49,0,40.67
+Chennai,Tamil Nadu,1969,38.1,28.54,28.41,0,41.54
+Chennai,Tamil Nadu,1970,39.3,27.71,27.6,0,42.54
+Chennai,Tamil Nadu,1971,39.7,27.32,27.16,0,41.78
+Chennai,Tamil Nadu,1972,41.1,27.83,27.54,10,42.07
+Chennai,Tamil Nadu,1973,40.7,28.81,28.46,7,42.77
+Chennai,Tamil Nadu,1974,39.0,28.25,27.94,0,40.36
+Chennai,Tamil Nadu,1975,40.3,27.86,27.44,4,41.87
+Chennai,Tamil Nadu,1976,41.1,27.57,27.3,5,43.2
+Chennai,Tamil Nadu,1977,39.4,27.94,27.71,0,40.74
+Chennai,Tamil Nadu,1978,40.4,28.29,28.04,4,41.88
+Chennai,Tamil Nadu,1979,38.8,28.39,28.15,0,40.69
+Chennai,Tamil Nadu,1980,42.5,28.32,27.94,9,44.52
+Chennai,Tamil Nadu,1981,40.3,28.09,27.81,1,42.54
+Chennai,Tamil Nadu,1982,39.0,28.04,27.84,0,41.19
+Chennai,Tamil Nadu,1983,41.3,28.38,28.03,4,43.47
+Chennai,Tamil Nadu,1984,39.8,28.48,28.23,0,42.1
+Chennai,Tamil Nadu,1985,40.0,28.29,28.06,1,41.95
+Chennai,Tamil Nadu,1986,40.0,28.29,28.04,1,42.58
+Chennai,Tamil Nadu,1987,39.8,28.22,28.03,0,41.78
+Chennai,Tamil Nadu,1988,40.3,29.0,28.73,2,41.91
+Chennai,Tamil Nadu,1989,39.3,28.51,28.2,0,41.09
+Chennai,Tamil Nadu,1990,39.6,27.86,27.82,0,41.23
+Chennai,Tamil Nadu,1991,39.6,28.66,28.41,0,41.87
+Chennai,Tamil Nadu,1992,39.7,27.68,27.49,0,42.09
+Chennai,Tamil Nadu,1993,39.6,28.42,28.11,0,41.43
+Chennai,Tamil Nadu,1994,40.0,28.48,28.26,1,41.35
+Chennai,Tamil Nadu,1995,38.9,28.63,28.35,0,41.37
+Chennai,Tamil Nadu,1996,40.4,28.58,28.25,1,42.97
+Chennai,Tamil Nadu,1997,40.0,28.29,28.04,1,41.94
+Chennai,Tamil Nadu,1998,40.6,29.32,29.01,6,42.95
+Chennai,Tamil Nadu,1999,39.7,28.48,28.23,0,41.24
+Chennai,Tamil Nadu,2000,40.1,28.73,28.47,2,41.8
+Chennai,Tamil Nadu,2001,40.6,28.77,28.52,1,42.38
+Chennai,Tamil Nadu,2002,40.4,28.04,27.84,1,42.63
+Chennai,Tamil Nadu,2003,41.0,28.66,28.5,3,44.96
+Chennai,Tamil Nadu,2004,38.8,28.69,28.32,0,41.1
+Chennai,Tamil Nadu,2005,39.0,28.84,28.69,0,41.22
+Chennai,Tamil Nadu,2006,39.4,28.49,28.3,0,41.8
+Chennai,Tamil Nadu,2007,40.1,28.31,28.11,1,43.3
+Chennai,Tamil Nadu,2008,39.7,28.11,28.03,0,42.21
+Chennai,Tamil Nadu,2009,39.3,28.84,28.53,0,41.04
+Chennai,Tamil Nadu,2010,38.4,29.1,28.96,0,41.29
+Chennai,Tamil Nadu,2011,39.5,28.13,27.94,0,41.17
+Chennai,Tamil Nadu,2012,40.5,28.28,28.01,8,42.37
+Chennai,Tamil Nadu,2013,40.7,29.04,28.71,5,42.65
+Chennai,Tamil Nadu,2014,40.2,28.15,27.82,2,41.99
+Chennai,Tamil Nadu,2015,40.1,28.58,28.38,1,41.45
+Chennai,Tamil Nadu,2016,38.5,29.16,28.79,0,42.23
+Chennai,Tamil Nadu,2017,43.2,29.85,29.52,8,43.51
+Chennai,Tamil Nadu,2018,40.1,28.77,28.5,2,40.3
+Chennai,Tamil Nadu,2019,42.8,29.92,29.66,15,41.46
+Chennai,Tamil Nadu,2020,42.6,29.8,29.51,4,41.71
+Chennai,Tamil Nadu,2021,40.3,28.66,28.43,1,40.52
+Chennai,Tamil Nadu,2022,39.9,29.06,28.75,0,39.88
+Chennai,Tamil Nadu,2023,41.8,30.37,30.23,11,41.78
+Chennai,Tamil Nadu,2024,42.1,30.7,30.34,11,41.38
+Chennai,Tamil Nadu,2025,41.1,29.3,29.28,6,39.3
+Kanchipuram,Tamil Nadu,1950,40.7,27.39,27.0,8,
+Kanchipuram,Tamil Nadu,1951,40.1,27.98,27.78,1,39.55
+Kanchipuram,Tamil Nadu,1952,41.8,27.62,27.56,8,40.77
+Kanchipuram,Tamil Nadu,1953,42.0,27.58,27.4,18,38.55
+Kanchipuram,Tamil Nadu,1954,43.3,27.73,27.51,7,38.2
+Kanchipuram,Tamil Nadu,1955,40.5,27.4,27.31,2,38.76
+Kanchipuram,Tamil Nadu,1956,42.6,27.44,27.41,10,40.57
+Kanchipuram,Tamil Nadu,1957,39.0,27.48,27.24,0,38.8
+Kanchipuram,Tamil Nadu,1958,40.6,28.67,28.49,3,40.84
+Kanchipuram,Tamil Nadu,1959,40.0,27.39,27.4,1,39.15
+Kanchipuram,Tamil Nadu,1960,40.9,26.99,26.68,8,39.96
+Kanchipuram,Tamil Nadu,1961,39.1,27.74,27.4,0,39.64
+Kanchipuram,Tamil Nadu,1962,39.1,27.62,27.56,0,39.21
+Kanchipuram,Tamil Nadu,1963,42.4,27.51,27.21,4,40.49
+Kanchipuram,Tamil Nadu,1964,42.8,28.11,27.69,20,41.24
+Kanchipuram,Tamil Nadu,1965,42.5,27.08,26.98,8,40.55
+Kanchipuram,Tamil Nadu,1966,43.2,27.4,27.24,12,41.69
+Kanchipuram,Tamil Nadu,1967,40.8,28.35,27.99,3,41.3
+Kanchipuram,Tamil Nadu,1968,40.3,28.51,28.2,1,40.63
+Kanchipuram,Tamil Nadu,1969,38.9,28.39,28.24,0,41.08
+Kanchipuram,Tamil Nadu,1970,39.7,27.94,27.52,0,41.39
+Kanchipuram,Tamil Nadu,1971,40.5,27.31,27.07,2,40.83
+Kanchipuram,Tamil Nadu,1972,41.6,27.69,27.36,8,41.48
+Kanchipuram,Tamil Nadu,1973,41.5,28.61,28.24,9,42.16
+Kanchipuram,Tamil Nadu,1974,39.2,27.86,27.44,0,39.37
+Kanchipuram,Tamil Nadu,1975,40.6,27.86,27.44,4,41.44
+Kanchipuram,Tamil Nadu,1976,42.0,27.4,27.06,8,43.12
+Kanchipuram,Tamil Nadu,1977,39.6,27.68,27.36,0,39.74
+Kanchipuram,Tamil Nadu,1978,41.7,27.92,27.66,5,41.25
+Kanchipuram,Tamil Nadu,1979,39.0,28.1,27.84,0,39.76
+Kanchipuram,Tamil Nadu,1980,43.2,28.28,28.13,10,43.73
+Kanchipuram,Tamil Nadu,1981,41.0,27.93,27.49,5,42.36
+Kanchipuram,Tamil Nadu,1982,39.5,27.77,27.62,0,40.48
+Kanchipuram,Tamil Nadu,1983,42.1,28.12,27.75,4,42.89
+Kanchipuram,Tamil Nadu,1984,40.4,28.2,27.86,3,41.76
+Kanchipuram,Tamil Nadu,1985,40.4,28.15,27.91,6,41.73
+Kanchipuram,Tamil Nadu,1986,40.7,28.02,27.73,4,42.29
+Kanchipuram,Tamil Nadu,1987,40.7,27.98,27.88,1,41.73
+Kanchipuram,Tamil Nadu,1988,41.3,29.21,28.88,5,41.18
+Kanchipuram,Tamil Nadu,1989,40.1,28.33,28.03,1,40.42
+Kanchipuram,Tamil Nadu,1990,39.4,27.85,27.8,0,40.64
+Kanchipuram,Tamil Nadu,1991,39.9,28.49,28.27,0,41.39
+Kanchipuram,Tamil Nadu,1992,39.7,27.49,27.38,0,41.34
+Kanchipuram,Tamil Nadu,1993,40.0,28.23,27.86,1,40.61
+Kanchipuram,Tamil Nadu,1994,40.6,28.55,28.2,2,40.58
+Kanchipuram,Tamil Nadu,1995,38.7,28.53,28.23,0,40.47
+Kanchipuram,Tamil Nadu,1996,41.1,28.31,27.99,2,42.4
+Kanchipuram,Tamil Nadu,1997,41.1,28.03,27.8,3,40.9
+Kanchipuram,Tamil Nadu,1998,40.6,29.0,28.63,4,42.3
+Kanchipuram,Tamil Nadu,1999,40.5,28.46,28.12,2,41.14
+Kanchipuram,Tamil Nadu,2000,40.7,28.58,28.25,3,41.21
+Kanchipuram,Tamil Nadu,2001,41.0,28.62,28.32,4,41.58
+Kanchipuram,Tamil Nadu,2002,41.2,27.62,27.59,5,40.99
+Kanchipuram,Tamil Nadu,2003,41.7,28.32,27.95,11,43.54
+Kanchipuram,Tamil Nadu,2004,38.3,28.36,27.99,0,40.17
+Kanchipuram,Tamil Nadu,2005,39.4,28.66,28.41,0,40.6
+Kanchipuram,Tamil Nadu,2006,39.5,28.25,28.03,0,41.37
+Kanchipuram,Tamil Nadu,2007,40.7,28.25,28.03,5,41.83
+Kanchipuram,Tamil Nadu,2008,40.6,27.95,27.78,3,40.51
+Kanchipuram,Tamil Nadu,2009,39.7,28.53,28.23,0,40.62
+Kanchipuram,Tamil Nadu,2010,38.7,28.75,28.52,0,40.71
+Kanchipuram,Tamil Nadu,2011,39.7,28.16,27.95,0,40.52
+Kanchipuram,Tamil Nadu,2012,41.4,27.85,27.61,15,41.76
+Kanchipuram,Tamil Nadu,2013,41.4,28.92,28.49,7,41.71
+Kanchipuram,Tamil Nadu,2014,40.9,28.26,27.9,3,41.11
+Kanchipuram,Tamil Nadu,2015,40.2,28.56,28.3,1,40.35
+Kanchipuram,Tamil Nadu,2016,38.2,28.78,28.41,0,41.28
+Kanchipuram,Tamil Nadu,2017,42.9,29.78,29.47,9,42.18
+Kanchipuram,Tamil Nadu,2018,40.4,28.81,28.53,2,39.76
+Kanchipuram,Tamil Nadu,2019,41.9,29.71,29.35,17,40.98
+Kanchipuram,Tamil Nadu,2020,42.6,29.43,29.13,5,40.71
+Kanchipuram,Tamil Nadu,2021,40.7,28.49,28.18,3,39.78
+Kanchipuram,Tamil Nadu,2022,39.5,28.84,28.5,0,39.42
+Kanchipuram,Tamil Nadu,2023,41.4,29.92,29.83,13,40.87
+Kanchipuram,Tamil Nadu,2024,42.6,30.42,30.01,11,40.83
+Kanchipuram,Tamil Nadu,2025,39.7,28.73,28.47,0,38.76
+Ranga Reddy,Telangana,1950,40.2,24.92,24.64,1,
+Ranga Reddy,Telangana,1951,39.9,25.1,24.88,0,43.01
+Ranga Reddy,Telangana,1952,39.6,25.0,24.76,0,42.79
+Ranga Reddy,Telangana,1953,38.9,24.85,24.76,0,40.7
+Ranga Reddy,Telangana,1954,42.7,24.98,24.5,22,40.7
+Ranga Reddy,Telangana,1955,40.7,25.04,24.95,5,41.82
+Ranga Reddy,Telangana,1956,41.9,25.2,24.69,13,43.48
+Ranga Reddy,Telangana,1957,41.6,25.08,24.55,8,41.74
+Ranga Reddy,Telangana,1958,41.7,25.18,25.09,12,42.72
+Ranga Reddy,Telangana,1959,41.4,25.41,25.08,10,41.98
+Ranga Reddy,Telangana,1960,41.3,25.65,25.34,6,41.48
+Ranga Reddy,Telangana,1961,40.2,25.27,24.83,4,42.53
+Ranga Reddy,Telangana,1962,39.1,25.74,25.2,0,40.93
+Ranga Reddy,Telangana,1963,40.5,25.03,24.36,4,41.76
+Ranga Reddy,Telangana,1964,42.7,25.37,25.25,24,43.35
+Ranga Reddy,Telangana,1965,39.7,25.03,25.02,0,42.35
+Ranga Reddy,Telangana,1966,40.6,25.17,24.97,7,43.28
+Ranga Reddy,Telangana,1967,40.9,25.22,25.13,9,43.12
+Ranga Reddy,Telangana,1968,41.2,24.93,24.88,10,42.59
+Ranga Reddy,Telangana,1969,40.8,25.72,25.55,4,43.1
+Ranga Reddy,Telangana,1970,40.9,25.51,25.2,3,43.07
+Ranga Reddy,Telangana,1971,40.8,24.91,24.78,2,41.69
+Ranga Reddy,Telangana,1972,41.5,25.27,25.08,10,43.03
+Ranga Reddy,Telangana,1973,42.3,25.36,25.05,30,44.33
+Ranga Reddy,Telangana,1974,40.0,25.16,24.93,1,42.1
+Ranga Reddy,Telangana,1975,40.8,25.26,24.81,7,42.45
+Ranga Reddy,Telangana,1976,40.4,24.46,24.35,5,42.43
+Ranga Reddy,Telangana,1977,39.3,25.41,25.2,0,41.42
+Ranga Reddy,Telangana,1978,40.2,25.63,25.06,1,42.8
+Ranga Reddy,Telangana,1979,40.6,26.15,25.77,6,43.0
+Ranga Reddy,Telangana,1980,41.5,25.27,25.0,10,43.65
+Ranga Reddy,Telangana,1981,40.6,25.37,25.02,7,43.25
+Ranga Reddy,Telangana,1982,39.4,25.19,24.93,0,41.56
+Ranga Reddy,Telangana,1983,40.6,25.49,24.99,9,43.62
+Ranga Reddy,Telangana,1984,42.4,24.8,24.75,12,44.53
+Ranga Reddy,Telangana,1985,40.7,25.08,24.91,2,42.31
+Ranga Reddy,Telangana,1986,40.6,25.73,25.44,1,42.52
+Ranga Reddy,Telangana,1987,40.1,25.72,25.41,2,41.9
+Ranga Reddy,Telangana,1988,42.4,25.51,25.25,15,44.25
+Ranga Reddy,Telangana,1989,41.1,25.44,25.06,10,43.82
+Ranga Reddy,Telangana,1990,40.1,25.88,25.52,2,41.98
+Ranga Reddy,Telangana,1991,40.2,25.79,25.54,1,42.85
+Ranga Reddy,Telangana,1992,40.0,25.71,25.22,1,42.6
+Ranga Reddy,Telangana,1993,40.7,25.39,24.76,6,43.65
+Ranga Reddy,Telangana,1994,41.2,25.67,25.12,6,43.62
+Ranga Reddy,Telangana,1995,41.8,25.12,24.99,7,44.42
+Ranga Reddy,Telangana,1996,40.5,25.17,24.92,6,43.17
+Ranga Reddy,Telangana,1997,40.3,24.89,24.67,2,43.05
+Ranga Reddy,Telangana,1998,41.6,25.91,25.4,9,44.52
+Ranga Reddy,Telangana,1999,40.2,24.94,24.85,2,42.84
+Ranga Reddy,Telangana,2000,40.4,25.47,25.29,5,43.59
+Ranga Reddy,Telangana,2001,41.3,24.94,24.9,6,43.91
+Ranga Reddy,Telangana,2002,39.4,25.69,25.46,0,42.94
+Ranga Reddy,Telangana,2003,41.6,25.04,24.95,19,44.09
+Ranga Reddy,Telangana,2004,40.2,25.35,25.19,2,42.12
+Ranga Reddy,Telangana,2005,41.4,25.34,25.13,5,43.72
+Ranga Reddy,Telangana,2006,39.6,25.19,25.02,0,42.82
+Ranga Reddy,Telangana,2007,39.5,25.7,25.45,0,41.86
+Ranga Reddy,Telangana,2008,39.8,25.31,25.24,0,42.11
+Ranga Reddy,Telangana,2009,40.4,25.47,25.29,4,43.44
+Ranga Reddy,Telangana,2010,40.9,25.59,25.34,14,44.27
+Ranga Reddy,Telangana,2011,39.0,25.01,24.76,0,42.44
+Ranga Reddy,Telangana,2012,40.5,24.91,24.67,5,43.84
+Ranga Reddy,Telangana,2013,41.2,25.42,25.2,10,44.27
+Ranga Reddy,Telangana,2014,39.9,25.59,24.97,0,42.86
+Ranga Reddy,Telangana,2015,41.2,25.36,25.01,3,45.06
+Ranga Reddy,Telangana,2016,41.2,25.77,25.55,7,43.56
+Ranga Reddy,Telangana,2017,40.0,25.71,25.5,1,43.38
+Ranga Reddy,Telangana,2018,39.1,25.81,25.5,0,42.36
+Ranga Reddy,Telangana,2019,39.6,26.41,26.16,0,44.29
+Ranga Reddy,Telangana,2020,39.2,25.83,25.64,0,43.64
+Ranga Reddy,Telangana,2021,38.2,25.33,25.15,0,40.48
+Ranga Reddy,Telangana,2022,39.0,25.79,25.32,0,42.28
+Ranga Reddy,Telangana,2023,38.2,26.18,26.0,0,41.75
+Ranga Reddy,Telangana,2024,41.5,28.05,27.61,9,43.91
+Ranga Reddy,Telangana,2025,36.7,25.45,25.15,0,41.86
+Gautam Buddha Nagar,Uttar Pradesh,1950,46.0,28.48,28.37,65,
+Gautam Buddha Nagar,Uttar Pradesh,1951,45.0,28.27,28.18,47,45.11
+Gautam Buddha Nagar,Uttar Pradesh,1952,44.9,28.22,28.19,26,45.92
+Gautam Buddha Nagar,Uttar Pradesh,1953,45.7,28.28,28.25,44,41.91
+Gautam Buddha Nagar,Uttar Pradesh,1954,47.1,29.11,28.92,63,41.6
+Gautam Buddha Nagar,Uttar Pradesh,1955,47.0,28.31,28.07,55,45.64
+Gautam Buddha Nagar,Uttar Pradesh,1956,47.4,28.27,28.22,71,45.93
+Gautam Buddha Nagar,Uttar Pradesh,1957,45.8,29.09,28.93,53,44.91
+Gautam Buddha Nagar,Uttar Pradesh,1958,45.1,28.71,28.64,62,46.52
+Gautam Buddha Nagar,Uttar Pradesh,1959,45.7,28.83,28.76,57,45.06
+Gautam Buddha Nagar,Uttar Pradesh,1960,45.8,29.61,29.52,53,45.86
+Gautam Buddha Nagar,Uttar Pradesh,1961,44.4,28.39,28.33,38,44.31
+Gautam Buddha Nagar,Uttar Pradesh,1962,45.1,28.58,28.35,47,45.71
+Gautam Buddha Nagar,Uttar Pradesh,1963,45.2,28.7,28.28,54,43.38
+Gautam Buddha Nagar,Uttar Pradesh,1964,44.5,28.23,28.15,55,44.44
+Gautam Buddha Nagar,Uttar Pradesh,1965,44.8,27.81,27.78,53,45.35
+Gautam Buddha Nagar,Uttar Pradesh,1966,46.4,29.02,28.97,44,47.46
+Gautam Buddha Nagar,Uttar Pradesh,1967,46.2,29.17,29.13,42,45.18
+Gautam Buddha Nagar,Uttar Pradesh,1968,43.1,28.25,28.07,43,43.8
+Gautam Buddha Nagar,Uttar Pradesh,1969,44.5,29.34,29.29,37,44.12
+Gautam Buddha Nagar,Uttar Pradesh,1970,45.7,28.47,28.3,28,45.79
+Gautam Buddha Nagar,Uttar Pradesh,1971,40.8,28.37,28.21,5,41.3
+Gautam Buddha Nagar,Uttar Pradesh,1972,44.9,28.35,28.02,45,45.72
+Gautam Buddha Nagar,Uttar Pradesh,1973,45.7,28.88,28.85,42,45.35
+Gautam Buddha Nagar,Uttar Pradesh,1974,44.0,29.54,29.44,46,44.66
+Gautam Buddha Nagar,Uttar Pradesh,1975,44.8,28.49,28.27,46,44.15
+Gautam Buddha Nagar,Uttar Pradesh,1976,44.0,28.49,28.31,23,44.3
+Gautam Buddha Nagar,Uttar Pradesh,1977,44.1,28.71,28.64,21,44.55
+Gautam Buddha Nagar,Uttar Pradesh,1978,44.8,28.06,27.98,43,45.3
+Gautam Buddha Nagar,Uttar Pradesh,1979,44.6,29.14,28.47,37,44.99
+Gautam Buddha Nagar,Uttar Pradesh,1980,43.6,28.67,28.55,44,44.56
+Gautam Buddha Nagar,Uttar Pradesh,1981,44.3,28.6,28.47,42,44.71
+Gautam Buddha Nagar,Uttar Pradesh,1982,43.2,28.56,28.45,31,43.22
+Gautam Buddha Nagar,Uttar Pradesh,1983,43.2,29.71,29.61,13,43.67
+Gautam Buddha Nagar,Uttar Pradesh,1984,46.0,28.02,27.91,44,45.59
+Gautam Buddha Nagar,Uttar Pradesh,1985,43.7,28.34,28.31,46,44.6
+Gautam Buddha Nagar,Uttar Pradesh,1986,44.5,28.48,28.41,26,44.86
+Gautam Buddha Nagar,Uttar Pradesh,1987,44.9,28.12,27.76,60,44.94
+Gautam Buddha Nagar,Uttar Pradesh,1988,46.5,28.67,28.52,45,46.29
+Gautam Buddha Nagar,Uttar Pradesh,1989,43.5,28.79,28.69,30,43.76
+Gautam Buddha Nagar,Uttar Pradesh,1990,43.1,28.35,28.24,34,43.85
+Gautam Buddha Nagar,Uttar Pradesh,1991,43.3,28.58,28.2,47,42.65
+Gautam Buddha Nagar,Uttar Pradesh,1992,45.1,28.8,28.75,30,44.79
+Gautam Buddha Nagar,Uttar Pradesh,1993,45.5,28.25,28.16,42,44.76
+Gautam Buddha Nagar,Uttar Pradesh,1994,45.0,28.38,28.21,37,45.92
+Gautam Buddha Nagar,Uttar Pradesh,1995,46.6,28.69,28.28,49,47.03
+Gautam Buddha Nagar,Uttar Pradesh,1996,43.7,28.67,28.55,21,43.72
+Gautam Buddha Nagar,Uttar Pradesh,1997,43.2,28.16,28.12,10,42.87
+Gautam Buddha Nagar,Uttar Pradesh,1998,45.9,28.93,28.83,39,46.24
+Gautam Buddha Nagar,Uttar Pradesh,1999,43.5,28.1,27.96,44,44.71
+Gautam Buddha Nagar,Uttar Pradesh,2000,43.2,28.31,28.15,24,42.07
+Gautam Buddha Nagar,Uttar Pradesh,2001,44.2,28.48,28.41,19,42.98
+Gautam Buddha Nagar,Uttar Pradesh,2002,45.8,28.23,27.83,57,44.61
+Gautam Buddha Nagar,Uttar Pradesh,2003,45.3,28.53,28.46,34,45.3
+Gautam Buddha Nagar,Uttar Pradesh,2004,44.3,28.06,27.98,28,44.89
+Gautam Buddha Nagar,Uttar Pradesh,2005,45.1,28.58,28.35,42,46.03
+Gautam Buddha Nagar,Uttar Pradesh,2006,43.9,28.23,28.07,23,43.34
+Gautam Buddha Nagar,Uttar Pradesh,2007,45.2,28.8,28.66,24,44.85
+Gautam Buddha Nagar,Uttar Pradesh,2008,42.9,29.24,29.2,16,43.31
+Gautam Buddha Nagar,Uttar Pradesh,2009,44.0,28.22,28.02,44,44.7
+Gautam Buddha Nagar,Uttar Pradesh,2010,45.2,28.72,28.59,63,45.27
+Gautam Buddha Nagar,Uttar Pradesh,2011,43.1,28.45,28.39,24,43.29
+Gautam Buddha Nagar,Uttar Pradesh,2012,44.8,28.4,28.15,45,45.89
+Gautam Buddha Nagar,Uttar Pradesh,2013,44.5,28.34,28.2,25,45.37
+Gautam Buddha Nagar,Uttar Pradesh,2014,45.0,28.32,27.99,31,46.04
+Gautam Buddha Nagar,Uttar Pradesh,2015,43.9,28.26,28.2,27,44.95
+Gautam Buddha Nagar,Uttar Pradesh,2016,43.0,29.72,29.67,23,44.95
+Gautam Buddha Nagar,Uttar Pradesh,2017,44.0,29.65,29.58,26,44.92
+Gautam Buddha Nagar,Uttar Pradesh,2018,43.0,30.23,29.82,27,45.0
+Gautam Buddha Nagar,Uttar Pradesh,2019,44.1,29.56,29.45,33,45.94
+Gautam Buddha Nagar,Uttar Pradesh,2020,43.6,29.19,28.99,9,45.99
+Gautam Buddha Nagar,Uttar Pradesh,2021,43.1,29.75,29.47,10,43.15
+Gautam Buddha Nagar,Uttar Pradesh,2022,45.8,29.14,29.01,47,44.91
+Gautam Buddha Nagar,Uttar Pradesh,2023,43.4,29.12,29.06,18,44.14
+Gautam Buddha Nagar,Uttar Pradesh,2024,46.3,29.97,29.83,42,46.9
+Gautam Buddha Nagar,Uttar Pradesh,2025,43.4,29.55,28.95,24,43.41
+Hooghly,West Bengal,1950,39.6,29.68,29.58,0,
+Hooghly,West Bengal,1951,40.6,29.21,29.12,2,40.63
+Hooghly,West Bengal,1952,35.8,30.19,30.05,0,38.8
+Hooghly,West Bengal,1953,36.6,29.8,29.73,0,35.73
+Hooghly,West Bengal,1954,44.7,29.48,29.29,26,36.13
+Hooghly,West Bengal,1955,43.2,29.21,29.01,32,39.68
+Hooghly,West Bengal,1956,43.7,29.12,29.03,17,39.03
+Hooghly,West Bengal,1957,45.6,29.44,29.16,46,39.43
+Hooghly,West Bengal,1958,43.6,29.43,29.09,16,40.18
+Hooghly,West Bengal,1959,42.1,29.05,28.98,14,39.53
+Hooghly,West Bengal,1960,42.4,30.03,29.83,23,39.28
+Hooghly,West Bengal,1961,42.8,29.4,29.34,13,39.49
+Hooghly,West Bengal,1962,39.3,29.82,29.39,0,37.45
+Hooghly,West Bengal,1963,41.1,29.72,29.59,3,36.99
+Hooghly,West Bengal,1964,42.5,29.38,29.13,18,39.07
+Hooghly,West Bengal,1965,42.9,29.13,28.8,21,39.76
+Hooghly,West Bengal,1966,43.7,29.5,29.26,33,40.5
+Hooghly,West Bengal,1967,41.3,29.81,29.54,5,39.93
+Hooghly,West Bengal,1968,41.9,29.43,29.32,8,39.29
+Hooghly,West Bengal,1969,39.5,29.71,29.5,0,38.5
+Hooghly,West Bengal,1970,42.1,29.57,29.38,3,40.24
+Hooghly,West Bengal,1971,38.8,29.28,29.14,0,35.94
+Hooghly,West Bengal,1972,44.2,29.48,29.32,23,40.47
+Hooghly,West Bengal,1973,42.0,29.83,29.68,6,38.76
+Hooghly,West Bengal,1974,39.2,28.85,28.69,0,38.46
+Hooghly,West Bengal,1975,43.0,29.38,29.0,10,41.06
+Hooghly,West Bengal,1976,40.0,29.1,28.84,1,38.17
+Hooghly,West Bengal,1977,39.5,29.52,29.22,0,38.54
+Hooghly,West Bengal,1978,38.8,29.74,29.45,0,37.7
+Hooghly,West Bengal,1979,42.9,28.92,28.87,16,41.52
+Hooghly,West Bengal,1980,41.6,29.0,28.61,9,39.66
+Hooghly,West Bengal,1981,37.9,29.83,29.68,0,37.26
+Hooghly,West Bengal,1982,40.1,29.3,29.13,1,39.17
+Hooghly,West Bengal,1983,39.6,29.74,29.4,0,38.31
+Hooghly,West Bengal,1984,39.8,29.3,29.13,0,37.48
+Hooghly,West Bengal,1985,40.0,30.03,29.85,1,38.11
+Hooghly,West Bengal,1986,41.1,28.75,28.63,4,39.12
+Hooghly,West Bengal,1987,39.8,30.11,29.88,0,38.71
+Hooghly,West Bengal,1988,39.4,29.17,28.94,0,37.27
+Hooghly,West Bengal,1989,40.7,28.6,28.54,6,38.81
+Hooghly,West Bengal,1990,37.1,29.83,29.68,0,35.13
+Hooghly,West Bengal,1991,38.6,29.46,29.32,0,37.25
+Hooghly,West Bengal,1992,40.1,29.57,29.4,1,39.12
+Hooghly,West Bengal,1993,38.3,29.09,28.84,0,35.65
+Hooghly,West Bengal,1994,40.3,30.3,30.11,1,39.42
+Hooghly,West Bengal,1995,41.5,29.57,29.39,6,39.52
+Hooghly,West Bengal,1996,41.2,29.39,29.06,2,38.95
+Hooghly,West Bengal,1997,40.1,29.25,29.0,1,37.4
+Hooghly,West Bengal,1998,41.2,30.49,30.17,2,40.4
+Hooghly,West Bengal,1999,39.6,29.88,29.77,0,37.75
+Hooghly,West Bengal,2000,38.3,29.8,29.68,0,37.08
+Hooghly,West Bengal,2001,38.5,29.85,29.67,0,36.25
+Hooghly,West Bengal,2002,40.0,30.66,30.43,1,40.15
+Hooghly,West Bengal,2003,41.2,29.26,28.86,6,37.86
+Hooghly,West Bengal,2004,42.4,29.23,28.92,8,39.67
+Hooghly,West Bengal,2005,42.1,30.2,29.74,6,40.71
+Hooghly,West Bengal,2006,39.2,29.77,29.67,0,37.96
+Hooghly,West Bengal,2007,40.1,29.19,29.09,1,37.01
+Hooghly,West Bengal,2008,39.1,29.48,29.28,0,37.37
+Hooghly,West Bengal,2009,42.1,29.69,29.58,10,39.26
+Hooghly,West Bengal,2010,40.9,29.78,29.48,2,39.61
+Hooghly,West Bengal,2011,38.4,29.36,29.08,0,35.67
+Hooghly,West Bengal,2012,41.7,29.68,29.37,4,40.34
+Hooghly,West Bengal,2013,39.2,29.0,28.8,0,38.09
+Hooghly,West Bengal,2014,41.1,30.01,29.74,11,39.55
+Hooghly,West Bengal,2015,40.0,29.64,29.25,1,38.56
+Hooghly,West Bengal,2016,41.4,29.93,29.76,6,40.0
+Hooghly,West Bengal,2017,38.7,29.87,29.56,0,37.49
+Hooghly,West Bengal,2018,38.0,29.57,29.43,0,39.41
+Hooghly,West Bengal,2019,37.6,30.25,30.13,0,38.49
+Hooghly,West Bengal,2020,39.4,29.61,29.59,0,36.57
+Hooghly,West Bengal,2021,40.6,29.6,29.55,2,37.52
+Hooghly,West Bengal,2022,40.0,29.52,29.11,1,37.78
+Hooghly,West Bengal,2023,43.2,30.93,30.84,12,39.36
+Hooghly,West Bengal,2024,44.5,31.03,30.87,14,41.68
+Hooghly,West Bengal,2025,41.8,29.46,29.19,2,37.59
+North 24 Parganas,West Bengal,1950,39.2,29.67,29.46,0,
+North 24 Parganas,West Bengal,1951,39.4,29.35,29.28,0,40.63
+North 24 Parganas,West Bengal,1952,35.7,30.08,29.95,0,38.8
+North 24 Parganas,West Bengal,1953,36.2,29.72,29.67,0,35.73
+North 24 Parganas,West Bengal,1954,44.5,29.75,29.58,18,36.13
+North 24 Parganas,West Bengal,1955,43.1,29.27,29.14,23,39.68
+North 24 Parganas,West Bengal,1956,43.5,28.98,28.87,16,39.03
+North 24 Parganas,West Bengal,1957,44.5,29.67,29.46,40,39.43
+North 24 Parganas,West Bengal,1958,43.0,29.64,29.37,13,40.18
+North 24 Parganas,West Bengal,1959,41.9,29.02,28.97,7,39.53
+North 24 Parganas,West Bengal,1960,41.8,30.1,29.95,18,39.28
+North 24 Parganas,West Bengal,1961,42.0,29.16,29.0,7,39.49
+North 24 Parganas,West Bengal,1962,38.7,29.78,29.37,0,37.45
+North 24 Parganas,West Bengal,1963,40.3,29.71,29.59,1,36.99
+North 24 Parganas,West Bengal,1964,41.6,29.2,28.96,8,39.07
+North 24 Parganas,West Bengal,1965,43.0,28.92,28.65,17,39.76
+North 24 Parganas,West Bengal,1966,43.2,29.75,29.53,27,40.5
+North 24 Parganas,West Bengal,1967,40.7,29.9,29.63,1,39.93
+North 24 Parganas,West Bengal,1968,41.5,29.47,29.32,2,39.29
+North 24 Parganas,West Bengal,1969,38.5,29.75,29.53,0,38.5
+North 24 Parganas,West Bengal,1970,40.6,29.66,29.5,3,40.24
+North 24 Parganas,West Bengal,1971,38.0,29.28,29.14,0,35.94
+North 24 Parganas,West Bengal,1972,42.5,29.47,29.23,13,40.47
+North 24 Parganas,West Bengal,1973,40.5,29.63,29.5,4,38.76
+North 24 Parganas,West Bengal,1974,37.9,29.02,28.92,0,38.46
+North 24 Parganas,West Bengal,1975,42.6,29.59,29.23,8,41.06
+North 24 Parganas,West Bengal,1976,39.5,29.21,28.96,0,38.17
+North 24 Parganas,West Bengal,1977,38.6,29.46,29.2,0,38.54
+North 24 Parganas,West Bengal,1978,38.0,29.84,29.59,0,37.7
+North 24 Parganas,West Bengal,1979,42.7,29.13,28.87,14,41.52
+North 24 Parganas,West Bengal,1980,40.9,28.95,28.58,4,39.66
+North 24 Parganas,West Bengal,1981,36.8,29.82,29.68,0,37.26
+North 24 Parganas,West Bengal,1982,39.6,29.3,29.21,0,39.17
+North 24 Parganas,West Bengal,1983,39.0,29.93,29.68,0,38.31
+North 24 Parganas,West Bengal,1984,38.9,29.16,28.87,0,37.48
+North 24 Parganas,West Bengal,1985,39.8,29.84,29.67,0,38.11
+North 24 Parganas,West Bengal,1986,40.6,28.97,28.67,3,39.12
+North 24 Parganas,West Bengal,1987,39.0,30.12,29.93,0,38.71
+North 24 Parganas,West Bengal,1988,39.5,28.95,28.77,0,37.27
+North 24 Parganas,West Bengal,1989,40.6,28.67,28.61,5,38.81
+North 24 Parganas,West Bengal,1990,36.2,29.75,29.58,0,35.13
+North 24 Parganas,West Bengal,1991,38.4,29.29,29.14,0,37.25
+North 24 Parganas,West Bengal,1992,40.0,29.39,29.22,1,39.12
+North 24 Parganas,West Bengal,1993,37.7,28.85,28.65,0,35.65
+North 24 Parganas,West Bengal,1994,39.0,30.11,29.95,0,39.42
+North 24 Parganas,West Bengal,1995,41.3,29.46,29.24,1,39.52
+North 24 Parganas,West Bengal,1996,40.4,29.41,29.15,1,38.95
+North 24 Parganas,West Bengal,1997,38.3,29.39,29.16,0,37.4
+North 24 Parganas,West Bengal,1998,39.8,30.39,30.21,0,40.4
+North 24 Parganas,West Bengal,1999,39.0,29.75,29.66,0,37.75
+North 24 Parganas,West Bengal,2000,38.0,29.66,29.6,0,37.08
+North 24 Parganas,West Bengal,2001,38.2,29.57,29.39,0,36.25
+North 24 Parganas,West Bengal,2002,39.7,30.3,30.08,0,40.15
+North 24 Parganas,West Bengal,2003,40.9,29.39,29.18,2,37.86
+North 24 Parganas,West Bengal,2004,41.0,29.24,28.89,3,39.67
+North 24 Parganas,West Bengal,2005,40.9,29.99,29.55,2,40.71
+North 24 Parganas,West Bengal,2006,39.1,29.71,29.59,0,37.96
+North 24 Parganas,West Bengal,2007,39.8,29.16,28.98,0,37.01
+North 24 Parganas,West Bengal,2008,38.8,29.39,29.18,0,37.37
+North 24 Parganas,West Bengal,2009,41.4,29.74,29.5,10,39.26
+North 24 Parganas,West Bengal,2010,40.1,29.64,29.37,1,39.61
+North 24 Parganas,West Bengal,2011,37.4,29.39,29.18,0,35.67
+North 24 Parganas,West Bengal,2012,41.2,29.82,29.48,2,40.34
+North 24 Parganas,West Bengal,2013,39.1,28.91,28.65,0,38.09
+North 24 Parganas,West Bengal,2014,40.1,29.84,29.69,3,39.55
+North 24 Parganas,West Bengal,2015,39.0,29.43,29.1,0,38.56
+North 24 Parganas,West Bengal,2016,40.2,30.02,29.86,2,40.0
+North 24 Parganas,West Bengal,2017,40.2,29.43,29.13,1,37.49
+North 24 Parganas,West Bengal,2018,38.0,30.75,30.7,0,39.41
+North 24 Parganas,West Bengal,2019,38.0,30.25,30.18,0,38.49
+North 24 Parganas,West Bengal,2020,39.0,30.09,30.06,0,36.57
+North 24 Parganas,West Bengal,2021,39.5,29.34,29.29,0,37.52
+North 24 Parganas,West Bengal,2022,39.7,29.52,29.22,0,37.78
+North 24 Parganas,West Bengal,2023,42.9,31.1,31.01,10,39.36
+North 24 Parganas,West Bengal,2024,43.4,30.91,30.77,10,41.68
+North 24 Parganas,West Bengal,2025,39.5,29.52,29.22,0,37.59

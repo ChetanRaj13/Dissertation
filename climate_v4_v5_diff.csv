@@ -1,0 +1,349 @@
+district,column,v4_value,v5_value,reason
+Anakapalli,stull_vs_nasa_wetbulb_bias_C,-0.2,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Anakapalli,stull_vs_nasa_wetbulb_corr,0.961,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Anakapalli,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Anakapalli,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),-0.2,New like-for-like NASA cross-check column in v5 specification
+Anakapalli,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.961,New like-for-like NASA cross-check column in v5 specification
+Anakapalli,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Anakapalli,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Anakapalli,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-1.16,New like-for-like NASA cross-check column in v5 specification
+Anakapalli,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.968,New like-for-like NASA cross-check column in v5 specification
+Anakapalli,dewpoint_vs_nasa_bias_C,(not present in v4),-0.11,New like-for-like NASA cross-check column in v5 specification
+Anakapalli,dewpoint_vs_nasa_corr,(not present in v4),0.917,New like-for-like NASA cross-check column in v5 specification
+Anakapalli,nasa_wetbulb_check_flag,(not present in v4),REVIEW,New like-for-like NASA cross-check column in v5 specification
+Guntur,stull_vs_nasa_wetbulb_bias_C,0.33,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Guntur,stull_vs_nasa_wetbulb_corr,0.936,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Guntur,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Guntur,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.33,New like-for-like NASA cross-check column in v5 specification
+Guntur,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.936,New like-for-like NASA cross-check column in v5 specification
+Guntur,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Guntur,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Guntur,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.85,New like-for-like NASA cross-check column in v5 specification
+Guntur,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.952,New like-for-like NASA cross-check column in v5 specification
+Guntur,dewpoint_vs_nasa_bias_C,(not present in v4),0.65,New like-for-like NASA cross-check column in v5 specification
+Guntur,dewpoint_vs_nasa_corr,(not present in v4),0.88,New like-for-like NASA cross-check column in v5 specification
+Guntur,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,stull_vs_nasa_wetbulb_bias_C,0.38,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Visakhapatnam,stull_vs_nasa_wetbulb_corr,0.952,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Visakhapatnam,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Visakhapatnam,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.38,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.952,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.78,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.963,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,dewpoint_vs_nasa_bias_C,(not present in v4),0.75,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,dewpoint_vs_nasa_corr,(not present in v4),0.849,New like-for-like NASA cross-check column in v5 specification
+Visakhapatnam,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,stull_vs_nasa_wetbulb_bias_C,2.76,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Vizianagaram,stull_vs_nasa_wetbulb_corr,0.945,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Vizianagaram,wetbulb_nasa_bias_flag,HIGH,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Vizianagaram,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),2.76,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.945,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),HIGH,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),1.45,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.96,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,dewpoint_vs_nasa_bias_C,(not present in v4),3.01,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,dewpoint_vs_nasa_corr,(not present in v4),0.857,New like-for-like NASA cross-check column in v5 specification
+Vizianagaram,nasa_wetbulb_check_flag,(not present in v4),REVIEW,New like-for-like NASA cross-check column in v5 specification
+Patna,stull_vs_nasa_wetbulb_bias_C,2.23,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Patna,stull_vs_nasa_wetbulb_corr,0.97,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Patna,wetbulb_nasa_bias_flag,HIGH,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Patna,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),2.23,New like-for-like NASA cross-check column in v5 specification
+Patna,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.97,New like-for-like NASA cross-check column in v5 specification
+Patna,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),HIGH,New like-for-like NASA cross-check column in v5 specification
+Patna,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Patna,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),0.5,New like-for-like NASA cross-check column in v5 specification
+Patna,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.979,New like-for-like NASA cross-check column in v5 specification
+Patna,dewpoint_vs_nasa_bias_C,(not present in v4),3.98,New like-for-like NASA cross-check column in v5 specification
+Patna,dewpoint_vs_nasa_corr,(not present in v4),0.933,New like-for-like NASA cross-check column in v5 specification
+Patna,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Raipur,stull_vs_nasa_wetbulb_bias_C,1.39,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Raipur,stull_vs_nasa_wetbulb_corr,0.949,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Raipur,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Raipur,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),1.39,New like-for-like NASA cross-check column in v5 specification
+Raipur,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.949,New like-for-like NASA cross-check column in v5 specification
+Raipur,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Raipur,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Raipur,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.75,New like-for-like NASA cross-check column in v5 specification
+Raipur,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.969,New like-for-like NASA cross-check column in v5 specification
+Raipur,dewpoint_vs_nasa_bias_C,(not present in v4),0.83,New like-for-like NASA cross-check column in v5 specification
+Raipur,dewpoint_vs_nasa_corr,(not present in v4),0.952,New like-for-like NASA cross-check column in v5 specification
+Raipur,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,stull_vs_nasa_wetbulb_bias_C,2.71,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+South East Delhi,stull_vs_nasa_wetbulb_corr,0.973,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+South East Delhi,wetbulb_nasa_bias_flag,HIGH,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+South East Delhi,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),2.71,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.973,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),HIGH,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),0.54,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.979,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,dewpoint_vs_nasa_bias_C,(not present in v4),4.46,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,dewpoint_vs_nasa_corr,(not present in v4),0.942,New like-for-like NASA cross-check column in v5 specification
+South East Delhi,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,stull_vs_nasa_wetbulb_bias_C,1.25,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Ahmedabad,stull_vs_nasa_wetbulb_corr,0.968,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Ahmedabad,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Ahmedabad,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),1.25,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.968,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.75,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.978,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,dewpoint_vs_nasa_bias_C,(not present in v4),1.56,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,dewpoint_vs_nasa_corr,(not present in v4),0.956,New like-for-like NASA cross-check column in v5 specification
+Ahmedabad,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,stull_vs_nasa_wetbulb_bias_C,1.94,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Gandhinagar,stull_vs_nasa_wetbulb_corr,0.966,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Gandhinagar,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Gandhinagar,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),1.94,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.966,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.19,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.976,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,dewpoint_vs_nasa_bias_C,(not present in v4),3.02,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,dewpoint_vs_nasa_corr,(not present in v4),0.957,New like-for-like NASA cross-check column in v5 specification
+Gandhinagar,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,stull_vs_nasa_wetbulb_bias_C,-0.07,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Jamnagar,stull_vs_nasa_wetbulb_corr,0.98,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Jamnagar,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Jamnagar,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),-0.07,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.98,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-1.31,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.986,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,dewpoint_vs_nasa_bias_C,(not present in v4),0.01,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,dewpoint_vs_nasa_corr,(not present in v4),0.973,New like-for-like NASA cross-check column in v5 specification
+Jamnagar,nasa_wetbulb_check_flag,(not present in v4),REVIEW,New like-for-like NASA cross-check column in v5 specification
+Gurugram,stull_vs_nasa_wetbulb_bias_C,2.82,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Gurugram,stull_vs_nasa_wetbulb_corr,0.973,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Gurugram,wetbulb_nasa_bias_flag,HIGH,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Gurugram,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),2.82,New like-for-like NASA cross-check column in v5 specification
+Gurugram,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.973,New like-for-like NASA cross-check column in v5 specification
+Gurugram,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),HIGH,New like-for-like NASA cross-check column in v5 specification
+Gurugram,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Gurugram,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),0.6,New like-for-like NASA cross-check column in v5 specification
+Gurugram,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.98,New like-for-like NASA cross-check column in v5 specification
+Gurugram,dewpoint_vs_nasa_bias_C,(not present in v4),4.61,New like-for-like NASA cross-check column in v5 specification
+Gurugram,dewpoint_vs_nasa_corr,(not present in v4),0.945,New like-for-like NASA cross-check column in v5 specification
+Gurugram,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Panchkula,stull_vs_nasa_wetbulb_bias_C,2.81,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Panchkula,stull_vs_nasa_wetbulb_corr,0.969,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Panchkula,wetbulb_nasa_bias_flag,HIGH,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Panchkula,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),2.81,New like-for-like NASA cross-check column in v5 specification
+Panchkula,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.969,New like-for-like NASA cross-check column in v5 specification
+Panchkula,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),HIGH,New like-for-like NASA cross-check column in v5 specification
+Panchkula,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Panchkula,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),0.4,New like-for-like NASA cross-check column in v5 specification
+Panchkula,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.977,New like-for-like NASA cross-check column in v5 specification
+Panchkula,dewpoint_vs_nasa_bias_C,(not present in v4),4.2,New like-for-like NASA cross-check column in v5 specification
+Panchkula,dewpoint_vs_nasa_corr,(not present in v4),0.933,New like-for-like NASA cross-check column in v5 specification
+Panchkula,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Sonipat,stull_vs_nasa_wetbulb_bias_C,3.04,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Sonipat,stull_vs_nasa_wetbulb_corr,0.97,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Sonipat,wetbulb_nasa_bias_flag,HIGH,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Sonipat,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),3.04,New like-for-like NASA cross-check column in v5 specification
+Sonipat,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.97,New like-for-like NASA cross-check column in v5 specification
+Sonipat,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),HIGH,New like-for-like NASA cross-check column in v5 specification
+Sonipat,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Sonipat,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),0.72,New like-for-like NASA cross-check column in v5 specification
+Sonipat,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.978,New like-for-like NASA cross-check column in v5 specification
+Sonipat,dewpoint_vs_nasa_bias_C,(not present in v4),5.07,New like-for-like NASA cross-check column in v5 specification
+Sonipat,dewpoint_vs_nasa_corr,(not present in v4),0.938,New like-for-like NASA cross-check column in v5 specification
+Sonipat,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,stull_vs_nasa_wetbulb_bias_C,0.44,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Bengaluru Rural,stull_vs_nasa_wetbulb_corr,0.931,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Bengaluru Rural,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Bengaluru Rural,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.44,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.931,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-1.09,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.951,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,dewpoint_vs_nasa_bias_C,(not present in v4),0.16,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,dewpoint_vs_nasa_corr,(not present in v4),0.937,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Rural,nasa_wetbulb_check_flag,(not present in v4),REVIEW,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,stull_vs_nasa_wetbulb_bias_C,0.35,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Bengaluru Urban,stull_vs_nasa_wetbulb_corr,0.934,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Bengaluru Urban,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Bengaluru Urban,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.35,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.934,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-1.16,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.954,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,dewpoint_vs_nasa_bias_C,(not present in v4),0.16,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,dewpoint_vs_nasa_corr,(not present in v4),0.937,New like-for-like NASA cross-check column in v5 specification
+Bengaluru Urban,nasa_wetbulb_check_flag,(not present in v4),REVIEW,New like-for-like NASA cross-check column in v5 specification
+Indore,stull_vs_nasa_wetbulb_bias_C,1.13,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Indore,stull_vs_nasa_wetbulb_corr,0.96,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Indore,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Indore,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),1.13,New like-for-like NASA cross-check column in v5 specification
+Indore,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.96,New like-for-like NASA cross-check column in v5 specification
+Indore,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Indore,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Indore,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.88,New like-for-like NASA cross-check column in v5 specification
+Indore,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.97,New like-for-like NASA cross-check column in v5 specification
+Indore,dewpoint_vs_nasa_bias_C,(not present in v4),1.16,New like-for-like NASA cross-check column in v5 specification
+Indore,dewpoint_vs_nasa_corr,(not present in v4),0.955,New like-for-like NASA cross-check column in v5 specification
+Indore,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,stull_vs_nasa_wetbulb_bias_C,1.44,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Mumbai Suburban,stull_vs_nasa_wetbulb_corr,0.942,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Mumbai Suburban,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Mumbai Suburban,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),1.44,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.942,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),0.16,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.97,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,dewpoint_vs_nasa_bias_C,(not present in v4),2.39,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,dewpoint_vs_nasa_corr,(not present in v4),0.912,New like-for-like NASA cross-check column in v5 specification
+Mumbai Suburban,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Pune,stull_vs_nasa_wetbulb_bias_C,1.35,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Pune,stull_vs_nasa_wetbulb_corr,0.944,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Pune,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Pune,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),1.35,New like-for-like NASA cross-check column in v5 specification
+Pune,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.944,New like-for-like NASA cross-check column in v5 specification
+Pune,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Pune,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Pune,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.33,New like-for-like NASA cross-check column in v5 specification
+Pune,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.967,New like-for-like NASA cross-check column in v5 specification
+Pune,dewpoint_vs_nasa_bias_C,(not present in v4),0.71,New like-for-like NASA cross-check column in v5 specification
+Pune,dewpoint_vs_nasa_corr,(not present in v4),0.944,New like-for-like NASA cross-check column in v5 specification
+Pune,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Raigad,stull_vs_nasa_wetbulb_bias_C,0.87,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Raigad,stull_vs_nasa_wetbulb_corr,0.95,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Raigad,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Raigad,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.87,New like-for-like NASA cross-check column in v5 specification
+Raigad,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.95,New like-for-like NASA cross-check column in v5 specification
+Raigad,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Raigad,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Raigad,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.67,New like-for-like NASA cross-check column in v5 specification
+Raigad,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.97,New like-for-like NASA cross-check column in v5 specification
+Raigad,dewpoint_vs_nasa_bias_C,(not present in v4),1.08,New like-for-like NASA cross-check column in v5 specification
+Raigad,dewpoint_vs_nasa_corr,(not present in v4),0.935,New like-for-like NASA cross-check column in v5 specification
+Raigad,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Thane,stull_vs_nasa_wetbulb_bias_C,0.96,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Thane,stull_vs_nasa_wetbulb_corr,0.956,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Thane,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Thane,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.96,New like-for-like NASA cross-check column in v5 specification
+Thane,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.956,New like-for-like NASA cross-check column in v5 specification
+Thane,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Thane,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Thane,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.42,New like-for-like NASA cross-check column in v5 specification
+Thane,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.974,New like-for-like NASA cross-check column in v5 specification
+Thane,dewpoint_vs_nasa_bias_C,(not present in v4),1.37,New like-for-like NASA cross-check column in v5 specification
+Thane,dewpoint_vs_nasa_corr,(not present in v4),0.934,New like-for-like NASA cross-check column in v5 specification
+Thane,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Khordha,stull_vs_nasa_wetbulb_bias_C,0.37,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Khordha,stull_vs_nasa_wetbulb_corr,0.965,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Khordha,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Khordha,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.37,New like-for-like NASA cross-check column in v5 specification
+Khordha,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.965,New like-for-like NASA cross-check column in v5 specification
+Khordha,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Khordha,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Khordha,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.96,New like-for-like NASA cross-check column in v5 specification
+Khordha,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.977,New like-for-like NASA cross-check column in v5 specification
+Khordha,dewpoint_vs_nasa_bias_C,(not present in v4),0.36,New like-for-like NASA cross-check column in v5 specification
+Khordha,dewpoint_vs_nasa_corr,(not present in v4),0.945,New like-for-like NASA cross-check column in v5 specification
+Khordha,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Puri,stull_vs_nasa_wetbulb_bias_C,0.71,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Puri,stull_vs_nasa_wetbulb_corr,0.966,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Puri,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Puri,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.71,New like-for-like NASA cross-check column in v5 specification
+Puri,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.966,New like-for-like NASA cross-check column in v5 specification
+Puri,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Puri,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Puri,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.3,New like-for-like NASA cross-check column in v5 specification
+Puri,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.974,New like-for-like NASA cross-check column in v5 specification
+Puri,dewpoint_vs_nasa_bias_C,(not present in v4),1.13,New like-for-like NASA cross-check column in v5 specification
+Puri,dewpoint_vs_nasa_corr,(not present in v4),0.928,New like-for-like NASA cross-check column in v5 specification
+Puri,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,stull_vs_nasa_wetbulb_bias_C,0.28,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Chengalpattu,stull_vs_nasa_wetbulb_corr,0.95,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Chengalpattu,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Chengalpattu,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.28,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.95,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.72,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.952,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,dewpoint_vs_nasa_bias_C,(not present in v4),0.76,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,dewpoint_vs_nasa_corr,(not present in v4),0.81,New like-for-like NASA cross-check column in v5 specification
+Chengalpattu,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Chennai,stull_vs_nasa_wetbulb_bias_C,0.06,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Chennai,stull_vs_nasa_wetbulb_corr,0.946,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Chennai,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Chennai,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.06,New like-for-like NASA cross-check column in v5 specification
+Chennai,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.946,New like-for-like NASA cross-check column in v5 specification
+Chennai,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Chennai,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Chennai,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-1.04,New like-for-like NASA cross-check column in v5 specification
+Chennai,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.951,New like-for-like NASA cross-check column in v5 specification
+Chennai,dewpoint_vs_nasa_bias_C,(not present in v4),0.26,New like-for-like NASA cross-check column in v5 specification
+Chennai,dewpoint_vs_nasa_corr,(not present in v4),0.838,New like-for-like NASA cross-check column in v5 specification
+Chennai,nasa_wetbulb_check_flag,(not present in v4),REVIEW,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,stull_vs_nasa_wetbulb_bias_C,0.05,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Kanchipuram,stull_vs_nasa_wetbulb_corr,0.944,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Kanchipuram,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Kanchipuram,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.05,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.944,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-1.02,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.948,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,dewpoint_vs_nasa_bias_C,(not present in v4),0.29,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,dewpoint_vs_nasa_corr,(not present in v4),0.832,New like-for-like NASA cross-check column in v5 specification
+Kanchipuram,nasa_wetbulb_check_flag,(not present in v4),REVIEW,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,stull_vs_nasa_wetbulb_bias_C,0.64,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Ranga Reddy,stull_vs_nasa_wetbulb_corr,0.933,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Ranga Reddy,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Ranga Reddy,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),0.64,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.933,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.95,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.95,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,dewpoint_vs_nasa_bias_C,(not present in v4),0.64,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,dewpoint_vs_nasa_corr,(not present in v4),0.93,New like-for-like NASA cross-check column in v5 specification
+Ranga Reddy,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,stull_vs_nasa_wetbulb_bias_C,2.92,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Gautam Buddha Nagar,stull_vs_nasa_wetbulb_corr,0.972,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Gautam Buddha Nagar,wetbulb_nasa_bias_flag,HIGH,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Gautam Buddha Nagar,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),2.92,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.972,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),HIGH,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),0.71,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.979,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,dewpoint_vs_nasa_bias_C,(not present in v4),4.87,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,dewpoint_vs_nasa_corr,(not present in v4),0.941,New like-for-like NASA cross-check column in v5 specification
+Gautam Buddha Nagar,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Hooghly,stull_vs_nasa_wetbulb_bias_C,1.24,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+Hooghly,stull_vs_nasa_wetbulb_corr,0.979,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+Hooghly,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+Hooghly,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),1.24,New like-for-like NASA cross-check column in v5 specification
+Hooghly,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.979,New like-for-like NASA cross-check column in v5 specification
+Hooghly,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+Hooghly,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+Hooghly,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.33,New like-for-like NASA cross-check column in v5 specification
+Hooghly,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.986,New like-for-like NASA cross-check column in v5 specification
+Hooghly,dewpoint_vs_nasa_bias_C,(not present in v4),1.15,New like-for-like NASA cross-check column in v5 specification
+Hooghly,dewpoint_vs_nasa_corr,(not present in v4),0.96,New like-for-like NASA cross-check column in v5 specification
+Hooghly,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,stull_vs_nasa_wetbulb_bias_C,1.29,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_bias_C_dailymax_old to distinguish from like-for-like daily mean
+North 24 Parganas,stull_vs_nasa_wetbulb_corr,0.978,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to stull_vs_nasa_wetbulb_corr_dailymax_old to distinguish from like-for-like daily mean
+North 24 Parganas,wetbulb_nasa_bias_flag,OK,(column renamed with _dailymax_old suffix),Old daily-max metric renamed to wetbulb_nasa_bias_flag_dailymax_old to distinguish from like-for-like daily mean
+North 24 Parganas,stull_vs_nasa_wetbulb_bias_C_dailymax_old,(not present in v4),1.29,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,stull_vs_nasa_wetbulb_corr_dailymax_old,(not present in v4),0.978,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,wetbulb_nasa_bias_flag_dailymax_old,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,nasa_wetbulb_old_comparison_note,(not present in v4),Old comparison evaluated daily maximum of hourly Stull wet-bulb against NASA POWER T2MWET (daily mean); structurally biased positive by construction (maximum vs mean).,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,stull_mean_vs_nasa_wetbulb_bias_C,(not present in v4),-0.15,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,stull_mean_vs_nasa_wetbulb_corr,(not present in v4),0.984,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,dewpoint_vs_nasa_bias_C,(not present in v4),1.55,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,dewpoint_vs_nasa_corr,(not present in v4),0.955,New like-for-like NASA cross-check column in v5 specification
+North 24 Parganas,nasa_wetbulb_check_flag,(not present in v4),OK,New like-for-like NASA cross-check column in v5 specification
